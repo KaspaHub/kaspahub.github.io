@@ -331,14 +331,14 @@
 	"features": ["reviewed", "social"]
 },
 {
-	"name": "KaChat",
-	"description": "Encrypted, peer-to-peer chat and KAS payments on Kaspa. No accounts, no phone numbers: your wallet is your identity.",
+	"name": "K",
+	"description": "All-in-one Kaspa app for encrypted chats, on-chain posts, wallet payments, usernames, and games. No accounts - your public key is your identity.",
 	"link": "https://home.kachat.app",
-	"logo": "https://kaspahub.org/assets/logos/kachat.webp",
+	"logo": "https://kaspahub.org/assets/logos/k.webp",
 	"features": ["reviewed", "social"]
 },
 {
-	"name": "K",
+	"name": "K - Social",
 	"description": "A decentralized microblogging platform on Kaspa, leveraging censorship-resistant technology for secure, transparent, and low-cost social interactions with open-source development.",
 	"link": "https://k-social.network",
 	"logo": "https://kaspahub.org/assets/logos/kaspa-black.webp",
