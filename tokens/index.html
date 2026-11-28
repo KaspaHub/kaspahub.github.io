@@ -265,6 +265,10 @@ th.sorted-desc::after { content: '↓'; opacity: 1; }
   </section>
 
 <section class="theme-1">
+<div id="tokensLoading" class="muted loading">
+  <span class="spinner"></span>
+  <span>Loading…</span>
+</div>
 <div class="tableWrap">
     <table>
         <thead>
@@ -333,6 +337,7 @@ let tokenData = [];
 let filteredData = [];
 let kronById = new Map();
 let burnHoldingsMap = new Map();
+let spamTokenIds = new Set();
 let kronTotalTvlKas = 0;
 let sortColumn = 'rank';
 let sortDirection = 1;
@@ -428,13 +433,19 @@ function getPriceKas(t) {
     return null;
 }
 
-function getVolumeKas(t) {
+function getActualVolumeKas(t) {
     if (hasKascovVolume(t)) {
         return Number(t.market.volume_24h_sompi) / 1e8;
     }
     const k = getKron(t);
     if (k && Number.isFinite(k.volumeKas)) return k.volumeKas;
     return 0;
+}
+
+function getVolumeKas(t) {
+    const id = String(t.covenant_id || '').toLowerCase();
+    if (spamTokenIds.has(id)) return 0;
+    return getActualVolumeKas(t);
 }
 
 function getBurnedRaw(t) {
@@ -518,7 +529,7 @@ async function renderTokens(data) {
             const change = getChange(t);
             const priceKas = getPriceKas(t);
             const fdvKas = getFdvKas(t);
-            const volKas = getVolumeKas(t);
+            const volKas = getActualVolumeKas(t);
             const holders = getHolders(t);
             const displayName = getDisplayName(t);
             const img = getImage(t);
@@ -697,6 +708,17 @@ async function fetchBurnHoldings() {
     }
 }
 
+async function fetchBlacklist() {
+    try {
+        const res = await fetch('/assets/data/blacklist.json');
+        if (!res.ok) return new Set();
+        const data = await res.json();
+        return new Set(Array.isArray(data) ? data : []);
+    } catch {
+        return new Set();
+    }
+}
+
 async function renderStatItem(t, ratio = null) {
     const ticker = getTicker(t);
     const img = getImage(t);
@@ -784,6 +806,8 @@ async function updateStatsPanel() {
 
     const gainers = tokenData
         .filter(t => {
+            const id = String(t.covenant_id || '').toLowerCase();
+            if (spamTokenIds.has(id)) return false;
             const change = getChange(t);
             const holders = getHolders(t);
             const fdvUsd = kasToUsd(getFdvKas(t));
@@ -822,12 +846,16 @@ async function updateStatsPanel() {
 }
 
 async function loadTokens(attempt = 0) {
+    const loadingEl = document.getElementById('tokensLoading');
+    if (loadingEl) loadingEl.classList.remove('hidden');
+
     try {
         const res = await fetch('https://kascov.io/data/mainnet/tokens.json');
         const json = await res.json();
         const raw = Array.isArray(json.tokens) ? json.tokens : [];
 
         burnHoldingsMap = await fetchBurnHoldings();
+        spamTokenIds = await fetchBlacklist();
 
         await kasPricePromise;
 
@@ -877,12 +905,13 @@ async function loadTokens(attempt = 0) {
 
         await Promise.all([updateTable(), updateStatsPanel()]);
 
+        if (loadingEl) loadingEl.classList.add('hidden');
+
     } catch (err) {
         let delay = 0;
         if (attempt > 0) {
             delay = 1000 * Math.pow(2, attempt - 1);
         }
-        document.getElementById('table-body').innerHTML = `<tr><td colspan="7">Loading data... (retry ${attempt + 1})</td></tr>`;
         setTimeout(() => loadTokens(attempt + 1), delay);
     }
 }
