@@ -265,7 +265,7 @@
 	"description": "Kaspa Covenant & DeFi Explorer with real-time on-chain data, TVL, DEX volumes, covenant decoding, MEV tracking and analytics for Kaspa L1 and L2.",
 	"link": "https://www.kaspakaha.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspakaha.webp",
-	"features": ["analytics"],
+	"features": ["reviewed", "analytics"],
 	"added": 1785110400
 },
 {
@@ -393,7 +393,7 @@
 	"description": "Pay-per-call marketplace for AI agents and services settled directly on Kaspa using x402 and Toccata covenants.",
 	"link": "https://www.kaspa-402.org",
 	"logo": "https://kaspahub.org/assets/logos/kaspa-402.webp",
-	"features": ["marketplace"],
+	"features": ["development"],
 	"added": 1784592000
 },
 {
@@ -708,6 +708,14 @@
 	"features": ["reviewed", "gaming"]
 },
 {
+	"name": "KaspaBattle",
+	"description": "Peer-to-peer competitive gaming wager platform on Kaspa blockchain with trustless on-chain escrow, oracle-verified results, and instant KAS payouts.",
+	"link": "https://www.kaspabattle.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspabattle.webp",
+	"features": ["gaming"],
+	"added": 1795894617
+},
+{
 	"name": "Pixel Peeps",
 	"description": "A playable meme coin on Kaspa. Tap the coin, build a pixel-art city one Peep-grade at a time, click, upgrade, automate, and buy $PEEPS - a coin you can actually play.",
 	"link": "https://pixel-peeps.com",
@@ -780,7 +788,7 @@
 	"description": "Read-only tracker for public Kaspa addresses. Track any Kaspa address in real time, organize them like a portfolio, and explore on-chain activity with a fast, privacy-first experience.",
 	"link": "https://www.kasobs.app",
 	"logo": "https://kaspahub.org/assets/logos/kasobs.webp",
-	"features": ["reviewed", "analytics"]
+	"features": []
 },
 {
 	"name": "KasOS",
@@ -2547,6 +2555,14 @@
 	"link": "https://wirexapp.com",
 	"logo": "https://kaspahub.org/assets/logos/wirex.webp",
 	"features": ["cex"]
+},
+{
+	"name": "NoirTrade",
+	"description": "NoirTrade is a Japan-based privacy-focused trading platform founded in 2026, offering no-KYC crypto spot trading with global access.",
+	"link": "https://noirtrade.com",
+	"logo": "https://kaspahub.org/assets/logos/noirtrade.webp",
+	"features": ["cex", "noKyc", "withdrawals"],
+	"added": 1795894258
 },
 {
 	"name": "Neoxa Exchange",
