@@ -866,7 +866,7 @@
 	"description": "A decentralized lending and borrowing platform on Kaspa, enabling users to borrow stablecoins like USDT or USDC using $KAS as collateral, with real-time oracle pricing and flexible loan management.",
 	"link": "https://www.kaskad.app",
 	"logo": "https://kaspahub.org/assets/logos/kaskad.webp",
-	"features": ["reviewed", "layer2"]
+	"features": ["reviewed", "layer2", "lending"]
 },
 {
 	"name": "Spectre Market",
