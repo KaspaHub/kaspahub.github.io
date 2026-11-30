@@ -218,13 +218,6 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 
 const items = [
 {
-	"name": "CLI Wallet",
-	"description": "Command-line wallet for users who prefer managing keys and transactions directly from the terminal. Supports both native Rust and WASM web interfaces.",
-	"link": "https://github.com/kaspanet/rusty-kaspa/tree/master/wallet",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "desktop"]
-},
-{
 	"name": "Ledger",
 	"description": "Industry-leading cold wallet for multi-chain asset management on desktop & mobile. Secure, self-custodial hardware wallet audited by Friedman LLP & Kudelski IoT.",
 	"link": "https://www.ledger.com",
@@ -237,6 +230,13 @@ const items = [
 	"link": "https://tangem.com",
 	"logo": "https://kaspahub.org/assets/logos/tangemwallet.webp",
 	"features": ["reviewed", "wallet", "multiChain", "selfCustodial", "krc20", "hardware", "mobile"]
+},
+{
+	"name": "OneKey",
+	"description": "Secure hardware & software DeFi wallet, backed by Coinbase & Binance, audited by SlowMist, with multi-chain support across devices.",
+	"link": "https://onekey.so",
+	"logo": "https://kaspahub.org/assets/logos/onekeywallet.webp",
+	"features": ["reviewed", "wallet", "openSource", "multiChain", "selfCustodial", "krc20", "hardware", "desktop", "mobile", "browserExtension"]
 },
 {
 	"name": "Kaspium",
@@ -260,39 +260,18 @@ const items = [
 	"features": ["reviewed", "wallet", "selfCustodial", "tokens", "krc20", "krc721", "kasDomains", "mobile", "browserExtension"]
 },
 {
-	"name": "OneKey",
-	"description": "Secure hardware & software DeFi wallet, backed by Coinbase & Binance, audited by SlowMist, with multi-chain support across devices.",
-	"link": "https://onekey.so",
-	"logo": "https://kaspahub.org/assets/logos/onekeywallet.webp",
-	"features": ["reviewed", "wallet", "openSource", "multiChain", "selfCustodial", "krc20", "hardware", "desktop", "mobile", "browserExtension"]
+	"name": "Kaspire",
+	"description": "Open-source, self-custody Kaspa wallet for Android and browser, with Layer 1 and Layer 2 token support, WalletConnect, BIP39 passphrases, and Argon2id.",
+	"link": "https://kaspire.kaslab.space",
+	"logo": "https://kaspahub.org/assets/logos/kaspire.webp",
+	"features": ["reviewed", "wallet", "selfCustodial", "openSource", "mobile", "browserExtension", "kasDomains", "krc20", "krc721", "tokens"],
 },
 {
-	"name": "OKX Wallet",
-	"description": "User-friendly DeFi wallet by OKX, a tier 1 exchange, audited by SlowMist & Certik, supports secure crypto management across multiple chains.",
-	"link": "https://web3.okx.com",
-	"logo": "https://kaspahub.org/assets/logos/okxwallet.webp",
-	"features": ["reviewed", "wallet", "selfCustodial", "multiChain", "mobile", "browserExtension"]
-},
-{
-	"name": "HASHWallet",
-	"description": "Award-winning NFC contactless cold wallet smart card featuring unlimited seed phrases and private keys on a single device, EAL6+ security, and no firmware updates.",
-	"link": "https://www.gethashwallet.com",
-	"logo": "https://kaspahub.org/assets/logos/hashwallet.webp",
-	"features": ["wallet", "multiChain", "selfCustodial", "hardware", "mobile"]
-},
-{
-	"name": "ELLIPAL",
-	"description": "Air-gapped cold storage hardware wallet with EAL5+ secure element and anti-tamper self-destruct protection. Supports Kaspa and Kasplex L2.",
-	"link": "https://www.ellipal.com",
-	"logo": "https://kaspahub.org/assets/logos/ellipal.webp",
-	"features": ["wallet", "multiChain", "selfCustodial", "hardware", "mobile"]
-},
-{
-	"name": "K",
-	"description": "All-in-one Kaspa app for encrypted chats, on-chain posts, wallet payments, usernames, and games. No accounts - your public key is your identity.",
-	"link": "https://home.kachat.app",
-	"logo": "https://kaspahub.org/assets/logos/k.webp",
-	"features": ["reviewed", "wallet", "selfCustodial", "kasDomains", "desktop", "web", "mobile"]
+	"name": "Kasanova",
+	"description": "Modern, non-custodial DeFi wallet for Kaspa, featuring domain support and a Layer 1 on-chain marketplace for seamless digital asset management.",
+	"link": "https://kasanova.app",
+	"logo": "https://kaspahub.org/assets/logos/kasanova.webp",
+	"features": ["reviewed", "wallet", "selfCustodial", "krc20", "kasDomains", "mobile"]
 },
 {
 	"name": "Kurncy",
@@ -307,6 +286,34 @@ const items = [
 	"link": "https://kaskeeper.vercel.app",
 	"logo": "https://kaspahub.org/assets/logos/kaskeeperwallet.webp",
 	"features": ["reviewed", "wallet", "selfCustodial", "krc20", "mobile", "browserExtension"]
+},
+{
+	"name": "Kaspa Kinetic",
+	"description": "Native open-source Android wallet for Kaspa with no-code L1 covenants, BlockDAG visualizer, and portfolio tracking.",
+	"link": "https://github.com/KaspaKinetic/Kaspa-Kinetic",
+	"logo": "https://kaspahub.org/assets/logos/kaspakinetic.webp",
+	"features": ["wallet", "openSource", "selfCustodial", "mobile", "kasDomains"]
+}
+{
+	"name": "CLI Wallet",
+	"description": "Command-line wallet for users who prefer managing keys and transactions directly from the terminal. Supports both native Rust and WASM web interfaces.",
+	"link": "https://github.com/kaspanet/rusty-kaspa/tree/master/wallet",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "desktop"]
+},
+{
+	"name": "K",
+	"description": "All-in-one Kaspa app for encrypted chats, on-chain posts, wallet payments, usernames, and games. No accounts - your public key is your identity.",
+	"link": "https://home.kachat.app",
+	"logo": "https://kaspahub.org/assets/logos/k.webp",
+	"features": ["reviewed", "wallet", "selfCustodial", "kasDomains", "desktop", "web", "mobile"]
+},
+{
+	"name": "KasTip",
+	"description": "Browser extension that adds a tip button on every X profile. Send KAS directly to creators - non-custodial, peer-to-peer, no fees.",
+	"link": "https://kastip.app",
+	"logo": "https://kaspahub.org/assets/logos/kastip.webp",
+	"features": ["reviewed", "wallet", "selfCustodial", "mobile"]
 },
 {
 	"name": "Kaspacom Wallet",
@@ -330,32 +337,32 @@ const items = [
 	"features": ["wallet", "openSource", "selfCustodial", "web"]
 },
 {
-	"name": "Kaspire",
-	"description": "Open-source, self-custody Kaspa wallet for Android and browser, with Layer 1 and Layer 2 token support, WalletConnect, BIP39 passphrases, and Argon2id.",
-	"link": "https://kaspire.kaslab.space",
-	"logo": "https://kaspahub.org/assets/logos/kaspire.webp",
-	"features": ["reviewed", "wallet", "selfCustodial", "openSource", "mobile", "browserExtension", "kasDomains", "krc20", "krc721", "tokens"],
-},
-{
-	"name": "KasTip",
-	"description": "Browser extension that adds a tip button on every X profile. Send KAS directly to creators - non-custodial, peer-to-peer, no fees.",
-	"link": "https://kastip.app",
-	"logo": "https://kaspahub.org/assets/logos/kastip.webp",
-	"features": ["reviewed", "wallet", "selfCustodial", "mobile"]
-},
-{
-	"name": "Kasanova",
-	"description": "Modern, non-custodial DeFi wallet for Kaspa, featuring domain support and a Layer 1 on-chain marketplace for seamless digital asset management.",
-	"link": "https://kasanova.app",
-	"logo": "https://kaspahub.org/assets/logos/kasanova.webp",
-	"features": ["reviewed", "wallet", "selfCustodial", "krc20", "kasDomains", "mobile"]
-},
-{
 	"name": "Dagger",
 	"description": "Telegram-based trading wallet for the Kaspa ecosystem, with token trading across multiple venues, buy and sell orders, limit orders, and automation.",
 	"link": "https://daggertrade.com/",
 	"logo": "https://kaspahub.org/assets/logos/daggertrade.webp",
 	"features": ["reviewed", "wallet", "selfCustodial", "tokens", "telegram"],
+},
+{
+	"name": "OKX Wallet",
+	"description": "User-friendly DeFi wallet by OKX, a tier 1 exchange, audited by SlowMist & Certik, supports secure crypto management across multiple chains.",
+	"link": "https://web3.okx.com",
+	"logo": "https://kaspahub.org/assets/logos/okxwallet.webp",
+	"features": ["reviewed", "wallet", "selfCustodial", "multiChain", "mobile", "browserExtension"]
+},
+{
+	"name": "HASHWallet",
+	"description": "Award-winning NFC contactless cold wallet smart card featuring unlimited seed phrases and private keys on a single device, EAL6+ security, and no firmware updates.",
+	"link": "https://www.gethashwallet.com",
+	"logo": "https://kaspahub.org/assets/logos/hashwallet.webp",
+	"features": ["wallet", "multiChain", "selfCustodial", "hardware", "mobile"]
+},
+{
+	"name": "ELLIPAL",
+	"description": "Air-gapped cold storage hardware wallet with EAL5+ secure element and anti-tamper self-destruct protection. Supports Kaspa and Kasplex L2.",
+	"link": "https://www.ellipal.com",
+	"logo": "https://kaspahub.org/assets/logos/ellipal.webp",
+	"features": ["wallet", "multiChain", "selfCustodial", "hardware", "mobile"]
 },
 {
 	"name": "Coin Wallet",

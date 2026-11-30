@@ -29,6 +29,14 @@
   "added": 1776211200
 },
 {
+  "name": "KrokoSwap",
+  "description": "Decentralized exchange on Kasplex where users can swap tokens instantly with Uniswap V2 and V3 support, concentrated liquidity pools, smart routing, and seamless native KAS handling.",
+  "link": "https://krokoswap.io",
+  "logo": "https://kaspahub.org/assets/logos/krokoswap.webp",
+  "features": ["layer2", "dex"],
+  "added": 1776211200
+},
+{
   "name": "Stroem Finance",
   "description": "A decentralized P2P atomic swap protocol on Kaspa, enabling fast, secure, and trustless cross-chain trading without intermediaries.",
   "link": "https://stroem.finance",
@@ -515,6 +523,14 @@
   "link": "https://whitebit.com",
   "logo": "https://kaspahub.org/assets/logos/archive/whitebit.webp",
   "features": ["cex", "googleApplePay", "futuresTrading", "withdrawals"]
+},
+{
+  "name": "Neoxa Exchange",
+  "description": "Neoxa Exchange is the official trading platform developed by the Neoxa team. Launched in 2026, it offers multi-chain spot trading and a wNEOX bridge.",
+  "link": "https://neoxa.exchange",
+  "logo": "https://kaspahub.org/assets/logos/neoxa.webp",
+  "features": ["cex"],
+  "added": 1791061200
 },
 {
   "name": "CoinEx",
