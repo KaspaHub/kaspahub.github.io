@@ -853,7 +853,15 @@ async function renderMarket() {
   const sym = pairSymbol();
   const pairLabel = `KAS/${sym}`;
   const venue = m?.program?.skeleton || "Market";
-  const marketLink = venueTradeUrl(venue, tokenId);
+  let tradeId = tokenId;
+  const vLower = String(venue).toLowerCase();
+  if (vLower.includes("kforge") && !vLower.includes("kasforge")) {
+    try {
+      const kf = await fetchJson(`https://api.kforge.xyz/v6/tokens/${encodeURIComponent(tokenId)}`, { notFound: null });
+      if (kf?.rungCovId) tradeId = kf.rungCovId;
+    } catch {}
+  }
+  const marketLink = venueTradeUrl(venue, tradeId);
 
   let priceKas = null;
   if (m && !m.unpriced_reason && m.spot_num_sompi != null && m.spot_den != null && Number(m.spot_den) !== 0) {

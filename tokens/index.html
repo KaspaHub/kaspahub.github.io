@@ -798,7 +798,7 @@ async function updateStatsPanel() {
             const fdvUsd = kasToUsd(getFdvKas(token));
             return (
                 holders > 30 &&
-                fdvUsd >= 7000
+                fdvUsd >= 5000
             );
         })
         .sort((a, b) => (b.ratio - a.ratio) || (getVolumeKas(b.token) - getVolumeKas(a.token)))
