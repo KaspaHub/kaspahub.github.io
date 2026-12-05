@@ -449,7 +449,7 @@
 	"description": "Open protocol for cryptographic spending limits and delegated grants for autonomous AI agents on Kaspa. Limits are compiled into covenant scripts so consensus rejects out-of-bound spends.",
 	"link": "https://www.wardaprotocol.com",
 	"logo": "https://kaspahub.org/assets/logos/wardaprotocol.webp",
-	"features": ["development"],
+	"features": ["development", "ai"],
 	"added": 1789074000
 },
 {
@@ -851,7 +851,7 @@
 	"description": "Pay-per-prompt AI service. Access powerful text and image generation models anonymously. No subscription needed, no account required. Pay only for what you use, with support for crypto and card payments.",
 	"link": "https://nano-gpt.com",
 	"logo": "https://kaspahub.org/assets/logos/nano-gpt.webp",
-	"features": ["reviewed"]
+	"features": ["reviewed", "ai"]
 },
 {
 	"name": "Crypto Corner Shop",
@@ -2523,6 +2523,22 @@
 	"added": 1792499934
 },
 {
+	"name": "NoirTrade",
+	"description": "NoirTrade is a Japan-based privacy-focused trading platform founded in 2026, offering no-KYC crypto spot trading with global access.",
+	"link": "https://noirtrade.com",
+	"logo": "https://kaspahub.org/assets/logos/noirtrade.webp",
+	"features": ["cex", "noKyc", "withdrawals"],
+	"added": 1795894258
+},
+{
+	"name": "SwapDusk",
+	"description": "SwapDusk is a privacy-focused crypto swap platform founded in 2026, offering no-account, no-KYC instant exchanges at live order-book rates with support for privacy coins.",
+	"link": "https://swapdusk.com",
+	"logo": "https://kaspahub.org/assets/logos/swapdusk.webp",
+	"features": ["cex", "noKyc", "swap", "withdrawals"],
+	"added": 1796504326
+},
+{
 	"name": "BigONE",
 	"description": "BigONE is a Seychelles-based trading platform founded in 2017, providing crypto trading and investment services.",
 	"link": "https://www.bigone.com",
@@ -2563,13 +2579,5 @@
 	"link": "https://wirexapp.com",
 	"logo": "https://kaspahub.org/assets/logos/wirex.webp",
 	"features": ["cex"]
-},
-{
-	"name": "NoirTrade",
-	"description": "NoirTrade is a Japan-based privacy-focused trading platform founded in 2026, offering no-KYC crypto spot trading with global access.",
-	"link": "https://noirtrade.com",
-	"logo": "https://kaspahub.org/assets/logos/noirtrade.webp",
-	"features": ["cex", "noKyc", "withdrawals"],
-	"added": 1795894258
 }
 ]
