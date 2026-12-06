@@ -39,6 +39,19 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <script defer src="https://cdn.jsdelivr.net/gh/kaspahub/kaspahub.github.io@main/assets/scripts/qr-code-styling.min.js"></script>
 <script defer src="/assets/scripts/explorer.js"></script>
 
+<style>
+#ioTables, #tokenTables {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+@media (max-width: 768px) {
+  #ioTables, #tokenTables {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
 </head>
 <body>
 <nav aria-label="Main Navigation"><div class="navTop"><input type="checkbox" id="menuCheck" aria-label="Toggle navigation menu" onchange="menu()" /><a id="title" href="/" aria-label="Home">Kaspa Hub</a></div><div class="navLinks widescreen-only"><a class="navTag" href="/posts/">Articles</a><a class="navTag" href="/news/">News</a><a class="navTag" href="/ecosystem/">Ecosystem</a><a class="navTag" href="/explorer/">Explorer</a><a class="navTag" href="/tokens/">Tokens</a></div><div class="navActions"><a id="priceTag" aria-live="polite" href="/price/"></a><input type="checkbox" id="themeCheck" aria-label="Toggle dark mode" onchange="theme()" /></div></nav>
@@ -107,8 +120,8 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
           <div class="v" id="blueScore">-</div>
         </div>
         <div class="row">
-          <div class="k">Inputs / outputs</div>
-          <div class="v" id="ioCount">-</div>
+          <div class="k">Confirmations</div>
+          <div class="v" id="confirmations">-</div>
         </div>
         <div class="row">
           <div class="k">Status</div>
@@ -120,45 +133,84 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 
   <div class="tabs" role="tablist" aria-label="Transaction tabs">
     <button class="tab active" data-tab="tabTransfers">Transfers</button>
-    <button class="tab" data-tab="tabIO">I/O</button>
-    <button class="tab" data-tab="tabDetails">Details</button>
+    <button class="tab" data-tab="tabIO">Details</button>
     <button class="tab" data-tab="tabPayload">Payload</button>
   </div>
 
   <div id="tabTransfers" class="tabPanel active" aria-label="Transfers panel">
     <div class="theme-1" style="border-radius: 0px 20px 20px 20px;">
-      <h4>Transfers</h4>
-      <div class="tableWrap">
-        <table>
-          <thead>
-            <tr>
-              <th style="text-align: center;">From</th>
-              <th style="text-align: center;">To</th>
-              <th style="text-align: center;">Asset</th>
-            </tr>
-          </thead>
-          <tbody id="transferRows">
-            <tr>
-              <td colspan="3" class="muted">-</td>
-            </tr>
-          </tbody>
-        </table>
+      <h4 style="margin-bottom: 0.75rem;">Kaspa Transfers</h4>
+      <div id="ioTables" class="d-grid">
+        <div class="panel">
+          <div class="tableWrap">
+            <table>
+              <thead>
+                <tr>
+                  <th id="inputCountHeader">Inputs (0)</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody id="inputRows">
+                <tr><td colspan="2" class="muted">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="tableWrap">
+            <table>
+              <thead>
+                <tr>
+                  <th id="outputCountHeader">Outputs (0)</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody id="outputRows">
+                <tr><td colspan="2" class="muted">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <h4 style="margin-top: 1.5rem; margin-bottom: 0.75rem;">Token Transfers</h4>
+      <div id="tokenTables" class="d-grid" style="display: none;">
+        <div class="panel">
+          <div class="tableWrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>From</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody id="tokenFromRows">
+                <tr><td colspan="2" class="muted">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="tableWrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>To</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody id="tokenToRows">
+                <tr><td colspan="2" class="muted">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
-  <div id="tabIO" class="tabPanel" aria-label="Inputs & Outputs panel">
+  <div id="tabIO" class="tabPanel" aria-label="Details panel">
     <div class="theme-1" style="border-radius: 0px 20px 20px 20px;">
-      <h4>Inputs & Outputs</h4>
-      <div id="ioRows">
-        <div class="muted">-</div>
-      </div>
-    </div>
-  </div>
-
-  <div id="tabDetails" class="tabPanel" aria-label="Details panel">
-    <div class="theme-1" style="border-radius: 0px 20px 20px 20px;">
-      <h4>Transaction information</h4>
+      <h4 style="margin-bottom: 0.75rem;">Transaction information</h4>
       <div class="tableWrap">
         <table>
           <tbody id="detailsRows">
@@ -169,12 +221,16 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
           </tbody>
         </table>
       </div>
+      <h4 style="margin-top: 1.5rem; margin-bottom: 0.75rem;">Inputs & outputs</h4>
+      <div id="ioRows">
+        <div class="muted">-</div>
+      </div>
     </div>
   </div>
 
   <div id="tabPayload" class="tabPanel" aria-label="Payload panel">
     <div class="theme-1" style="border-radius: 0px 20px 20px 20px;">
-      <h4>Payload</h4>
+      <h4 style="margin-bottom: 0.75rem;">Payload</h4>
       <div id="payloadContent">-</div>
     </div>
   </div>
@@ -228,16 +284,19 @@ const BECH32_CHARSET = "qpzry9x8gf2tvdw0s3jn54khce6mua7l";
 const hdrSub = document.getElementById("hdrSub");
 const totalSent = document.getElementById("totalSent");
 const fee = document.getElementById("fee");
-const ioCount = document.getElementById("ioCount");
 const status = document.getElementById("status");
 const massEl = document.getElementById("mass");
 const blueScore = document.getElementById("blueScore");
+const confirmations = document.getElementById("confirmations");
 const blockTime = document.getElementById("blockTime");
 const acceptingBlockTime = document.getElementById("acceptingBlockTime");
 const ioRows = document.getElementById("ioRows");
 const detailsRows = document.getElementById("detailsRows");
 const payloadContent = document.getElementById("payloadContent");
-const transferRows = document.getElementById("transferRows");
+const inputRows = document.getElementById("inputRows");
+const outputRows = document.getElementById("outputRows");
+const inputCountHeader = document.getElementById("inputCountHeader");
+const outputCountHeader = document.getElementById("outputCountHeader");
 const explorerPic = document.getElementById("explorerPic");
 
 let currentTxId = "";
@@ -322,13 +381,30 @@ async function renderSummary(json, totals, inputs, outputs) {
 
   totalSent.innerHTML = `${transferredFiat} <span class="muted" style="font-size: 0.9em;">(${formatKas(totals.totalTransferred, 2)})</span>`;
   fee.innerHTML = `${feeFiat} <span class="muted" style="font-size: 0.9em;">(${formatKas(totals.fee, 2)})</span>`;
-  ioCount.textContent = `${(inputs || []).length} / ${outputs.length}`;
   status.textContent = json.is_accepted ? "Accepted" : "Not accepted";
 
   massEl.textContent = withSeparators(json.mass) || "-";
   blueScore.textContent = withSeparators(json.accepting_block_blue_score) || "-";
   blockTime.textContent = formatDate(json.block_time, true);
   acceptingBlockTime.textContent = formatDate(json.accepting_block_time, true);
+
+  let confText = "-";
+  if (json.is_accepted && json.accepting_block_blue_score != null) {
+    try {
+      const tipRes = await fetch("https://api.kaspa.org/info/virtual-chain-blue-score");
+      if (tipRes.ok) {
+        const tipJson = await tipRes.json();
+        const current = Number(tipJson.blueScore);
+        const accepting = Number(json.accepting_block_blue_score);
+        if (Number.isFinite(current) && Number.isFinite(accepting)) {
+          confText = withSeparators(Math.max(0, current - accepting));
+        }
+      }
+    } catch {}
+  } else if (!json.is_accepted) {
+    confText = "0";
+  }
+  confirmations.textContent = confText;
 }
 
 function kaspaPolymod(values) {
@@ -438,10 +514,6 @@ function assetHtml(meta) {
   return `<a href="/token/?q=${encodeURIComponent(meta.id)}">${label}</a>`;
 }
 
-function tokenMovementRow(meta, fromHtml, toHtml) {
-  return `<tr><td>${fromHtml}</td><td style="text-align: left;">${toHtml}</td><td>${assetHtml(meta)}</td></tr>`;
-}
-
 async function fetchKcc20Tx(txid) {
   const res = await fetch(`${KASCOV_DATA}/tx/${txid}.json`);
   if (!res.ok) return null;
@@ -537,69 +609,14 @@ function resolvedOwnerFrom(ev, soleUser) {
   return soleUser;
 }
 
-function rowFromMovement(ev, meta, trade, soleUser) {
-  const kind = String(ev.token_kind || "").toLowerCase();
-  const dec = ev.display_decimals != null ? Number(ev.display_decimals) : meta.decimals;
-  const amount = transferAmountForMovement(ev, trade);
-  const amt = formatTokenAmount(amount, dec);
-
-  const ownerFrom = resolvedOwnerFrom(ev, soleUser);
-  const hasTo = ev.owner_to != null && String(ev.owner_to).length > 0;
-
-  let fromHtml;
-  if (kind === "mint") {
-    fromHtml = `<span class="muted">Mint</span>`;
-  } else if (ownerFrom) {
-    fromHtml = `${linkOwner(ownerFrom)} <span style="color:#ff6b6b">-${amt}</span>`;
-  } else {
-    fromHtml = `<span class="muted">-</span>`;
-  }
-
-  let toHtml;
-  if (kind === "burn") {
-    toHtml = `<span class="muted">Burn</span>`;
-  } else if (hasTo) {
-    toHtml = `${linkOwner(ev.owner_to)} <span style="color:#2ee59d">+${amt}</span>`;
-  } else {
-    toHtml = `<span class="muted">-</span>`;
-  }
-
-  return tokenMovementRow(meta, fromHtml, toHtml);
-}
-
-function rowsFromMovements(movements, meta, trade, soleUser) {
-  if (!Array.isArray(movements) || !movements.length) return "";
-
-  const grouped = new Map();
-  const order = [];
-  for (const ev of movements) {
-    const kind = String(ev.token_kind || "").toLowerCase();
-    const from = resolvedOwnerFrom(ev, soleUser);
-    const to = ev.owner_to != null ? String(ev.owner_to) : "";
-    const key = `${kind}\0${from}\0${to}`;
-    if (!grouped.has(key)) {
-      grouped.set(key, {
-        token_kind: kind,
-        owner_from: from || undefined,
-        owner_to: to || undefined,
-        amount: 0n,
-        display_decimals: ev.display_decimals
-      });
-      order.push(key);
-    }
-    const g = grouped.get(key);
-    g.amount += transferAmountForMovement(ev, trade);
-    if (ev.display_decimals != null) g.display_decimals = ev.display_decimals;
-  }
-
-  return order.map(key => {
-    const g = grouped.get(key);
-    return rowFromMovement(g, meta, null, soleUser);
-  }).join("");
-}
-
 async function renderKcc20Transfers(txid, cov) {
-  if (!cov) return "";
+  const tokenTables = document.getElementById("tokenTables");
+  if (!tokenTables) return;
+
+  if (!cov) {
+    tokenTables.style.display = "none";
+    return;
+  }
 
   const actions = Array.isArray(cov.token_actions) ? cov.token_actions : [];
   const tokenIds = [...new Set([
@@ -607,7 +624,10 @@ async function renderKcc20Transfers(txid, cov) {
     cov.trade && cov.trade.token_id
   ].filter(Boolean))];
 
-  if (!tokenIds.length) return "";
+  if (!tokenIds.length) {
+    tokenTables.style.display = "none";
+    return;
+  }
 
   const userOwners = new Set();
   for (const a of actions) {
@@ -616,8 +636,13 @@ async function renderKcc20Transfers(txid, cov) {
   }
   const soleUser = userOwners.size === 1 ? [...userOwners][0] : "";
 
-  const rows = await Promise.all(tokenIds.map(async (tokenId) => {
+  const fromRows = [];
+  const toRows = [];
+
+  for (const tokenId of tokenIds) {
     const tokenActions = actions.filter(a => String(a.token_id || "") === String(tokenId));
+    if (!tokenActions.length) continue;
+
     const sample = tokenActions[0] || {};
     const trade = cov.trade && String(cov.trade.token_id) === String(tokenId) ? cov.trade : null;
     const meta = await fetchTokenMeta(
@@ -625,69 +650,137 @@ async function renderKcc20Transfers(txid, cov) {
       sample.name || (trade ? trade.token_name : null),
       sample.display_decimals != null ? Number(sample.display_decimals) : undefined
     );
+    const ticker = assetHtml(meta);
 
-    if (tokenActions.length) {
-      return rowsFromMovements(tokenActions, meta, trade, soleUser);
+    const grouped = new Map();
+    const order = [];
+    for (const ev of tokenActions) {
+      const kind = String(ev.token_kind || "").toLowerCase();
+      const from = resolvedOwnerFrom(ev, soleUser);
+      const to = ev.owner_to != null ? String(ev.owner_to) : "";
+      const key = `${kind}\0${from}\0${to}`;
+      if (!grouped.has(key)) {
+        grouped.set(key, {
+          token_kind: kind,
+          owner_from: from || undefined,
+          owner_to: to || undefined,
+          amount: 0n,
+          display_decimals: ev.display_decimals
+        });
+        order.push(key);
+      }
+      const g = grouped.get(key);
+      g.amount += transferAmountForMovement(ev, trade);
+      if (ev.display_decimals != null) g.display_decimals = ev.display_decimals;
     }
-    return "";
-  }));
 
-  return rows.join("");
-}
+    for (const key of order) {
+      const g = grouped.get(key);
+      const dec = g.display_decimals != null ? Number(g.display_decimals) : meta.decimals;
+      const amt = formatTokenAmount(g.amount, dec);
+      const kind = g.token_kind;
 
-async function renderTransfers(json, totals) {
-  const inputs = Array.isArray(json.inputs) ? [...json.inputs] : [];
-  const outputs = Array.isArray(json.outputs) ? [...json.outputs] : [];
-  const txid = json.transaction_id || currentTxId;
+      let fromOwnerHtml;
+      if (kind === "mint") {
+        fromOwnerHtml = `<span class="muted">Mint</span>`;
+      } else if (g.owner_from) {
+        fromOwnerHtml = linkOwner(g.owner_from);
+      } else {
+        fromOwnerHtml = `<span class="muted">-</span>`;
+      }
 
-  let cov = null;
-  try {
-    cov = await fetchKcc20Tx(txid);
-  } catch {}
+      let toOwnerHtml;
+      if (kind === "burn") {
+        toOwnerHtml = `<span class="muted">Burn</span>`;
+      } else if (g.owner_to) {
+        toOwnerHtml = linkOwner(g.owner_to);
+      } else {
+        toOwnerHtml = `<span class="muted">-</span>`;
+      }
 
-  let tokenHtml = "";
-  try {
-    tokenHtml = await renderKcc20Transfers(txid, cov);
-  } catch {}
+      fromRows.push({
+        amount: g.amount,
+        html: `<tr><td class="who">${fromOwnerHtml}</td><td style="color:#ff6b6b">${amt} ${ticker}</td></tr>`
+      });
 
-  if (inputs.length === 0 && outputs.length === 0 && !tokenHtml) {
-    transferRows.innerHTML = '<tr><td colspan="3" class="muted">No transfers to display</td></tr>';
+      toRows.push({
+        amount: g.amount,
+        html: `<tr><td class="who">${toOwnerHtml}</td><td style="color:#2ee59d">${amt} ${ticker}</td></tr>`
+      });
+    }
+  }
+
+  if (!fromRows.length && !toRows.length) {
+    tokenTables.style.display = "none";
     return;
   }
 
-  const fromTotals = new Map();
-  inputs.forEach((inp) => {
-    const owner = inp.previous_outpoint_address || inp.previous_outpoint_resolved?.script_public_key_address || "-";
-    const amt = BigInt(inp.previous_outpoint_amount ?? inp.previous_outpoint_resolved?.amount ?? 0);
-    fromTotals.set(owner, (fromTotals.get(owner) || 0n) + amt);
+  fromRows.sort((a, b) => {
+    if (a.amount > b.amount) return -1;
+    if (a.amount < b.amount) return 1;
+    return 0;
   });
-  const toTotals = new Map();
-  outputs.forEach((out) => {
-    const owner = out.script_public_key_address || "-";
-    const amt = BigInt(out.amount ?? 0);
-    toTotals.set(owner, (toTotals.get(owner) || 0n) + amt);
+  toRows.sort((a, b) => {
+    if (a.amount > b.amount) return -1;
+    if (a.amount < b.amount) return 1;
+    return 0;
   });
-  const fromSorted = [...fromTotals.entries()].sort((a, b) => (b[1] > a[1] ? 1 : b[1] < a[1] ? -1 : 0));
-  const toSorted = [...toTotals.entries()].sort((a, b) => (b[1] > a[1] ? 1 : b[1] < a[1] ? -1 : 0));
 
-  let fromContent = '';
+  document.getElementById("tokenFromRows").innerHTML = fromRows.map(r => r.html).join("") || `<tr><td colspan="2" class="muted">-</td></tr>`;
+  document.getElementById("tokenToRows").innerHTML = toRows.map(r => r.html).join("") || `<tr><td colspan="2" class="muted">-</td></tr>`;
+  tokenTables.style.display = "";
+}
+
+async function renderTransfers(json, totals) {
+  const inputs = Array.isArray(json.inputs) ? json.inputs : [];
+  const outputs = Array.isArray(json.outputs) ? json.outputs : [];
+
+  if (inputCountHeader) inputCountHeader.textContent = `Inputs (${inputs.length})`;
+  if (outputCountHeader) outputCountHeader.textContent = `Outputs (${outputs.length})`;
+
   if (inputs.length === 0) {
-    fromContent = '<span class="muted">Block reward</span>';
+    inputRows.innerHTML = `<tr><td colspan="2" class="muted">Block reward</td></tr>`;
   } else {
-    fromContent = fromSorted.map(([owner, amt]) => `${linkOwner(owner)} <span style="color:#ff6b6b">-${formatKasAmount(amt)}</span>`).join('<br>');
+    const sortedInputs = inputs.map((inp) => {
+      const owner = inp.previous_outpoint_address || inp.previous_outpoint_resolved?.script_public_key_address || "-";
+      const amt = BigInt(inp.previous_outpoint_amount ?? inp.previous_outpoint_resolved?.amount ?? 0);
+      return { owner, amt };
+    }).sort((a, b) => {
+      if (a.amt > b.amt) return -1;
+      if (a.amt < b.amt) return 1;
+      return 0;
+    });
+
+    inputRows.innerHTML = sortedInputs.map(({ owner, amt }) => {
+      return `<tr><td class="who">${linkOwner(owner)}</td><td style="color:#ff6b6b">${formatKasAmount(amt)} KAS</td></tr>`;
+    }).join("");
   }
 
-  let toContent = '';
   if (outputs.length === 0) {
-    toContent = '<span class="muted">Burned</span>';
+    outputRows.innerHTML = `<tr><td colspan="2" class="muted">Burned</td></tr>`;
   } else {
-    toContent = toSorted.map(([owner, amt]) => `${linkOwner(owner)} <span style="color:#2ee59d">+${formatKasAmount(amt)}</span>`).join('<br>');
+    const sortedOutputs = outputs.map((out) => {
+      const owner = out.script_public_key_address || "-";
+      const amt = BigInt(out.amount ?? 0);
+      return { owner, amt };
+    }).sort((a, b) => {
+      if (a.amt > b.amt) return -1;
+      if (a.amt < b.amt) return 1;
+      return 0;
+    });
+
+    outputRows.innerHTML = sortedOutputs.map(({ owner, amt }) => {
+      return `<tr><td class="who">${linkOwner(owner)}</td><td style="color:#2ee59d">${formatKasAmount(amt)} KAS</td></tr>`;
+    }).join("");
   }
 
-  const kasRow = (inputs.length || outputs.length)
-    ? `<tr><td>${fromContent}</td><td style="text-align: left;">${toContent}</td><td>KAS</td></tr>`
-    : "";
-  transferRows.innerHTML = tokenHtml + kasRow || '<tr><td colspan="3" class="muted">No transfers to display</td></tr>';
+  try {
+    const cov = await fetchKcc20Tx(currentTxId);
+    await renderKcc20Transfers(currentTxId, cov);
+  } catch {
+    const tokenTables = document.getElementById("tokenTables");
+    if (tokenTables) tokenTables.style.display = "none";
+  }
 }
 
 function renderIORows(inputs, outputs, txid) {
@@ -695,13 +788,13 @@ function renderIORows(inputs, outputs, txid) {
   if (Array.isArray(inputs) && inputs.length > 0) {
     inputs.forEach((inp, i) => {
       const jsonStr = JSON.stringify(inp, null, 2);
-      html += `<div><h5>Input ${i}:</h5><pre>${escHtml(jsonStr)}</pre></div>`;
+      html += `<details><summary>Input ${i}</summary><pre>${escHtml(jsonStr)}</pre></details>`;
     });
   }
   if (Array.isArray(outputs) && outputs.length > 0) {
     outputs.forEach((out, i) => {
       const jsonStr = JSON.stringify(out, null, 2);
-      html += `<div><h5>Output ${i}:</h5><pre>${escHtml(jsonStr)}</pre></div>`;
+      html += `<details><summary>Output ${i}</summary><pre>${escHtml(jsonStr)}</pre></details>`;
     });
   }
   if (html === '') {
@@ -711,14 +804,16 @@ function renderIORows(inputs, outputs, txid) {
 }
 
 function renderDetails(json) {
-  let html = `
-    <tr><td>Subnetwork ID</td><td>${escHtml(json.subnetwork_id) || "-"}</td></tr>
-    <tr><td>Transaction ID</td><td>${escHtml(json.transaction_id) || "-"}</td></tr>
-    <tr><td>Hash</td><td>${escHtml(json.hash) || "-"}</td></tr>
-    <tr><td>Accepting block hash</td><td>${linkBlock(json.accepting_block_hash, false) || "-"}</td></tr>
-    <tr><td>Block hashes</td><td>${Array.isArray(json.block_hash) ? `<details><summary class="expandable-row muted">Block hashes (${json.block_hash.length})</summary>${json.block_hash.map(h => linkBlock(h, false)).join("<br>")}</details>` : "-"}</td></tr>
+  const blockHashes = Array.isArray(json.block_hash)
+    ? `<details><summary class="expandable-row muted">Block hashes (${json.block_hash.length})</summary>${json.block_hash.map(h => linkBlock(h, false)).join("<br>")}</details>`
+    : "-";
+
+  detailsRows.innerHTML = `
+    <tr><td class="k">Subnetwork ID</td><td class="v">${escHtml(json.subnetwork_id) || "-"}</td></tr>
+    <tr><td class="k">Hash</td><td class="v">${escHtml(json.hash) || "-"}</td></tr>
+    <tr><td class="k">Accepting block hash</td><td class="v">${linkBlock(json.accepting_block_hash, false) || "-"}</td></tr>
+    <tr><td class="k">Block hashes</td><td class="v">${blockHashes}</td></tr>
   `;
-  detailsRows.innerHTML = html;
 }
 
 function renderPayload(payload) {
@@ -795,10 +890,7 @@ async function runSearch(inputTxId) {
       }
     }
   } catch (err) {
-    // addToast("Error", "Could not load transaction data.");
     window.location.href = '/block/?q=' + txid;
-    // resetUI();
-    // BUSY = false;
     return;
   }
 
@@ -818,16 +910,25 @@ async function runSearch(inputTxId) {
 function resetUI() {
   totalSent.textContent = "-";
   fee.textContent = "-";
-  ioCount.textContent = "-";
   status.textContent = "-";
   massEl.textContent = "-";
   blueScore.textContent = "-";
+  confirmations.textContent = "-";
   blockTime.textContent = "-";
   acceptingBlockTime.textContent = "-";
-  transferRows.innerHTML = `<tr><td colspan="3" class="muted">-</td></tr>`;
+  if (inputCountHeader) inputCountHeader.textContent = "Inputs (0)";
+  if (outputCountHeader) outputCountHeader.textContent = "Outputs (0)";
+  inputRows.innerHTML = `<tr><td colspan="2" class="muted">-</td></tr>`;
+  outputRows.innerHTML = `<tr><td colspan="2" class="muted">-</td></tr>`;
   ioRows.innerHTML = `<div class="muted">-</div>`;
   detailsRows.innerHTML = `<tr><td class="k">-</td><td class="v">-</td></tr>`;
   payloadContent.textContent = "-";
+  const tokenTables = document.getElementById("tokenTables");
+  if (tokenTables) tokenTables.style.display = "none";
+  const tokenFromRows = document.getElementById("tokenFromRows");
+  const tokenToRows = document.getElementById("tokenToRows");
+  if (tokenFromRows) tokenFromRows.innerHTML = `<tr><td colspan="2" class="muted">-</td></tr>`;
+  if (tokenToRows) tokenToRows.innerHTML = `<tr><td colspan="2" class="muted">-</td></tr>`;
 }
 
 document.getElementById('copyQuery')

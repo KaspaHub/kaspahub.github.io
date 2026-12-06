@@ -98,7 +98,7 @@ function formatKas(net, type = 1, wrap = false) {
 
   if (type === 1) {
     result = n.toLocaleString("en-US", {
-      minimumFractionDigits: 8,
+      minimumFractionDigits: 2,
       maximumFractionDigits: 8
     });
 
