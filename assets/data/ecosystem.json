@@ -1487,6 +1487,14 @@
 	"added": 1787961600
 },
 {
+	"name": "kUSDT Wallet",
+	"description": "Self-custodial browser extension wallet for Kaspa L1 with first-class kUSDT support, built-in USDT bridge to Ethereum & BNB Chain, KAS-kUSDT swaps, and liquidity pools.",
+	"link": "https://chromewebstore.google.com/detail/kusdt-wallet/nnncenjlgkigbhjhhkbbmnnofbefenob",
+	"logo": "https://kaspahub.org/assets/logos/kusdtwallet.webp",
+	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "browserExtension"],
+	"added": 1794310006
+},
+{
 	"name": "Kasanova",
 	"description": "Modern, non-custodial DeFi wallet for Kaspa, supporting KRC20 tokens, KNS domains, and a L1 on-chain marketplace for seamless asset management.",
 	"link": "https://kasanova.app",

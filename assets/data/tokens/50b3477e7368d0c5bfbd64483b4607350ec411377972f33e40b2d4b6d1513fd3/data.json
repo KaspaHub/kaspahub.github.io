@@ -1,0 +1,8 @@
+{
+	"name": "kUSDT",
+	"ticker": "KUSDT",
+	"description": "The first native USDT on Kaspa L1. kUSDT is enforced by Kaspa's own consensus through covenants (KCC-20), bridged 1:1 from Ethereum and BNB Chain.",
+	"website": "https://trestly.io",
+	"x": "https://x.com/trestly_io",
+	"telegram": "https://t.me/trestly"
+}
