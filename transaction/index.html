@@ -700,12 +700,12 @@ async function renderKcc20Transfers(txid, cov) {
 
       fromRows.push({
         amount: g.amount,
-        html: `<tr><td class="who">${fromOwnerHtml}</td><td style="color:#ff6b6b">${amt} ${ticker}</td></tr>`
+        html: `<tr><td>${fromOwnerHtml}</td><td style="color:#ff6b6b">${amt} ${ticker}</td></tr>`
       });
 
       toRows.push({
         amount: g.amount,
-        html: `<tr><td class="who">${toOwnerHtml}</td><td style="color:#2ee59d">${amt} ${ticker}</td></tr>`
+        html: `<tr><td>${toOwnerHtml}</td><td style="color:#2ee59d">${amt} ${ticker}</td></tr>`
       });
     }
   }
@@ -752,7 +752,7 @@ async function renderTransfers(json, totals) {
     });
 
     inputRows.innerHTML = sortedInputs.map(({ owner, amt }) => {
-      return `<tr><td class="who">${linkOwner(owner)}</td><td style="color:#ff6b6b">${formatKasAmount(amt)} KAS</td></tr>`;
+      return `<tr><td>${linkOwner(owner)}</td><td style="color:#ff6b6b">${formatKasAmount(amt)} KAS</td></tr>`;
     }).join("");
   }
 
@@ -770,7 +770,7 @@ async function renderTransfers(json, totals) {
     });
 
     outputRows.innerHTML = sortedOutputs.map(({ owner, amt }) => {
-      return `<tr><td class="who">${linkOwner(owner)}</td><td style="color:#2ee59d">${formatKasAmount(amt)} KAS</td></tr>`;
+      return `<tr><td>${linkOwner(owner)}</td><td style="color:#2ee59d">${formatKasAmount(amt)} KAS</td></tr>`;
     }).join("");
   }
 

@@ -202,6 +202,14 @@
 	"added": 1792246149
 },
 {
+	"name": "Katon",
+	"description": "Fair-launch launchpad and permissionless DEX for KCC-20 tokens on Kaspa, featuring zero creator allocation, no mint authority, anti-snipe protection, and rules enforced by covenants.",
+	"link": "https://katon.trade",
+	"logo": "https://kaspahub.org/assets/logos/katon.webp",
+	"features": ["launchpad", "dex"],
+	"added": 1796747128
+},
+{
 	"name": "Kaspafun",
 	"description": "Non-custodial launchpad for tokens on Kaspa, Kasplex L2, and Robinhood Chain, supporting native curves, KRC-20s, and EVM launches approved through your wallet.",
 	"link": "https://kaspafun.xyz",
@@ -364,7 +372,16 @@
 	"description": "A video platform powered by $KAS micropayments that lets creators earn Kaspa through tipping, channel subscriptions, engagement, and paid videos.",
 	"link": "https://kasshi.io",
 	"logo": "https://kaspahub.org/assets/logos/kasshi.webp",
-	"features": ["reviewed", "social"]
+	"features": ["reviewed", "media"],
+	"added": 1772209527
+},
+{
+	"name": "Kasette",
+	"description": "A music and podcast platform. Artists publish while keeping full rights and receive direct listener tips via Ko-fi, PayPal, Patreon, or other cryptos, with 0% taken by the platform.",
+	"link": "https://kasette.app",
+	"logo": "https://kaspahub.org/assets/logos/kasette.webp",
+	"features": ["media"],
+	"added": 1796747844
 },
 {
 	"name": "KasMart",
@@ -451,6 +468,14 @@
 	"logo": "https://kaspahub.org/assets/logos/wardaprotocol.webp",
 	"features": ["development", "ai"],
 	"added": 1789074000
+},
+{
+	"name": "Micro Rewards",
+	"description": "Digital engagement micropayment platform on Kaspa where sponsors can fund verified participation and users can earn $KAS for engaging with sponsored content.",
+	"link": "https://microrewards.io",
+	"logo": "https://kaspahub.org/assets/logos/microrewards.webp",
+	"features": ["earning"],
+	"added": 1796748895
 },
 {
 	"name": "Gembl.Fun",
@@ -1603,6 +1628,14 @@
 	"link": "https://kasperia-doc.github.io",
 	"logo": "https://kaspahub.org/assets/logos/kasperia.webp",
 	"features": ["wallet", "openSource", "selfCustodial", "krc20", "browserExtension"]
+},
+{
+	"name": "Shorless",
+	"description": "The first post-quantum safe, mobile-first Kaspa wallet. Uses covenant opcodes with hash-based one-time signatures and automatic key rotation, avoiding elliptic curves.",
+	"link": "https://shorless.com",
+	"logo": "https://kaspahub.org/assets/logos/shorless.webp",
+	"features": ["wallet", "openSource", "selfCustodial", "mobile"],
+	"added": 1796748433
 },
 {
 	"name": "Enclave",
