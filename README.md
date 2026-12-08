@@ -8,7 +8,7 @@ An open-source, community-driven platform that brings together resources, initia
 </div>
 
 ## New Project Submissions, Reviews & Support
-Have a project to share? We’d love to feature it on Kaspa Hub! You can submit your project on our Discord server or bby using Request Form.
+Have a project to share? We’d love to feature it on Kaspa Hub! You can submit your project through our Discord server or by using the Request Form.
 * [https://discord.gg/7umFvjcANE](https://discord.gg/7umFvjcANE)
 * [https://kaspahub.org/submit/](https://kaspahub.org/submit/)
 
