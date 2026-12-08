@@ -202,6 +202,14 @@
 	"added": 1792246149
 },
 {
+	"name": "Gazbi.Fun",
+	"description": "A token launchpad on Kaspa built for creators. Allows projects to set custom buy/sell trading fees and retain those fees as sustainable income to fund ongoing development beyond initial token sales.",
+	"link": "https://gazbi.fun",
+	"logo": "https://kaspahub.org/assets/logos/gazbi.webp",
+	"features": ["launchpad"],
+	"added": 1796752300
+},
+{
 	"name": "Katon",
 	"description": "Fair-launch launchpad and permissionless DEX for KCC-20 tokens on Kaspa, featuring zero creator allocation, no mint authority, anti-snipe protection, and rules enforced by covenants.",
 	"link": "https://katon.trade",
@@ -406,12 +414,27 @@
 	"added": 1784592000
 },
 {
+	"name": "KasGate",
+	"description": "Zero-code HTTP 402 (x402) pay-per-call API gateway on Kaspa. Merchants paste any upstream API URL, set a price in $KAS, and get a live proxy; developers and AI agents pay per request on-chain with non-custodial settlement.",
+	"link": "https://kasgate.dagvault.io",
+	"logo": "https://kaspahub.org/assets/logos/kasgate.webp",
+	"features": ["development"],
+	"added": 1796752322
+},
+{
 	"name": "FrostCard",
 	"description": "The first fully open-source NFC cold storage hardware wallet built exclusively for Kaspa. Features EAL6+ secure elements, auditable JavaCard applet, and on-chain covenants for programmable spending rules.",
 	"link": "https://frostcard.io",
 	"logo": "https://kaspahub.org/assets/logos/frostcard.webp",
 	"features": ["cryptoCard"],
 	"added": 1776211200
+},
+{
+	"name": "Stroem Finance",
+	"description": "A decentralized P2P atomic swap protocol on Kaspa, enabling fast, secure, and trustless cross-chain trading without intermediaries.",
+	"link": "https://stroem.finance",
+	"logo": "https://kaspahub.org/assets/logos/stroem.webp",
+	"features": ["bridge"]
 },
 {
 	"name": "Stag Hunt",
@@ -436,14 +459,6 @@
 	"logo": "https://kaspahub.org/assets/logos/kaspacell.webp",
 	"features": ["utilities"],
 	"added": 1796067216
-},
-{
-	"name": "Kaskly",
-	"description": "Non-custodial creator toolkit on Kaspa for paid messages and prize drops. Attach KAS to a message - recipients claim by replying, or funds refund automatically via on-chain covenants.",
-	"link": "https://www.kaskly.app",
-	"logo": "https://kaspahub.org/assets/logos/kaskly.webp",
-	"features": [],
-	"added": 1788987600
 },
 {
 	"name": "KaspaForge",
@@ -596,12 +611,12 @@
 	"added": 1779408000
 },
 {
-  "name": "Koracle",
-  "description": "A named, liable Kaspa oracle that signs facts in public and settles covenants. Verifiable, refundable attestations for prices, events, and on-chain settlement.",
-  "link": "https://koracle.xyz",
-  "logo": "https://kaspahub.org/assets/logos/koracle.webp",
-  "features": ["development"],
-  "added": 1788901200
+	"name": "Koracle",
+	"description": "A named, liable Kaspa oracle that signs facts in public and settles covenants. Verifiable, refundable attestations for prices, events, and on-chain settlement.",
+	"link": "https://koracle.xyz",
+	"logo": "https://kaspahub.org/assets/logos/koracle.webp",
+	"features": ["development"],
+	"added": 1788901200
 },
 {
 	"name": "Arkiv File Storage",
@@ -664,9 +679,9 @@
 	"features": ["reviewed", "social"]
 },
 {
-    "name": "Kaspet",
-    "description": "A living UTXO virtual pet on Kaspa. Hatch, feed, play with, breed, and trade unique pixel-art pets through on-chain interactions.",
-    "link": "https://kaspet.app",
+	"name": "Kaspet",
+	"description": "A living UTXO virtual pet on Kaspa. Hatch, feed, play with, breed, and trade unique pixel-art pets through on-chain interactions.",
+	"link": "https://kaspet.app",
 	"logo": "https://kaspahub.org/assets/logos/kaspet.webp",
 	"features": ["gaming"],
 	"added": 1795258911
@@ -892,13 +907,6 @@
 	"link": "https://www.kaskad.app",
 	"logo": "https://kaspahub.org/assets/logos/kaskad.webp",
 	"features": ["reviewed", "layer2", "lending"]
-},
-{
-	"name": "Spectre Market",
-	"description": "Kaspa’s premier L2 NFT marketplace on Igra, enabling creators to deploy collections, mint NFTs, trade seamlessly, and stake for passive rewards from trading fees and royalties.",
-	"link": "https://spectre.market",
-	"logo": "https://kaspahub.org/assets/logos/spectre.market.webp",
-	"features": ["reviewed", "layer2", "marketplace"]
 },
 {
 	"name": "Proof of Works",
@@ -1389,11 +1397,11 @@
 	"added": 1777507200
 },
 {
-    "name": "BlockDAG City",
-    "description": "Interactive Kaspa Graph Inspector that lets users fly through six glass-built districts or switch to a live graph view. Floating cubes represent real Kaspa mainnet blocks with lines showing parent connections.",
-    "link": "https://blockdag.city",
-    "logo": "https://kaspahub.org/assets/logos/blockdag.city.webp",
-    "features": ["reviewed", "visualizer", "blockExplorer"],
+	"name": "BlockDAG City",
+	"description": "Interactive Kaspa Graph Inspector that lets users fly through six glass-built districts or switch to a live graph view. Floating cubes represent real Kaspa mainnet blocks with lines showing parent connections.",
+	"link": "https://blockdag.city",
+	"logo": "https://kaspahub.org/assets/logos/blockdag.city.webp",
+	"features": ["reviewed", "visualizer", "blockExplorer"],
 	"added": 1795803297
 },
 {

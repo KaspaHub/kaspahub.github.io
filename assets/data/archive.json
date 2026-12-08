@@ -37,11 +37,19 @@
   "added": 1776211200
 },
 {
-  "name": "Stroem Finance",
-  "description": "A decentralized P2P atomic swap protocol on Kaspa, enabling fast, secure, and trustless cross-chain trading without intermediaries.",
-  "link": "https://stroem.finance",
-  "logo": "https://kaspahub.org/assets/logos/stroem.webp",
-  "features": []
+  "name": "Kaskly",
+  "description": "Non-custodial creator toolkit on Kaspa for paid messages and prize drops. Attach KAS to a message - recipients claim by replying, or funds refund automatically via on-chain covenants.",
+  "link": "https://www.kaskly.app",
+  "logo": "https://kaspahub.org/assets/logos/kaskly.webp",
+  "features": [],
+  "added": 1788987600
+},
+{
+  "name": "Spectre Market",
+  "description": "Kaspa’s premier L2 NFT marketplace on Igra, enabling creators to deploy collections, mint NFTs, trade seamlessly, and stake for passive rewards from trading fees and royalties.",
+  "link": "https://spectre.market",
+  "logo": "https://kaspahub.org/assets/logos/spectre.market.webp",
+  "features": ["reviewed", "layer2", "nft", "marketplace"]
 },
 {
   "name": "K100bet",
