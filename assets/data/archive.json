@@ -29,6 +29,28 @@
   "added": 1776211200
 },
 {
+  "name": "Zealous Swap",
+  "description": "The first AMM DEX on Kaspa, pioneering DeFi with lightning-fast, secure token swaps, low fees, seamless decentralized trading, and an innovative NFT-based fee system.",
+  "link": "https://www.zealousswap.com",
+  "logo": "https://kaspahub.org/assets/logos/zealous.webp",
+  "features": ["reviewed", "dex", "layer2"]
+},
+{
+  "name": "Stroem Finance",
+  "description": "A decentralized P2P atomic swap protocol on Kaspa, enabling fast, secure, and trustless cross-chain trading without intermediaries.",
+  "link": "https://stroem.finance",
+  "logo": "https://kaspahub.org/assets/logos/stroem.webp",
+  "features": ["bridge"]
+},
+{
+  "name": "KasRegister",
+  "description": "A free high-speed point-of-sale terminal that turns any phone or browser into a Kaspa POS for accepting native $KAS payments.",
+  "link": "https://kasregister.vercel.app",
+  "logo": "https://kaspahub.org/assets/logos/kasregister.webp",
+  "features": ["reviewed", "development", "payments"],
+  "added": 1792438745
+},
+{
   "name": "KrokoSwap",
   "description": "Decentralized exchange on Kasplex where users can swap tokens instantly with Uniswap V2 and V3 support, concentrated liquidity pools, smart routing, and seamless native KAS handling.",
   "link": "https://krokoswap.io",
@@ -83,6 +105,13 @@
   "features": ["jobs", "marketplace"]
 },
 {
+  "name": "Kaspa Node Map",
+  "description": "A map of public Kaspa nodes providing real-time data on node distribution and status, useful for monitoring network health and launching new nodes.",
+  "link": "https://nodes.kaspa.ws",
+  "logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+  "features": ["reviewed", "visualizer", "utilities"]
+},
+{
   "name": "KasStamp",
   "description": "An open-source service for stamping digital artifacts on Kaspa's Layer-1, providing immutable, timestamped proof-of-existence and verifiable attestations with public or private disclosure options.",
   "link": "https://kasstamp.com",
@@ -90,11 +119,18 @@
   "features": ["reviewed", "utilities"]
 },
 {
-  "name": "OnChain POS",
-  "description": "A professional point-of-sale platform for retail and online businesses to accept cryptocurrency payments directly to their wallet, with real-time on-chain verification.",
-  "link": "https://onchainpos.live",
-  "logo": "https://kaspahub.org/assets/logos/onchainpos.webp",
-  "features": ["reviewed", "development", "payments"]
+  "name": "Kaspa Globe",
+  "description": "Interactive globe showing Kaspa network peers in real-time, with search, stats on nodes, connections, peers, and toggle for Peers/Peers-Graph views.",
+  "link": "https://kaspaglo.be",
+  "logo": "https://kaspahub.org/assets/logos/kaspaglobe.webp",
+  "features": ["reviewed", "visualizer", "utilities"]
+},
+{
+  "name": "Kaspa Address Labels",
+  "description": "A tool to suggest labels for Kaspa wallet addresses, which, upon approval, are published in the Kaspa API and Explorer to identify key addresses in the ecosystem.",
+  "link": "https://labels.kaspa.ws",
+  "logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+  "features": ["reviewed", "utilities"]
 },
 {
   "name": "KYO",

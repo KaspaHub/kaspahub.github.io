@@ -157,6 +157,68 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 	}
 }
 
+.filter-card {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+.filter-description-wrap {
+	position: relative;
+	flex: 1 1 auto;
+	display: flex;
+	flex-direction: column;
+	min-height: 0;
+}
+.filter-description {
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 7;
+	overflow: hidden;
+	margin: 0;
+}
+.filter-description.expanded {
+	-webkit-line-clamp: unset;
+	overflow: visible;
+}
+.expand-desc-btn {
+	display: block;
+	visibility: hidden;
+	pointer-events: none;
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 6px 0 0;
+	margin: auto 0 0;
+	color: inherit;
+	opacity: 0.65;
+	line-height: 1;
+	width: 100%;
+	text-align: center;
+	min-height: 20px;
+	flex-shrink: 0;
+}
+.expand-desc-btn:hover {
+	opacity: 1;
+}
+.expand-desc-btn.visible {
+	visibility: visible;
+	pointer-events: auto;
+}
+.expand-desc-btn .arrow {
+	display: inline-block;
+	width: 28px;
+	height: 14px;
+	transition: transform 0.2s ease;
+	vertical-align: middle;
+}
+.expand-desc-btn .arrow svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+.expand-desc-btn.expanded .arrow {
+	transform: rotate(180deg);
+}
 </style>
 
 </head>
@@ -312,6 +374,68 @@ let filteredItems = [];
 const categoryPills = document.querySelectorAll('.category-pill');
 const layer2Toggle = document.getElementById('layer2Toggle');
 
+const expandArrowSvg = '<svg viewBox="0 0 28 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 3L14 11L26 3" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+function setExpandedState(wrap, expand) {
+	const desc = wrap.querySelector('.filter-description');
+	const btn = wrap.querySelector('.expand-desc-btn');
+	if (!desc || !btn) return;
+	desc.classList.toggle('expanded', expand);
+	btn.classList.toggle('expanded', expand);
+	btn.setAttribute('aria-expanded', expand ? 'true' : 'false');
+	btn.setAttribute('aria-label', expand ? 'Collapse description' : 'Expand description');
+}
+
+function getRowCards(card) {
+	const top = card.offsetTop;
+	return Array.from(itemGrid.querySelectorAll('.filter-card')).filter(c => Math.abs(c.offsetTop - top) < 2);
+}
+
+function setupExpandButtons(container) {
+	const wraps = container.querySelectorAll('.filter-description-wrap:not([data-expand-ready])');
+	wraps.forEach(wrap => {
+		wrap.setAttribute('data-expand-ready', '1');
+		const desc = wrap.querySelector('.filter-description');
+		const btn = wrap.querySelector('.expand-desc-btn');
+		if (!desc || !btn) return;
+
+		const checkOverflow = () => {
+			const wasExpanded = desc.classList.contains('expanded');
+			if (wasExpanded) {
+				desc.classList.remove('expanded');
+				btn.classList.remove('expanded');
+			}
+			const overflows = desc.scrollHeight > desc.clientHeight + 1;
+			if (wasExpanded) {
+				desc.classList.add('expanded');
+				btn.classList.add('expanded');
+			}
+			btn.classList.toggle('visible', overflows || wasExpanded);
+			btn.setAttribute('aria-expanded', wasExpanded ? 'true' : 'false');
+			btn.setAttribute('aria-label', wasExpanded ? 'Collapse description' : 'Expand description');
+		};
+
+		checkOverflow();
+		requestAnimationFrame(checkOverflow);
+
+		btn.addEventListener('click', (e) => {
+			e.preventDefault();
+			e.stopPropagation();
+			const expand = !desc.classList.contains('expanded');
+			const card = wrap.closest('.filter-card');
+			if (!card) {
+				setExpandedState(wrap, expand);
+				return;
+			}
+			const rowCards = getRowCards(card);
+			rowCards.forEach(c => {
+				const w = c.querySelector('.filter-description-wrap');
+				if (w) setExpandedState(w, expand);
+			});
+		});
+	});
+}
+
 function renderItems(reset = false) {
 	if (reset) {
 		itemGrid.innerHTML = '';
@@ -329,10 +453,11 @@ function renderItems(reset = false) {
 			badgeHtml = '<span class="feature-tag reviewed"></span>';
 		}
 	
-		htmlParts.push(`<a href="${item.link}" target="_blank" class="filter-card theme-1"><div class="item-header"><div class="filter-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-top-actions"></div></div><h3>${item.name} ${badgeHtml}</h3><p class="filter-description">${item.description}</p></a>`);
+		htmlParts.push(`<a href="${item.link}" target="_blank" class="filter-card theme-1"><div class="item-header"><div class="filter-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-top-actions"></div></div><h3>${item.name} ${badgeHtml}</h3><div class="filter-description-wrap"><p class="filter-description">${item.description}</p><button type="button" class="expand-desc-btn" aria-label="Expand description"><span class="arrow">${expandArrowSvg}</span></button></div></a>`);
 	});
 	
 	itemGrid.insertAdjacentHTML('beforeend', htmlParts.join(''));
+	setupExpandButtons(itemGrid);
 	
 	currentIndex += slice.length;
 	counter.textContent = `(${filteredItems.length} of ${items.length})`;

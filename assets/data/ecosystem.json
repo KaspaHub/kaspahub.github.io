@@ -139,13 +139,6 @@
 	"added": 1780099200
 },
 {
-	"name": "Zealous Swap",
-	"description": "The first AMM DEX on Kaspa, pioneering DeFi with lightning-fast, secure token swaps, low fees, seamless decentralized trading, and an innovative NFT-based fee system.",
-	"link": "https://www.zealousswap.com",
-	"logo": "https://kaspahub.org/assets/logos/zealous.webp",
-	"features": ["reviewed", "dex", "layer2"]
-},
-{
 	"name": "KOB",
 	"description": "Permissionless decentralized limit order book on Kaspa for KCC-20 tokens. Every order is a covenant UTXO enforced on-chain with no admin keys.",
 	"link": "https://kob.kaspa.ag",
@@ -203,7 +196,7 @@
 },
 {
 	"name": "Gazbi.Fun",
-	"description": "A token launchpad on Kaspa built for creators. Allows projects to set custom buy/sell trading fees and retain those fees as sustainable income to fund ongoing development beyond initial token sales.",
+	"description": "A noncustodial token launchpad and decentralized exchange on Kaspa. Tokens start on a bonding curve and automatically move to a liquidity pool when 80% of the supply is sold. Creators set their own buy and sell fees and keep 80% of the fees their token generates on Gazbi.",
 	"link": "https://gazbi.fun",
 	"logo": "https://kaspahub.org/assets/logos/gazbi.webp",
 	"features": ["launchpad"],
@@ -349,7 +342,7 @@
 {
 	"name": "K",
 	"description": "All-in-one Kaspa app for encrypted chats, on-chain posts, wallet payments, usernames, and games. No accounts - your public key is your identity.",
-	"link": "https://home.kachat.app",
+	"link": "https://www.kdigitalfreedom.app",
 	"logo": "https://kaspahub.org/assets/logos/k.webp",
 	"features": ["reviewed", "social"]
 },
@@ -407,6 +400,14 @@
 	"features": ["marketplace"]
 },
 {
+	"name": "Hashwick",
+	"description": "Trustless digital goods marketplace on Kaspa for buying and selling files like music, books, datasets, prompts, and software with no middleman, using atomic swaps via hash time-lock contracts and encryption.",
+	"link": "https://kas.hashwick.org",
+	"logo": "https://kaspahub.org/assets/logos/hashwick.webp",
+	"features": ["marketplace"],
+	"added": 1797004831
+},
+{
 	"name": "KaspaJobs",
 	"description": "The first job board for Kaspa-based payments. Browse jobs, post work, find talent, and get paid in KAS.",
 	"link": "https://kaspajobs.com",
@@ -436,13 +437,6 @@
 	"logo": "https://kaspahub.org/assets/logos/frostcard.webp",
 	"features": ["cryptoCard"],
 	"added": 1776211200
-},
-{
-	"name": "Stroem Finance",
-	"description": "A decentralized P2P atomic swap protocol on Kaspa, enabling fast, secure, and trustless cross-chain trading without intermediaries.",
-	"link": "https://stroem.finance",
-	"logo": "https://kaspahub.org/assets/logos/stroem.webp",
-	"features": ["bridge"]
 },
 {
 	"name": "Stag Hunt",
@@ -595,12 +589,11 @@
 	"features": ["reviewed", "dart", "development", "payments"]
 },
 {
-	"name": "KasRegister",
-	"description": "A free high-speed point-of-sale terminal that turns any phone or browser into a Kaspa POS for accepting native $KAS payments.",
-	"link": "https://kasregister.vercel.app",
-	"logo": "https://kaspahub.org/assets/logos/kasregister.webp",
-	"features": ["reviewed", "development", "payments"],
-	"added": 1792438745
+  "name": "OnChain POS",
+  "description": "A professional point-of-sale platform for retail and online businesses to accept cryptocurrency payments directly to their wallet, with real-time on-chain verification.",
+  "link": "https://posonchain.vercel.app",
+  "logo": "https://kaspahub.org/assets/logos/onchainpos.webp",
+  "features": ["reviewed", "development", "payments"]
 },
 {
 	"name": "KasSigner",
@@ -726,6 +719,14 @@
 	"added": 1781395200
 },
 {
+	"name": "Kaspa Drift",
+	"description": "Free browser-based multiplayer drift racing game with 60-second races, live arenas up to 8 players, replay-verified scores, and KAS prizes.",
+	"link": "https://kaspadrift.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspadrift.webp",
+	"features": ["gaming"],
+	"added": 1797004308
+},
+{
 	"name": "Kaspa Price Runner",
 	"description": "Browser game where you run across the real Kaspa daily price chart. Jump crashes, grab coins, and reach the moon.",
 	"link": "https://kaspa-price-runner.pages.dev",
@@ -757,7 +758,7 @@
 },
 {
 	"name": "KaspaBattle",
-	"description": "Peer-to-peer competitive gaming wager platform on Kaspa blockchain with trustless on-chain escrow, oracle-verified results, and instant KAS payouts.",
+	"description": "Peer-to-peer competitive gaming wager platform on Kaspa with trustless on-chain escrow, oracle-verified results, and instant KAS payouts.",
 	"link": "https://www.kaspabattle.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspabattle.webp",
 	"features": ["gaming"],
@@ -1108,20 +1109,6 @@
 	"features": ["reviewed", "utilities"]
 },
 {
-	"name": "Kaspa Globe",
-	"description": "Interactive globe showing Kaspa network peers in real-time, with search, stats on nodes, connections, peers, and toggle for Peers/Peers-Graph views.",
-	"link": "https://kaspaglo.be",
-	"logo": "https://kaspahub.org/assets/logos/kaspaglobe.webp",
-	"features": ["reviewed", "visualizer", "utilities"]
-},
-{
-	"name": "Kaspa Node Map",
-	"description": "A map of public Kaspa nodes providing real-time data on node distribution and status, useful for monitoring network health and launching new nodes.",
-	"link": "https://nodes.kaspa.ws",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "visualizer", "utilities"]
-},
-{
 	"name": "Kaspadrome",
 	"description": "Real-time visualization of Kaspa's BlockDAG and transaction flow where users can boost network throughput to thousands of TPS by sending KAS to the fuel wallet and watch live high-performance activity.",
 	"link": "https://kaspadrome.xyz",
@@ -1232,13 +1219,6 @@
 	"added": 1776643200
 },
 {
-	"name": "Kaspa vs. Bitcoin Miner Revenue Calculator",
-	"description": "A calculator comparing Kaspa and Bitcoin miner revenue, simulating future scenarios to demonstrate Kaspa’s potential to outperform Bitcoin in hashrate and security budget.",
-	"link": "https://cryptoodie.github.io/KASPA-VS.-BITCOIN-MINER-REVENUE-/",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "calculator", "utilities"]
-},
-{
 	"name": "KasMetrix",
 	"description": "A comprehensive tool for tracking Kaspa's price, converting currencies, simulating investments, and monitoring live rates and portfolio performance.",
 	"link": "https://kasview.netlify.app",
@@ -1272,13 +1252,6 @@
 	"link": "https://kasbay.org",
 	"logo": "https://kaspahub.org/assets/logos/kasbay.webp",
 	"features": ["reviewed"]
-},
-{
-	"name": "Kaspa Address Labels",
-	"description": "A tool to suggest labels for Kaspa wallet addresses, which, upon approval, are published in the Kaspa API and Explorer to identify key addresses in the ecosystem.",
-	"link": "https://labels.kaspa.ws",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "utilities"]
 },
 {
 	"name": "Kaspa Pool",
