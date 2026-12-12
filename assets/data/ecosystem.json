@@ -2403,13 +2403,6 @@
 	"features": ["cex", "futuresTrading", "withdrawals"]
 },
 {
-	"name": "LetsExchange",
-	"description": "LetsExchange is a Seychelles-based swap platform launched in 2021, offering fast, easy swaps with flexible rates, and transparent fees.",
-	"link": "https://letsexchange.io",
-	"logo": "https://kaspahub.org/assets/logos/letsexchange.webp",
-	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
-},
-{
 	"name": "KCEX",
 	"description": "KCEX is a Seychelles-based trading platform founded in 2021, offering crypto spot and futures trading.",
 	"link": "https://www.kcex.com",

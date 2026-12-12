@@ -596,5 +596,12 @@
   "link": "https://kriptomat.io",
   "logo": "https://kaspahub.org/assets/logos/archive/kriptomat.webp",
   "features": ["cex", "mica", "payments"]
+},
+{
+  "name": "LetsExchange",
+  "description": "LetsExchange is a Seychelles-based swap platform launched in 2021, offering fast, easy swaps with flexible rates, and transparent fees.",
+  "link": "https://letsexchange.io",
+  "logo": "https://kaspahub.org/assets/logos/letsexchange.webp",
+  "features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
 }
 ]

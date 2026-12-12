@@ -172,8 +172,9 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
           </div>
         </div>
       </div>
-      <h4 style="margin-top: 1.5rem; margin-bottom: 0.75rem;">Token Transfers (beta)</h4>
-      <div id="tokenTables" class="d-grid" style="display: none;">
+      <div id="tokenTransfersSection" style="display: none;">
+      <h4 style="margin-top: 1.5rem; margin-bottom: 0.75rem;">Token Transfers</h4>
+      <div id="tokenTables" class="d-grid">
         <div class="panel">
           <div class="tableWrap">
             <table>
@@ -204,6 +205,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
             </table>
           </div>
         </div>
+      </div>
       </div>
     </div>
   </div>
@@ -610,11 +612,11 @@ function resolvedOwnerFrom(ev, soleUser) {
 }
 
 async function renderKcc20Transfers(txid, cov) {
-  const tokenTables = document.getElementById("tokenTables");
-  if (!tokenTables) return;
+  const tokenTransfersSection = document.getElementById("tokenTransfersSection");
+  if (!tokenTransfersSection) return;
 
   if (!cov) {
-    tokenTables.style.display = "none";
+    tokenTransfersSection.style.display = "none";
     return;
   }
 
@@ -625,7 +627,7 @@ async function renderKcc20Transfers(txid, cov) {
   ].filter(Boolean))];
 
   if (!tokenIds.length) {
-    tokenTables.style.display = "none";
+    tokenTransfersSection.style.display = "none";
     return;
   }
 
@@ -711,7 +713,7 @@ async function renderKcc20Transfers(txid, cov) {
   }
 
   if (!fromRows.length && !toRows.length) {
-    tokenTables.style.display = "none";
+    tokenTransfersSection.style.display = "none";
     return;
   }
 
@@ -728,7 +730,7 @@ async function renderKcc20Transfers(txid, cov) {
 
   document.getElementById("tokenFromRows").innerHTML = fromRows.map(r => r.html).join("") || `<tr><td colspan="2" class="muted">-</td></tr>`;
   document.getElementById("tokenToRows").innerHTML = toRows.map(r => r.html).join("") || `<tr><td colspan="2" class="muted">-</td></tr>`;
-  tokenTables.style.display = "";
+  tokenTransfersSection.style.display = "";
 }
 
 async function renderTransfers(json, totals) {
@@ -778,8 +780,8 @@ async function renderTransfers(json, totals) {
     const cov = await fetchKcc20Tx(currentTxId);
     await renderKcc20Transfers(currentTxId, cov);
   } catch {
-    const tokenTables = document.getElementById("tokenTables");
-    if (tokenTables) tokenTables.style.display = "none";
+    const tokenTransfersSection = document.getElementById("tokenTransfersSection");
+    if (tokenTransfersSection) tokenTransfersSection.style.display = "none";
   }
 }
 
@@ -923,8 +925,8 @@ function resetUI() {
   ioRows.innerHTML = `<div class="muted">-</div>`;
   detailsRows.innerHTML = `<tr><td class="k">-</td><td class="v">-</td></tr>`;
   payloadContent.textContent = "-";
-  const tokenTables = document.getElementById("tokenTables");
-  if (tokenTables) tokenTables.style.display = "none";
+  const tokenTransfersSection = document.getElementById("tokenTransfersSection");
+  if (tokenTransfersSection) tokenTransfersSection.style.display = "none";
   const tokenFromRows = document.getElementById("tokenFromRows");
   const tokenToRows = document.getElementById("tokenToRows");
   if (tokenFromRows) tokenFromRows.innerHTML = `<tr><td colspan="2" class="muted">-</td></tr>`;
