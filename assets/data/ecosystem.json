@@ -434,7 +434,7 @@
 	"name": "Plafond",
 	"description": "Spending limits for AI agents, enforced on-chain. Each agent gets its own vault, a Kaspa covenant that caps what it can spend per payment and per period. Even with the agent's key, an over-budget payment is blocked by the covenant.",
 	"link": "https://lamaz-dev.github.io/plafond/",
-	"logo": "https://kaspahub.org/assets/plafond.webp",
+	"logo": "https://kaspahub.org/assets/logos/plafond.webp",
 	"features": ["development"],
 	"added": 1797170148
 },
