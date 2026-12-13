@@ -163,6 +163,14 @@
 	"added": 1785099600
 },
 {
+	"name": "SHUQA",
+	"description": "DEX and launchpad on Kaspa powered by open-source SilverScript contracts, supporting KCC20-to-KCC20 swaps, fully on-chain order book, and permissionless liquidity provision.",
+	"link": "https://shuqa.io",
+	"logo": "https://kaspahub.org/assets/logos/shuqa.webp",
+	"features": ["launchpad", "dex"],
+	"added": 1797166171
+},
+{
 	"name": "KaspaRocket",
 	"description": "Memecoin launchpad on Kaspa. Create, discover, and trade KCC20 tokens with bonding curve and AMM mechanics powered by covenants.",
 	"link": "https://kasparocket.fun",
@@ -263,7 +271,7 @@
 },
 {
 	"name": "Kaspa2",
-	"description": "The home of Kaspa covenant tokens. Lookup any wallet address to view held Kaspa assets and tokens, generate Koinly-compatible tax report files, and browse top wallets.",
+	"description": "Tax files for Koinly & CoinTracker from Kaspa L1, Igra & Kasplex wallets. Covenant token data from our own node, token ID check, wallet lookup with NFTs, stablecoins and the Kaspa Directory.",
 	"link": "https://kaspa2.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa2.webp",
 	"features": ["reviewed", "analytics"],
@@ -421,6 +429,14 @@
 	"logo": "https://kaspahub.org/assets/logos/kaspa-402.webp",
 	"features": ["development"],
 	"added": 1784592000
+},
+{
+	"name": "Plafond",
+	"description": "Spending limits for AI agents, enforced on-chain. Each agent gets its own vault, a Kaspa covenant that caps what it can spend per payment and per period. Even with the agent's key, an over-budget payment is blocked by the covenant.",
+	"link": "https://lamaz-dev.github.io/plafond/",
+	"logo": "https://kaspahub.org/assets/plafond.webp",
+	"features": ["development"],
+	"added": 1797170148
 },
 {
 	"name": "KasGate",
@@ -589,11 +605,11 @@
 	"features": ["reviewed", "dart", "development", "payments"]
 },
 {
-  "name": "OnChain POS",
-  "description": "A professional point-of-sale platform for retail and online businesses to accept cryptocurrency payments directly to their wallet, with real-time on-chain verification.",
-  "link": "https://posonchain.vercel.app",
-  "logo": "https://kaspahub.org/assets/logos/onchainpos.webp",
-  "features": ["reviewed", "development", "payments"]
+	"name": "OnChain POS",
+	"description": "A professional point-of-sale platform for retail and online businesses to accept cryptocurrency payments directly to their wallet, with real-time on-chain verification.",
+	"link": "https://posonchain.vercel.app",
+	"logo": "https://kaspahub.org/assets/logos/onchainpos.webp",
+	"features": ["reviewed", "development", "payments"]
 },
 {
 	"name": "KasSigner",
@@ -1275,6 +1291,13 @@
 	"features": ["reviewed", "mining"]
 },
 {
+	"name": "F2Pool",
+	"description": "A leading mining pool supporting Kaspa with FPPS, PPS, PPLNS payouts. Features merged mining capabilities, global servers, and user-friendly interface.",
+	"link": "https://www.f2pool.com",
+	"logo": "https://kaspahub.org/assets/logos/f2pool.webp",
+	"features": ["reviewed", "mining"]
+},
+{
 	"name": "K1Pool",
 	"description": "An altcoin pool for GPU/ASIC miners with PPLNS/SOLO modes for Kaspa. Includes auto-switching ports for profitability and Nicehash compatibility.",
 	"link": "https://k1pool.com/pool/kaspa",
@@ -1288,13 +1311,6 @@
 	"logo": "https://kaspahub.org/assets/logos/whalepool.webp",
 	"features": ["mining"],
 	"added": 1780185600
-},
-{
-	"name": "F2Pool",
-	"description": "A leading mining pool supporting Kaspa with FPPS, PPS, PPLNS payouts. Features merged mining capabilities, global servers, and user-friendly interface.",
-	"link": "https://www.f2pool.com",
-	"logo": "https://kaspahub.org/assets/logos/f2pool.webp",
-	"features": ["mining"]
 },
 {
 	"name": "KEKPOOL",
@@ -1595,6 +1611,14 @@
 	"logo": "https://kaspahub.org/assets/logos/ellipal.webp",
 	"features": ["wallet", "multiChain", "selfCustodial", "hardware", "mobile"],
 	"added": 1773964800
+},
+{
+	"name": "FxWallet",
+	"description": "User-friendly self-custody multi-chain wallet combining asset management, token swaps, cross-chain bridges, DeFi earning, and practical security features including cold storage options.",
+	"link": "https://www.fxwallet.com",
+	"logo": "https://kaspahub.org/assets/logos/fxwallet.webp",
+	"features": ["wallet", "multiChain", "selfCustodial", "mobile"],
+	"added": 1797167468
 },
 {
 	"name": "Coin Wallet",
