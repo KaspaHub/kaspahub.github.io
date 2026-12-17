@@ -218,11 +218,11 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 
 const items = [
 {
-	"name": "Ledger",
-	"description": "Industry-leading cold wallet for multi-chain asset management on desktop & mobile. Secure, self-custodial hardware wallet audited by Friedman LLP & Kudelski IoT.",
-	"link": "https://www.ledger.com",
-	"logo": "https://kaspahub.org/assets/logos/ledgerwallet.webp",
-	"features": ["reviewed", "wallet", "multiChain", "selfCustodial", "hardware", "desktop", "mobile"]
+	"name": "CLI Wallet",
+	"description": "Command-line wallet for users who prefer managing keys and transactions directly from the terminal. Supports both native Rust and WASM web interfaces.",
+	"link": "https://github.com/kaspanet/rusty-kaspa/tree/master/wallet",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "desktop"]
 },
 {
 	"name": "Tangem",
@@ -302,13 +302,6 @@ const items = [
 	"features": ["wallet", "openSource", "selfCustodial", "mobile", "kasDomains"]
 },
 {
-	"name": "CLI Wallet",
-	"description": "Command-line wallet for users who prefer managing keys and transactions directly from the terminal. Supports both native Rust and WASM web interfaces.",
-	"link": "https://github.com/kaspanet/rusty-kaspa/tree/master/wallet",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "desktop"]
-},
-{
 	"name": "K",
 	"description": "All-in-one Kaspa app for encrypted chats, on-chain posts, wallet payments, usernames, and games. No accounts - your public key is your identity.",
 	"link": "https://home.kachat.app",
@@ -358,6 +351,13 @@ const items = [
 	"features": ["reviewed", "wallet", "selfCustodial", "multiChain", "mobile", "browserExtension"]
 },
 {
+	"name": "Ledger",
+	"description": "Industry-leading cold wallet for multi-chain asset management on desktop & mobile. Secure, self-custodial hardware wallet audited by Friedman LLP & Kudelski IoT.",
+	"link": "https://www.ledger.com",
+	"logo": "https://kaspahub.org/assets/logos/ledgerwallet.webp",
+	"features": ["reviewed", "wallet", "multiChain", "selfCustodial", "hardware", "desktop", "mobile"]
+},
+{
 	"name": "HASHWallet",
 	"description": "Award-winning NFC contactless cold wallet smart card featuring unlimited seed phrases and private keys on a single device, EAL6+ security, and no firmware updates.",
 	"link": "https://www.gethashwallet.com",
@@ -405,6 +405,13 @@ const items = [
 	"link": "https://shorless.com",
 	"logo": "https://kaspahub.org/assets/logos/shorless.webp",
 	"features": ["wallet", "openSource", "selfCustodial", "mobile"]
+},
+{
+	"name": "FrostCard",
+	"description": "The first fully open-source NFC cold storage hardware wallet built exclusively for Kaspa. Features EAL6+ secure elements, auditable JavaCard applet, and on-chain covenants for programmable spending rules.",
+	"link": "https://frostcard.io",
+	"logo": "https://kaspahub.org/assets/logos/frostcard.webp",
+	"features": ["wallet"]
 },
 {
 	"name": "Enclave",

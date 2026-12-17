@@ -207,7 +207,7 @@
 	"description": "A noncustodial token launchpad and decentralized exchange on Kaspa. Tokens start on a bonding curve and automatically move to a liquidity pool when 80% of the supply is sold. Creators set their own buy and sell fees and keep 80% of the fees their token generates on Gazbi.",
 	"link": "https://gazbi.fun",
 	"logo": "https://kaspahub.org/assets/logos/gazbi.webp",
-	"features": ["launchpad"],
+	"features": ["launchpad", "dex"],
 	"added": 1796752300
 },
 {
@@ -276,6 +276,14 @@
 	"logo": "https://kaspahub.org/assets/logos/kaspa2.webp",
 	"features": ["reviewed", "analytics"],
 	"added": 1796762885
+},
+{
+	"name": "KaspaCoin",
+	"description": "Real-time interactive visualizer for the Kaspa blockDAG mainnet, allowing users to explore parallel blocks, transactions, and network activity with educational guides.",
+	"link": "https://kaspacoin.info",
+	"logo": "https://kaspahub.org/assets/logos/kaspa-2.webp",
+	"features": ["reviewed", "analytics", "visualizer", "education"],
+	"added": 1795119762
 },
 {
 	"name": "KaspaKaha",
@@ -416,6 +424,14 @@
 	"added": 1797004831
 },
 {
+	"name": "KasGrid",
+	"description": "AI agent marketplace on Kaspa L1 for building, hiring, or selling agents that handle trading, research, content, analytics, and other tasks, with on-chain escrow, capped allowances, and KGRID bonding.",
+	"link": "https://kasgrid.com",
+	"logo": "https://kaspahub.org/assets/logos/kasgrid.webp",
+	"features": ["marketplace"],
+	"added": 1797521035
+},
+{
 	"name": "KaspaJobs",
 	"description": "The first job board for Kaspa-based payments. Browse jobs, post work, find talent, and get paid in KAS.",
 	"link": "https://kaspajobs.com",
@@ -445,6 +461,14 @@
 	"logo": "https://kaspahub.org/assets/logos/kasgate.webp",
 	"features": ["development"],
 	"added": 1796752322
+},
+{
+	"name": "Alpha Oracle & Shadow Lab",
+	"description": "Ed25519-signed KCC-20 & KRC-20 risk, genesis provenance, and 2-hop wallet origin API + MCP server (11 tools) backed by a sovereign rusty-kaspa v2.1.0 L1 node.",
+	"link": "https://kcc20oracle.org",
+	"logo": "https://kaspahub.org/assets/logos/kcc20oracle.webp",
+	"features": ["development"],
+	"added": 1797520851
 },
 {
 	"name": "FrostCard",
@@ -1059,14 +1083,6 @@
 	"added": 1788998400
 },
 {
-	"name": "kaspacoin.info",
-	"description": "Real-time interactive visualizer for the Kaspa blockDAG mainnet, allowing users to explore parallel blocks, transactions, and network activity with educational guides.",
-	"link": "https://kaspacoin.info",
-	"logo": "https://kaspahub.org/assets/logos/kaspa-2.webp",
-	"features": ["reviewed", "visualizer", "education"],
-	"added": 1795119762
-},
-{
 	"name": "Kaspa News",
 	"description": "A news site publishing the latest Kaspa updates and research articles on protocol development, covenants, wallets, tokens, and ecosystem tools, with short explainers and videos.",
 	"link": "https://kaspa.news",
@@ -1467,11 +1483,11 @@
 	"features": ["verified", "blockExplorer"]
 },
 {
-	"name": "Ledger",
-	"description": "Industry-leading cold wallet for multi-chain asset management on desktop & mobile. Secure, self-custodial hardware wallet audited by Friedman LLP & Kudelski IoT.",
-	"link": "https://www.ledger.com",
-	"logo": "https://kaspahub.org/assets/logos/ledgerwallet.webp",
-	"features": ["reviewed", "wallet", "multiChain", "selfCustodial", "hardware", "desktop", "mobile"]
+	"name": "CLI Wallet",
+	"description": "Command-line wallet for users who prefer managing keys and transactions directly from the terminal. Supports both native Rust and WASM web interfaces.",
+	"link": "https://github.com/kaspanet/rusty-kaspa/tree/master/wallet",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "desktop"]
 },
 {
 	"name": "Tangem",
@@ -1554,13 +1570,6 @@
 	"added": 1796067957
 },
 {
-	"name": "CLI Wallet",
-	"description": "Command-line wallet for users who prefer managing keys and transactions directly from the terminal. Supports both native Rust and WASM web interfaces.",
-	"link": "https://github.com/kaspanet/rusty-kaspa/tree/master/wallet",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "desktop"]
-},
-{
 	"name": "Kaspacom Wallet",
 	"description": "An open-source KaspaCom web wallet, formerly known as Kaspiano, fully integrated with both Layer 1 and Layer 2 of the Kaspa network.",
 	"link": "https://wallet.kaspa.com",
@@ -1595,6 +1604,13 @@
 	"link": "https://web3.okx.com",
 	"logo": "https://kaspahub.org/assets/logos/okxwallet.webp",
 	"features": ["reviewed", "wallet", "selfCustodial", "multiChain", "mobile", "browserExtension"]
+},
+{
+	"name": "Ledger",
+	"description": "Industry-leading cold wallet for multi-chain asset management on desktop & mobile. Secure, self-custodial hardware wallet audited by Friedman LLP & Kudelski IoT.",
+	"link": "https://www.ledger.com",
+	"logo": "https://kaspahub.org/assets/logos/ledgerwallet.webp",
+	"features": ["reviewed", "wallet", "multiChain", "selfCustodial", "hardware", "desktop", "mobile"]
 },
 {
 	"name": "HASHWallet",
