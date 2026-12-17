@@ -565,17 +565,16 @@ async function fetchBurnWalletHolding(id) {
 }
 
 async function fetchTokenTransfers(id, cursor, limit = TX_LIMIT) {
-  let url = `https://kascov.io/data/mainnet/transfers?limit=${limit}`;
+  let url = `https://kascov.io/data/mainnet/transfers?limit=${limit}&token_id=${encodeURIComponent(id)}`;
   if (cursor && cursor.daa != null && cursor.token && cursor.seq != null) {
     url += `&before_daa=${cursor.daa}&before_token=${encodeURIComponent(cursor.token)}&before_seq=${cursor.seq}`;
   }
   const json = await fetchJson(url, { notFound: {} });
   const all = Array.isArray(json?.transfers) ? json.transfers : [];
-  const filtered = all.filter(t => String(t.token_id || "").toLowerCase() === id);
   const next = (json?.next_before_daa != null && json?.next_before_token && json?.next_before_seq != null)
     ? { daa: json.next_before_daa, token: json.next_before_token, seq: json.next_before_seq }
     : null;
-  return { events: filtered, next, rawCount: all.length };
+  return { events: all, next, rawCount: all.length };
 }
 
 async function fetchDirectoryMeta(id) {
@@ -1453,17 +1452,11 @@ async function ensureTransfersPage() {
   txLoading.classList.remove("hidden");
   try {
     while (filteredTransfers().length < (txPage + 1) * TX_LIMIT && txHasMore) {
-      const before = transfers.length;
-      let guard = 0;
-      while (transfers.length === before && txHasMore && guard < 8) {
-        const page = await fetchTokenTransfers(tokenId, txCursorState, 80);
-        for (const ev of page.events) transfers.push(ev);
-        txCursorState = page.next;
-        txHasMore = Boolean(page.next) && page.rawCount > 0;
-        guard++;
-        if (page.rawCount === 0) break;
-      }
-      if (transfers.length === before) break;
+      const page = await fetchTokenTransfers(tokenId, txCursorState, 80);
+      for (const ev of page.events) transfers.push(ev);
+      txCursorState = page.next;
+      txHasMore = Boolean(page.next) && page.rawCount > 0;
+      if (page.rawCount === 0) break;
     }
     renderTransfersPage();
     setTxPaging();
