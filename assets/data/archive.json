@@ -90,6 +90,13 @@
   "added": 1790110800
 },
 {
+  "name": "Kat Pool",
+  "description": "An open-source Kaspa mining pool offering transparency, scalability, and dual rewards with $NACHO, featuring real-time analytics and PPLNS payouts.",
+  "link": "https://katpool.xyz",
+  "logo": "https://kaspahub.org/assets/logos/katpool.webp",
+  "features": ["reviewed", "mining"]
+},
+{
   "name": "Depth Tool",
   "description": "Real-time orderbook depth and price impact comparison tool for Kaspa ecosystem tokens. Compare liquidity across centralized exchanges and DEXes like ZealousSwap on Igra and Kasplex L2s.",
   "link": "https://depthtool.com",
@@ -138,13 +145,6 @@
   "link": "https://kyocard.app",
   "logo": "https://kaspahub.org/assets/logos/kyocard.app.webp",
   "features": ["cryptoCard"]
-},
-{
-  "name": "Token Depot",
-  "description": "Platform for utility and entitlement tokens on Kaspa. Provides the OMA Wallet supporting KAS, KRC-20 tokens, and Issue-Mode CA tokens with offers, swaps, analyzer tools, and coupon functionality.",
-  "link": "https://www.token-depot.co",
-  "logo": "https://kaspahub.org/assets/logos/token-depot.webp",
-  "features": ["wallet"]
 },
 {
   "name": "Flux Kmail",

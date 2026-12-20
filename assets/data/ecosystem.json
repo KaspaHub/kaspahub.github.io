@@ -191,7 +191,7 @@
 	"description": "A permissionless fair-launch launchpad on Kaspa built entirely from Kaspa covenants. Tokens climb a bonding curve and graduate into an ownerless pool.",
 	"link": "https://www.kforge.xyz",
 	"logo": "https://kaspahub.org/assets/logos/kforge.webp",
-	"features": ["launchpad"],
+	"features": ["launchpad", "dex"],
 	"added": 1788728400
 },
 {
@@ -324,13 +324,6 @@
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
 	"features": ["reviewed", "mining"],
 	"added": 1779321600
-},
-{
-	"name": "Kat Pool",
-	"description": "An open-source Kaspa mining pool offering transparency, scalability, and dual rewards with $NACHO, featuring real-time analytics and PPLNS payouts.",
-	"link": "https://katpool.xyz",
-	"logo": "https://kaspahub.org/assets/logos/katpool.webp",
-	"features": ["reviewed", "mining"]
 },
 {
 	"name": "MyKAI",
@@ -620,6 +613,14 @@
 	"logo": "https://kaspahub.org/assets/logos/hardkas.webp",
 	"features": ["reviewed", "development"],
 	"added": 1793701215
+},
+{
+	"name": "Covex Studio",
+	"description": "A development environment for Kaspa covenants that lets users design spending rules in SilverScript, test them, build interactive application interfaces, publish events, and sign transactions.",
+	"link": "https://covex.studio",
+	"logo": "https://kaspahub.org/assets/logos/covex.webp",
+	"features": ["development"],
+	"added": 1797771026
 },
 {
 	"name": "Kasway",
@@ -934,6 +935,14 @@
 	"link": "https://www.travala.com",
 	"logo": "https://kaspahub.org/assets/logos/travala.webp",
 	"features": ["reviewed", "marketplace"]
+},
+{
+	"name": "Project Hash",
+	"description": "Online store for ASIC miners, including Kaspa (kHeavyHash) machines, with the full delivered price shown before you pay. We ship to your door or host your machine at our site in Texas. You choose the pool, and what you mine goes to your own wallet; we never hold coins.",
+	"link": "https://projecthash.net/asic-miners/kaspa/",
+	"logo": "https://kaspahub.org/assets/logos/projecthash.webp",
+	"features": ["mining", "calculator", "marketplace"],
+	"added": 1797705370
 },
 {
 	"name": "NanoGPT",
@@ -1337,6 +1346,14 @@
 	"added": 1794513479
 },
 {
+	"name": "Rabid Pool",
+	"description": "A low-fee Kaspa mining pool offering PPLNS and SOLO modes with ZKas merge-mining on the same hashrate. Features no signup, daily payouts, support for kHeavyHash ASICs, and transparent verifiable fees.",
+	"link": "https://pool.rabidmining.com/kas",
+	"logo": "https://kaspahub.org/assets/logos/rabidmining.webp",
+	"features": ["mining"],
+	"added": 1794513479
+},
+{
 	"name": "Kryptex Pool",
 	"description": "A mining pool supporting Kaspa with PPS+ and SOLO payout schemes. Features stable payouts, dual mining support, complete anonymity, and compatibility with various miners and OS.",
 	"link": "https://pool.kryptex.com/kas",
@@ -1591,6 +1608,14 @@
 	"features": ["wallet", "openSource", "selfCustodial", "web"]
 },
 {
+	"name": "Covex Wallet",
+	"description": "Open-source self-custodial Kaspa web wallet for reviewing and signing covenant transactions, with on-device encrypted keys and Covex Studio integration.",
+	"link": "https://wallet.covex.studio",
+	"logo": "https://kaspahub.org/assets/logos/covex.webp",
+	"features": ["wallet", "openSource", "selfCustodial", "web"],
+	"added": 1797771051
+},
+{
 	"name": "Dagger",
 	"description": "Telegram bot for fast trading of Kaspa KCC-20 tokens across multiple venues with buy, sell, limit orders, and automation.",
 	"link": "https://daggertrade.com/",
@@ -1687,6 +1712,21 @@
 	"link": "https://kaskold.com",
 	"logo": "https://kaspahub.org/assets/logos/kaskold.webp",
 	"features": ["wallet", "openSource", "selfCustodial", "web"]
+},
+{
+	"name": "Token Depot",
+	"description": "Platform for utility and entitlement tokens on Kaspa. Provides the OMA Wallet supporting KAS, KRC-20 tokens, and Issue-Mode CA tokens with offers, swaps, analyzer tools, and coupon functionality.",
+	"link": "https://www.token-depot.co",
+	"logo": "https://kaspahub.org/assets/logos/token-depot.webp",
+	"features": ["wallet", "analytics"]
+},
+{
+	"name": "Kasapp",
+	"description": "Everyday gateway to Kaspa that turns WhatsApp and Telegram into a $KAS wallet. Send KAS via phone number, address or .k name, buy airtime & data, pay bills and access everyday services directly in chat—no new app required.",
+	"link": "https://www.mykasapp.com",
+	"logo": "https://kaspahub.org/assets/logos/mykasapp.webp",
+	"features": ["payments", "wallet"],
+	"added": 1789570594
 },
 {
 	"name": "Atomik Wallet",
@@ -2210,6 +2250,13 @@
 	"features": ["cex", "payments"]
 },
 {
+	"name": "BigONE",
+	"description": "BigONE is a Seychelles-based trading platform founded in 2017, providing crypto trading and investment services.",
+	"link": "https://www.bigone.com",
+	"logo": "https://kaspahub.org/assets/logos/bigone.webp",
+	"features": ["cex", "futuresTrading", "withdrawals"]
+},
+{
 	"name": "Bitvavo",
 	"description": "Bitvavo is a Netherlands-based trading platform established in 2018, offering crypto trading and staking.",
 	"link": "https://www.bitvavo.com",
@@ -2602,11 +2649,12 @@
 	"added": 1796504326
 },
 {
-	"name": "BigONE",
-	"description": "BigONE is a Seychelles-based trading platform founded in 2017, providing crypto trading and investment services.",
-	"link": "https://www.bigone.com",
-	"logo": "https://kaspahub.org/assets/logos/bigone.webp",
-	"features": ["cex", "futuresTrading", "withdrawals"]
+	"name": "Xendris",
+	"description": "Xendris is a privacy-first crypto exchange platform launched in 2026, offering no-KYC spot trading, order books, instant swaps, liquidity pools, and a native blockchain.",
+	"link": "https://xendris.com",
+	"logo": "https://kaspahub.org/assets/logos/xendris.webp",
+	"features": ["cex", "noKyc"],
+	"added": 1797705535
 },
 {
 	"name": "LBank",
