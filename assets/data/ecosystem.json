@@ -932,7 +932,7 @@
 },
 {
 	"name": "CoinsBee",
-	"description": "A global crypto-powered marketplace for purchasing gift cards, mobile top-ups, prepaid cards, and digital products using cryptocurrencies. Offers access to brands across e-commerce, gaming, entertainment, travel, and everyday shopping, with convenient digital voucher delivery.",
+	"description": "A global crypto-powered marketplace for purchasing gift cards, mobile top-ups, prepaid cards, and digital products using cryptocurrencies. Offers access to brands across e-commerce, gaming, entertainment, travel, and everyday shopping.",
 	"link": "https://www.coinsbee.com",
 	"logo": "https://kaspahub.org/assets/logos/coinsbee.webp",
 	"features": ["marketplace"],
@@ -1024,17 +1024,17 @@
 	"name": "KasStacker",
 	"description": "Educational platform and builder reference explaining Kaspa’s programmability stack in plain language, with guided tours, comparison matrix, live chain/repo status, and a verified ecosystem directory of projects.",
 	"link": "https://kasstacker.org",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"logo": "https://kaspahub.org/assets/logos/kasstacker.webp",
 	"features": ["reviewed", "education"],
 	"added": 1798296349
 },
 {
 	"name": "KAS Watch",
-	"description": "Kaspa-first market intelligence and research platform offering real-time market context, network metrics, wallet intelligence, curated news, ecosystem analytics, grounded AI assistant, and 24/7 alerts with sourced data and historical charts.",
+	"description": "Kaspa-first market intelligence and research platform offering real-time market context, network metrics, wallet intelligence, curated news, ecosystem analytics, and grounded AI assistant",
 	"link": "https://kaswatch.app",
 	"logo": "https://kaspahub.org/assets/logos/kaswatch.webp",
 	"features": ["reviewed", "analytics", "education"],
-	"added": 1798297968
+	"added": 1798296320
 },
 {
 	"name": "Geek Protocol",
@@ -1207,7 +1207,7 @@
 },
 {
 	"name": "Kaspa Pay",
-	"description": "R&D company developing next-generation value transfer infrastructure that integrates settlement, exchange, and records across fiat, crypto, stablecoins, points, and other assets via DNET® and Transaction ISA™ (SER Coupling™), with IP licensing for real-world implementation.",
+	"description": "R&D company developing next-generation value transfer infrastructure that integrates settlement, exchange, and records across fiat, crypto, stablecoins, points, and other assets, with IP licensing for real-world implementation.",
 	"link": "https://kaspapay.co.jp",
 	"logo": "https://kaspahub.org/assets/logos/kaspapay.webp",
 	"features": ["payments"],
