@@ -1170,7 +1170,7 @@
 },
 {
 	"name": "KasPong",
-	"description": "An interactive live mainnet visualizer and community game on Kaspa where users contribute $KAS to bounce a virtual ball across a world map by country.",
+	"description": "An interactive live mainnet visualizer and community game on Kaspa where users contribute $KAS to bounce a virtual ball across a world map by country, generating high volumes of transactions that pay miners.",
 	"link": "https://kaspong.live",
 	"logo": "https://kaspahub.org/assets/logos/kaspong.webp",
 	"features": ["visualizer"],
