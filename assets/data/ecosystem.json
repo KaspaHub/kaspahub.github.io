@@ -370,6 +370,14 @@
 	"features": ["reviewed", "social"]
 },
 {
+	"name": "Komms",
+	"description": "A decentralized, censorship-resistant messaging app for teams and communities offering end-to-end encrypted private chats, channels, and file sharing. Identities and message commitments live on Kaspa; operators are incentivized via Bittensor subnet.",
+	"link": "https://komms.app",
+	"logo": "https://kaspahub.org/assets/logos/komms.webp",
+	"features": ["social"],
+	"added": 1798314503
+},
+{
 	"name": "KBeam",
 	"description": "Decentralized messaging and authentication app on Kaspa. Fully encrypted with no phone number or personal data required. Includes Auth Gateway for passwordless wallet login on websites.",
 	"link": "https://kbeam.app",
@@ -449,10 +457,10 @@
 },
 {
 	"name": "KasGate",
-	"description": "Zero-code HTTP 402 (x402) pay-per-call API gateway on Kaspa. Merchants paste any upstream API URL, set a price in $KAS, and get a live proxy; developers and AI agents pay per request on-chain with non-custodial settlement.",
-	"link": "https://kasgate.dagvault.io",
+	"description": "Non custodial Kaspa payment gateway for merchants (Pay Links, QR POS, WooCommerce, Shopify, Direct KAS and instant USDC/USDT payouts), HTTP 402 pay per call APIs, real time L1 webhooks, and AI agent MCP tools.",
+	"link": "https://kasgate.app",
 	"logo": "https://kaspahub.org/assets/logos/kasgate.webp",
-	"features": ["development"],
+	"features": ["development", "payments"],
 	"added": 1796752322
 },
 {
@@ -621,20 +629,6 @@
 	"logo": "https://kaspahub.org/assets/logos/covex.webp",
 	"features": ["development"],
 	"added": 1797771026
-},
-{
-	"name": "Kasway",
-	"description": "The world’s first decentralized, open-source point-of-sale solution built on Kaspa, enabling instant, secure, non-custodial payments for merchants and users.",
-	"link": "https://github.com/Kasway-Tech/pos",
-	"logo": "https://kaspahub.org/assets/logos/kasway.webp",
-	"features": ["reviewed", "dart", "development", "payments"]
-},
-{
-	"name": "OnChain POS",
-	"description": "A professional point-of-sale platform for retail and online businesses to accept cryptocurrency payments directly to their wallet, with real-time on-chain verification.",
-	"link": "https://posonchain.vercel.app",
-	"logo": "https://kaspahub.org/assets/logos/onchainpos.webp",
-	"features": ["reviewed", "development", "payments"]
 },
 {
 	"name": "KasSigner",
@@ -937,6 +931,14 @@
 	"features": ["reviewed", "marketplace"]
 },
 {
+	"name": "CoinsBee",
+	"description": "A global crypto-powered marketplace for purchasing gift cards, mobile top-ups, prepaid cards, and digital products using cryptocurrencies. Offers access to brands across e-commerce, gaming, entertainment, travel, and everyday shopping, with convenient digital voucher delivery.",
+	"link": "https://www.coinsbee.com",
+	"logo": "https://kaspahub.org/assets/logos/coinsbee.webp",
+	"features": ["marketplace"],
+	"added": 1798298250
+},
+{
 	"name": "Project Hash",
 	"description": "Online store for ASIC miners, including Kaspa (kHeavyHash) machines, with the full delivered price shown before you pay. We ship to your door or host your machine at our site in Texas. You choose the pool, and what you mine goes to your own wallet; we never hold coins.",
 	"link": "https://projecthash.net/asic-miners/kaspa/",
@@ -1011,11 +1013,28 @@
 	"added": 1775520000
 },
 {
-	"name": "KaspArchive",
-	"description": "A resource providing factual information and debunking myths about the Kaspa cryptocurrency, aimed at educating users about its features and capabilities.",
-	"link": "https://kasparchive.com",
-	"logo": "https://kaspahub.org/assets/logos/kasparchive.webp",
-	"features": ["reviewed", "education"]
+	"name": "Hello Kaspa",
+	"description": "An independent, community-run plain-English educational guide to Kaspa’s blockDAG, GHOSTDAG consensus, technology, tokenomics, mining, history, roadmap, wallets, and ecosystem.",
+	"link": "https://hellokaspa.com",
+	"logo": "https://kaspahub.org/assets/logos/hellokaspa.webp",
+	"features": ["reviewed", "education"],
+	"added": 1798297573
+},
+{
+	"name": "KasStacker",
+	"description": "Educational platform and builder reference explaining Kaspa’s programmability stack in plain language, with guided tours, comparison matrix, live chain/repo status, and a verified ecosystem directory of projects.",
+	"link": "https://kasstacker.org",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"features": ["reviewed", "education"],
+	"added": 1798296349
+},
+{
+	"name": "KAS Watch",
+	"description": "Kaspa-first market intelligence and research platform offering real-time market context, network metrics, wallet intelligence, curated news, ecosystem analytics, grounded AI assistant, and 24/7 alerts with sourced data and historical charts.",
+	"link": "https://kaswatch.app",
+	"logo": "https://kaspahub.org/assets/logos/kaswatch.webp",
+	"features": ["reviewed", "analytics", "education"],
+	"added": 1798297968
 },
 {
 	"name": "Geek Protocol",
@@ -1150,6 +1169,14 @@
 	"features": ["reviewed", "utilities"]
 },
 {
+	"name": "KasPong",
+	"description": "An interactive live mainnet visualizer and community game on Kaspa where users contribute $KAS (minimum 10) to bounce a virtual ball across a world map by country. It generates high volumes of transactions that pay miners, while displaying a real-time global view of participating Kaspians.",
+	"link": "https://kaspong.live",
+	"logo": "https://kaspahub.org/assets/logos/kaspong.webp",
+	"features": ["visualizer"],
+	"added": 1776211200
+},
+{
 	"name": "Kaspadrome",
 	"description": "Real-time visualization of Kaspa's BlockDAG and transaction flow where users can boost network throughput to thousands of TPS by sending KAS to the fuel wallet and watch live high-performance activity.",
 	"link": "https://kaspadrome.xyz",
@@ -1158,11 +1185,33 @@
 	"added": 1776211200
 },
 {
+	"name": "Kasway",
+	"description": "The world’s first decentralized, open-source point-of-sale solution built on Kaspa, enabling instant, secure, non-custodial payments for merchants and users.",
+	"link": "https://github.com/Kasway-Tech/pos",
+	"logo": "https://kaspahub.org/assets/logos/kasway.webp",
+	"features": ["reviewed", "dart", "development", "payments"]
+},
+{
+	"name": "OnChain POS",
+	"description": "A professional point-of-sale platform for retail and online businesses to accept cryptocurrency payments directly to their wallet, with real-time on-chain verification.",
+	"link": "https://posonchain.vercel.app",
+	"logo": "https://kaspahub.org/assets/logos/onchainpos.webp",
+	"features": ["reviewed", "development", "payments"]
+},
+{
 	"name": "Kaspero Pay",
 	"description": "Payment processing for any website. A no-code solution to add a 'Pay with Kaspa' button to your website in minutes. Embed one line of code for direct, non-custodial payments to your wallet.",
 	"link": "https://kasperopay.com",
 	"logo": "https://kaspahub.org/assets/logos/kasperopay.webp",
 	"features": ["reviewed", "development", "payments"]
+},
+{
+	"name": "Kaspa Pay",
+	"description": "R&D company developing next-generation value transfer infrastructure that integrates settlement, exchange, and records across fiat, crypto, stablecoins, points, and other assets via DNET® and Transaction ISA™ (SER Coupling™), with IP licensing for real-world implementation.",
+	"link": "https://kaspapay.co.jp",
+	"logo": "https://kaspahub.org/assets/logos/kaspapay.webp",
+	"features": ["payments"],
+	"added": 1798313248
 },
 {
 	"name": "KaspaWoo",
@@ -1722,7 +1771,7 @@
 },
 {
 	"name": "Kasapp",
-	"description": "Everyday gateway to Kaspa that turns WhatsApp and Telegram into a $KAS wallet. Send KAS via phone number, address or .k name, buy airtime & data, pay bills and access everyday services directly in chat—no new app required.",
+	"description": "Everyday gateway to Kaspa that turns WhatsApp and Telegram into a $KAS wallet. Send KAS via phone number, address or .k name, buy airtime & data, pay bills and access everyday services directly in chat.",
 	"link": "https://www.mykasapp.com",
 	"logo": "https://kaspahub.org/assets/logos/mykasapp.webp",
 	"features": ["payments", "wallet"],
@@ -2403,6 +2452,14 @@
 	"link": "https://www.pionex.com",
 	"logo": "https://kaspahub.org/assets/logos/pionex.webp",
 	"features": ["reviewed", "cex", "futuresTrading"]
+},
+{
+	"name": "AceChange",
+	"description": "Anonymous crypto swap service, online since 2019. Swaps native KAS to and from Bitcoin, USDT and other coins, wallet to wallet. No account, no ID. For the Exchanges page: Instant Swaps, No KYC.",
+	"link": "https://www.acechange.io",
+	"logo": "https://kaspahub.org/assets/logos/acechange.webp",
+	"features": ["cex", "swap", "noKyc", "withdrawals"],
+	"added": 1798311289
 },
 {
 	"name": "Flashift",

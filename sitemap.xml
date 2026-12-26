@@ -103,24 +103,6 @@
 	<priority>0.8</priority>
 </url>
 <url>
-	<loc>https://kaspahub.org/address/</loc>
-	<lastmod>2026-11-05</lastmod>
-	<changefreq>weekly</changefreq>
-	<priority>0.7</priority>
-</url>
-<url>
-	<loc>https://kaspahub.org/transaction/</loc>
-	<lastmod>2026-11-05</lastmod>
-	<changefreq>weekly</changefreq>
-	<priority>0.7</priority>
-</url>
-<url>
-	<loc>https://kaspahub.org/domain/</loc>
-	<lastmod>2026-08-18</lastmod>
-	<changefreq>weekly</changefreq>
-	<priority>0.7</priority>
-</url>
-<url>
 	<loc>https://kaspahub.org/projects/</loc>
 	<lastmod>2026-08-18</lastmod>
 	<changefreq>weekly</changefreq>
@@ -207,24 +189,6 @@
 <url>
 	<loc>https://kaspahub.org/post/lowest-latency-cryptocurrency/</loc>
 	<lastmod>2026-02-24</lastmod>
-	<changefreq>monthly</changefreq>
-	<priority>0.7</priority>
-</url>
-<url>
-	<loc>https://kaspahub.org/post/k-social-review/</loc>
-	<lastmod>2026-02-04</lastmod>
-	<changefreq>monthly</changefreq>
-	<priority>0.7</priority>
-</url>
-<url>
-	<loc>https://kaspahub.org/post/kaspa-scalable-foundation/</loc>
-	<lastmod>2026-04-19</lastmod>
-	<changefreq>monthly</changefreq>
-	<priority>0.7</priority>
-</url>
-<url>
-	<loc>https://kaspahub.org/post/kaspa-toccata-hard-fork/</loc>
-	<lastmod>2026-04-19</lastmod>
 	<changefreq>monthly</changefreq>
 	<priority>0.7</priority>
 </url>
