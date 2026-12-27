@@ -140,20 +140,6 @@
   "features": ["reviewed", "visualizer", "utilities"]
 },
 {
-  "name": "Kaspa Address Labels",
-  "description": "A tool to suggest labels for Kaspa wallet addresses, which, upon approval, are published in the Kaspa API and Explorer to identify key addresses in the ecosystem.",
-  "link": "https://labels.kaspa.ws",
-  "logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-  "features": ["reviewed", "utilities"]
-},
-{
-  "name": "KYO",
-  "description": "A Kaspa-based protocol enabling crypto holders to spend and borrow against their assets without selling, offering a seamless card for instant payments and loans while retaining ownership.",
-  "link": "https://kyocard.app",
-  "logo": "https://kaspahub.org/assets/logos/kyocard.app.webp",
-  "features": ["cryptoCard"]
-},
-{
   "name": "Flux Kmail",
   "description": "A decentralized, wallet-based email application for the Kaspa ecosystem, using wallet addresses as identities for passwordless, secure communication. Open-source, integrating with TTT for app notifications and KAS transfers.",
   "link": "https://fluxkmail.base44.app",

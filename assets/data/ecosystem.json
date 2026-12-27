@@ -278,14 +278,6 @@
 	"added": 1796762885
 },
 {
-	"name": "KaspaCoin",
-	"description": "Real-time interactive visualizer for the Kaspa blockDAG mainnet, allowing users to explore parallel blocks, transactions, and network activity with educational guides.",
-	"link": "https://kaspacoin.info",
-	"logo": "https://kaspahub.org/assets/logos/kaspa-2.webp",
-	"features": ["reviewed", "analytics", "visualizer", "education"],
-	"added": 1795119762
-},
-{
 	"name": "KaspaKaha",
 	"description": "Kaspa Covenant & DeFi Explorer with real-time on-chain data, TVL, DEX volumes, covenant decoding, MEV tracking and analytics for Kaspa L1 and L2.",
 	"link": "https://www.kaspakaha.com",
@@ -478,6 +470,13 @@
 	"logo": "https://kaspahub.org/assets/logos/frostcard.webp",
 	"features": ["cryptoCard"],
 	"added": 1776211200
+},
+{
+	"name": "KYO",
+	"description": "A Kaspa-based protocol enabling crypto holders to spend and borrow against their assets without selling, offering a seamless card for instant payments and loans while retaining ownership.",
+	"link": "https://kyocard.app",
+	"logo": "https://kaspahub.org/assets/logos/kyocard.app.webp",
+	"features": ["cryptoCard"]
 },
 {
 	"name": "Stag Hunt",
@@ -1278,6 +1277,13 @@
 	"features": ["reviewed", "utilities"]
 },
 {
+	"name": "Kaspa Address Labels",
+	"description": "A tool to suggest labels for Kaspa wallet addresses, which, upon approval, are published in the Kaspa API and Explorer to identify key addresses in the ecosystem.",
+	"link": "https://labels.kaspa.ws",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"features": ["reviewed", "utilities"]
+},
+{
 	"name": "Kaspa Hashrate",
 	"description": "An interactive visualization tool displaying accurate Kaspa network hashrate data, providing real-time insights and historical measurements since genesis.",
 	"link": "https://hashrate.kaspa.ws",
@@ -1474,6 +1480,14 @@
 	"logo": "https://kaspahub.org/assets/logos/kascan.webp",
 	"features": ["reviewed", "blockExplorer"],
 	"added": 1777507200
+},
+{
+	"name": "KaspaCoin",
+	"description": "KaspaCoin is home to Kaspa Live, an interactive BlockDAG explorer for Mainnet and Testnet 14. Watch blocks arrive live, then open a block to see its transactions and direct parents.",
+	"link": "https://kaspacoin.info/kaspa-live/",
+	"logo": "https://kaspahub.org/assets/logos/kaspacoin.webp",
+	"features": ["reviewed", "analytics", "visualizer", "education", "blockExplorer"],
+	"added": 1795119762
 },
 {
 	"name": "BlockDAG City",
