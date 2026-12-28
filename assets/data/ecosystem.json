@@ -938,6 +938,13 @@
 	"added": 1798298250
 },
 {
+	"name": "IceRiver",
+	"description": "Leading manufacturer of high-performance ASIC miners specialized for Kaspa’s kHeavyHash algorithm, also producing miners for other algorithms, with hardware sales and professional mining farm hosting services.",
+	"link": "https://www.iceriver.io/product-category/kas/",
+	"logo": "https://kaspahub.org/assets/logos/iceriver.webp",
+	"features": ["mining", "marketplace"]
+},
+{
 	"name": "Project Hash",
 	"description": "Online store for ASIC miners, including Kaspa (kHeavyHash) machines, with the full delivered price shown before you pay. We ship to your door or host your machine at our site in Texas. You choose the pool, and what you mine goes to your own wallet; we never hold coins.",
 	"link": "https://projecthash.net/asic-miners/kaspa/",
@@ -2726,6 +2733,14 @@
 	"logo": "https://kaspahub.org/assets/logos/xendris.webp",
 	"features": ["cex", "noKyc"],
 	"added": 1797705535
+},
+{
+	"name": "CiciTrade",
+	"description": "CiciTrade is a newly launched digital asset spot exchange founded in 2026, offering simple and secure crypto trading with cold storage and 2FA-protected withdrawals.",
+	"link": "https://cicitrade.com",
+	"logo": "https://kaspahub.org/assets/logos/cicitrade.webp",
+	"features": ["cex"],
+	"added": 1798482357
 },
 {
 	"name": "LBank",

@@ -21,6 +21,13 @@
   "features": ["reviewed", "education"]
 },
 {
+  "name": "Kaspa Power Law",
+  "description": "A mathematical relationship between Kaspa's price and time, that allows us to forecast Kaspa's potential future price action based on historical data.",
+  "link": "https://www.kaspapowerlaw.com",
+  "logo": "https://kaspahub.org/assets/logos/kaspapowerlaw.webp",
+  "features": ["reviewed", "calculator", "utilities"]
+},
+{
   "name": "Kaspa Bridge",
   "description": "A multi-chain two-way EVM bridge connecting Igra & Kasplex on Kaspa to BNB Chain and 30–40 additional EVM networks.",
   "link": "https://kaspabridge.com",
