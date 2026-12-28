@@ -1364,13 +1364,6 @@
 	"features": ["reviewed", "mining"]
 },
 {
-	"name": "Binance Pool",
-	"description": "A comprehensive mining platform offering FPPS, PPS, and PPS+ payouts for Kaspa. Features real-time hashrate monitoring, security backed by Binance, and integrated trading services.",
-	"link": "https://pool.binance.com",
-	"logo": "https://kaspahub.org/assets/logos/binance.webp",
-	"features": ["reviewed", "mining"]
-},
-{
 	"name": "2Miners",
 	"description": "A GPU/ASIC mining pool with PPLNS and SOLO modes supporting Kaspa. Offers every 2-hour payouts, Nicehash compatibility, and advanced rig monitoring tools.",
 	"link": "https://2miners.com",

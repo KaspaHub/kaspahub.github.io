@@ -7,6 +7,13 @@
   "features": ["blockExplorer"]
 },
 {
+  "name": "Binance Pool",
+  "description": "A comprehensive mining platform offering FPPS, PPS, and PPS+ payouts for Kaspa. Features real-time hashrate monitoring, security backed by Binance, and integrated trading services.",
+  "link": "https://pool.binance.com",
+  "logo": "https://kaspahub.org/assets/logos/binance.webp",
+  "features": ["reviewed", "mining"]
+},
+{
   "name": "KatScan",
   "description": "KatScan is a KRC-20 token explorer for the Kaspa ecosystem, offering real-time tracking, market analysis, and a mint heatmap for visualizing token activity.",
   "link": "https://katscan.xyz",
