@@ -82,6 +82,11 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 .main-content-area {
 	min-height: 1300px;
 }
+.category-title {
+	grid-column: 1 / -1;
+	margin: 1.5rem 0 0.5rem;
+	font-size: 1.5rem;
+}
 .category-selector {
 	margin-bottom: 1.5rem;
 }
@@ -156,69 +161,13 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 		display: block; 
 	}
 }
+.item-title {
+	display: flex; 
+	align-self: center; 
+	flex-direction: column; 
+	gap: 3px;
+}
 
-.filter-card {
-	display: flex;
-	flex-direction: column;
-	height: 100%;
-}
-.filter-description-wrap {
-	position: relative;
-	flex: 1 1 auto;
-	display: flex;
-	flex-direction: column;
-	min-height: 0;
-}
-.filter-description {
-	display: -webkit-box;
-	-webkit-box-orient: vertical;
-	-webkit-line-clamp: 7;
-	overflow: hidden;
-	margin: 0;
-}
-.filter-description.expanded {
-	-webkit-line-clamp: unset;
-	overflow: visible;
-}
-.expand-desc-btn {
-	display: block;
-	visibility: hidden;
-	pointer-events: none;
-	background: none;
-	border: none;
-	cursor: pointer;
-	padding: 6px 0 0;
-	margin: auto 0 0;
-	color: inherit;
-	opacity: 0.65;
-	line-height: 1;
-	width: 100%;
-	text-align: center;
-	min-height: 20px;
-	flex-shrink: 0;
-}
-.expand-desc-btn:hover {
-	opacity: 1;
-}
-.expand-desc-btn.visible {
-	visibility: visible;
-	pointer-events: auto;
-}
-.expand-desc-btn .arrow {
-	display: inline-block;
-	width: 28px;
-	height: 14px;
-	transition: transform 0.2s ease;
-	vertical-align: middle;
-}
-.expand-desc-btn .arrow svg {
-	display: block;
-	width: 100%;
-	height: 100%;
-}
-.expand-desc-btn.expanded .arrow {
-	transform: rotate(180deg);
-}
 </style>
 
 </head>
@@ -240,48 +189,10 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 	<input type="search" id="searchInput" placeholder="Search..."/>
 	
 	<div class="category-selector">
-		<div class="category-pills">
-			<button class="category-pill active" data-feature="all">All</button>
-			<button class="category-pill" data-feature="analytics">Analytics</button>
-			<button class="category-pill" data-feature="blockExplorer">Block Explorers</button>
-			<button class="category-pill" data-feature="bridge">Bridges</button>
-			<button class="category-pill" data-feature="cryptoCard">Crypto Cards</button>
-			<button class="category-pill" data-feature="cex">Centralized Exchanges</button>
-			<button class="category-pill" data-feature="dex">Decentralized Exchanges</button>
-			<button class="category-pill" data-feature="education">Education</button>
-			<button class="category-pill" data-feature="gambling">Gambling</button>
-			<button class="category-pill" data-feature="gaming">Gaming</button>
-			<button class="category-pill" data-feature="swap">Instant Swaps</button>
-			<button class="category-pill" data-feature="launchpad">Launchpads</button>
-			<button class="category-pill" data-feature="marketplace">Marketplaces</button>
-			<button class="category-pill" data-feature="mining">Mining</button>
-			<button class="category-pill" data-feature="payments">Payment Solutions</button>
-			<!-- <button class="category-pill" data-feature="rwa">RWA</button> -->
-			<button class="category-pill" data-feature="social">Social</button>
-			<button class="category-pill" data-feature="utilities">Utilities</button>
-			<button class="category-pill" data-feature="wallet">Wallets</button>
-		</div>
+		<div class="category-pills"></div>
 
 		<select id="categoryDropdown" class="category-dropdown mobile-only">
-			<option value="all" selected>All</option>
-			<option value="analytics">Analytics</option>
-			<option value="blockExplorer">Block Explorers</option>
-			<option value="bridge">Bridges</option>
-			<option value="cryptoCard">Crypto Cards</option>
-			<option value="cex">Centralized Exchanges</option>
-			<option value="dex">Decentralized Exchanges</option>
-			<option value="education">Education</option>
-			<option value="gambling">Gambling</option>
-			<option value="gaming">Gaming</option>
-			<option value="swap">Instant Swaps</option>
-			<option value="launchpad">Launchpads</option>
-			<option value="marketplace">Marketplaces</option>
-			<option value="mining">Mining</option>
-			<option value="payments">Payment Solutions</option>
-			<!-- <option value="rwa">RWA</option> -->
-			<option value="social">Social</option>
-			<option value="utilities">Utilities</option>
-			<option value="wallet">Wallets</option>
+			<option value="" selected>Categories</option>
 		</select>
 	</div>
 	
@@ -350,13 +261,49 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 'use strict';
 
 
+const CATEGORIES = [
+  { id: 'education',       title: 'Education' },
+  { id: 'analytics',       title: 'Analytics' },
+  { id: 'ai',              title: 'Artificial Intelligence' },
+  { id: 'blockExplorer',   title: 'Block Explorers' },
+  { id: 'bridge',          title: 'Bridges' },
+  { id: 'cryptoCard',      title: 'Crypto Cards' },
+  { id: 'dex',             title: 'Decentralized Exchanges' },
+  { id: 'dapp',            title: 'Decentralized Applications' },
+  { id: 'development',     title: 'Developer Tools' },
+  { id: 'gambling',        title: 'Gambling' },
+  { id: 'gaming',          title: 'Gaming' },
+  { id: 'launchpad',       title: 'Launchpads' },
+  { id: 'lending',         title: 'Lending' },
+  { id: 'marketplace',     title: 'Marketplaces' },
+  { id: 'mining',          title: 'Mining' },
+  { id: 'nft',             title: 'NFT' },
+  { id: 'payments',        title: 'Payment Solutions' },
+  { id: 'privacy',         title: 'Privacy' },
+  { id: 'stablecoin',      title: 'Stablecoins' },
+  { id: 'socialmedia',     title: 'Social Media' },
+  { id: 'utilities',       title: 'Utilities' },
+  { id: 'wallet',          title: 'Wallets' },
+  { id: 'cex',             title: 'Centralized Exchanges' }
+];
+
 const categoryDropdown = document.getElementById('categoryDropdown');
+const categoryOptions = [
+	{ id: 'all', title: 'All' },
+	...CATEGORIES.slice().sort((a, b) => a.title.localeCompare(b.title))
+];
+document.querySelector('.category-pills').innerHTML = categoryOptions.map(({ id, title }) => `<button class="category-pill" data-feature="${id}">${title}</button>`).join('');
+categoryDropdown.insertAdjacentHTML('beforeend', categoryOptions.map(({ id, title }) => `<option value="${id}">${title}</option>`).join(''));
+
 
 categoryDropdown.addEventListener('change', () => {
 	const value = categoryDropdown.value;
 	const pill = Array.from(categoryPills).find(p => p.dataset.feature === value);
 	if (pill) {
-		pill.click();
+		if (!pill.classList.contains('active')) pill.click();
+	} else {
+		categoryPills.forEach(p => p.classList.remove('active'));
+		filterItems();
 	}
 });
 
@@ -370,71 +317,10 @@ const itemsPerPage = 48;
 let currentIndex = 0;
 let items = [];
 let filteredItems = [];
+let displayItems = [];
 
 const categoryPills = document.querySelectorAll('.category-pill');
 const layer2Toggle = document.getElementById('layer2Toggle');
-
-const expandArrowSvg = '<svg viewBox="0 0 28 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 3L14 11L26 3" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-
-function setExpandedState(wrap, expand) {
-	const desc = wrap.querySelector('.filter-description');
-	const btn = wrap.querySelector('.expand-desc-btn');
-	if (!desc || !btn) return;
-	desc.classList.toggle('expanded', expand);
-	btn.classList.toggle('expanded', expand);
-	btn.setAttribute('aria-expanded', expand ? 'true' : 'false');
-	btn.setAttribute('aria-label', expand ? 'Collapse description' : 'Expand description');
-}
-
-function getRowCards(card) {
-	const top = card.offsetTop;
-	return Array.from(itemGrid.querySelectorAll('.filter-card')).filter(c => Math.abs(c.offsetTop - top) < 2);
-}
-
-function setupExpandButtons(container) {
-	const wraps = container.querySelectorAll('.filter-description-wrap:not([data-expand-ready])');
-	wraps.forEach(wrap => {
-		wrap.setAttribute('data-expand-ready', '1');
-		const desc = wrap.querySelector('.filter-description');
-		const btn = wrap.querySelector('.expand-desc-btn');
-		if (!desc || !btn) return;
-
-		const checkOverflow = () => {
-			const wasExpanded = desc.classList.contains('expanded');
-			if (wasExpanded) {
-				desc.classList.remove('expanded');
-				btn.classList.remove('expanded');
-			}
-			const overflows = desc.scrollHeight > desc.clientHeight + 1;
-			if (wasExpanded) {
-				desc.classList.add('expanded');
-				btn.classList.add('expanded');
-			}
-			btn.classList.toggle('visible', overflows || wasExpanded);
-			btn.setAttribute('aria-expanded', wasExpanded ? 'true' : 'false');
-			btn.setAttribute('aria-label', wasExpanded ? 'Collapse description' : 'Expand description');
-		};
-
-		checkOverflow();
-		requestAnimationFrame(checkOverflow);
-
-		btn.addEventListener('click', (e) => {
-			e.preventDefault();
-			e.stopPropagation();
-			const expand = !desc.classList.contains('expanded');
-			const card = wrap.closest('.filter-card');
-			if (!card) {
-				setExpandedState(wrap, expand);
-				return;
-			}
-			const rowCards = getRowCards(card);
-			rowCards.forEach(c => {
-				const w = c.querySelector('.filter-description-wrap');
-				if (w) setExpandedState(w, expand);
-			});
-		});
-	});
-}
 
 function renderItems(reset = false) {
 	if (reset) {
@@ -442,10 +328,11 @@ function renderItems(reset = false) {
 		currentIndex = 0;
 	}
 	
-	const slice = filteredItems.slice(currentIndex, currentIndex + itemsPerPage);
+	const slice = displayItems.slice(currentIndex, currentIndex + itemsPerPage);
 	const htmlParts = [];
 	
-	slice.forEach(item => {
+	slice.forEach(({ item, title }) => {
+		if (title) htmlParts.push(`<h2 class="category-title">${title}</h2>`);
 		let badgeHtml = '';
 		if (item.features.includes('verified')) {
 			badgeHtml = '<span class="feature-tag verified"></span>';
@@ -453,25 +340,38 @@ function renderItems(reset = false) {
 			badgeHtml = '<span class="feature-tag reviewed"></span>';
 		}
 	
-		htmlParts.push(`<a href="${item.link}" target="_blank" class="filter-card theme-1"><div class="item-header"><div class="filter-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-top-actions"></div></div><h3>${item.name} ${badgeHtml}</h3><div class="filter-description-wrap"><p class="filter-description">${item.description}</p><button type="button" class="expand-desc-btn" aria-label="Expand description"><span class="arrow">${expandArrowSvg}</span></button></div></a>`);
+		htmlParts.push(`<a href="${item.link}" target="_blank" class="filter-card theme-1"><div class="item-header"><div class="filter-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-title"><span style="font-weight: 700; font-size: 1.2em;">${item.name}&nbsp;${badgeHtml}</span><span style="opacity: 0.85;">${item.category}</span></div></div><div class="filter-description-wrap"><p class="filter-description">${item.description}</p></div></a>`);
 	});
 	
 	itemGrid.insertAdjacentHTML('beforeend', htmlParts.join(''));
-	setupExpandButtons(itemGrid);
 	
 	currentIndex += slice.length;
 	counter.textContent = `(${filteredItems.length} of ${items.length})`;
-	loadMoreBtn.style.display = currentIndex < filteredItems.length ? 'block' : 'none';
+	loadMoreBtn.style.display = currentIndex < displayItems.length ? 'block' : 'none';
+}
+
+function groupItems(grouped) {
+	if (!grouped) return filteredItems.map(item => ({ item }));
+	const sponsored = filteredItems.filter(item => item.features?.includes('sponsored')).slice(0, 4);
+	const popular = filteredItems.filter(item => item.features?.includes('popular')).slice(0, 4);
+	const recent = filteredItems.filter(item => item.added != null && Number.isFinite(Number(item.added)))
+		.sort((a, b) => b.added - a.added).slice(0, 4);
+	const sections = CATEGORIES.map(({ id, title }) => [title, filteredItems.filter(item => item.features?.includes(id))])
+		.filter(([, entries]) => entries.length);
+	if (recent.length) sections.unshift(['Newly listed', recent]);
+	if (popular.length) sections.unshift(['Popular', popular]);
+	if (sponsored.length) sections.unshift(['Sponsored', sponsored]);
+	return sections.flatMap(([title, entries]) => entries.map((item, index) => ({ item, title: index === 0 ? title : '' })));
 }
 
 function filterItems() {
-	const selectedFeature = document.querySelector('.category-pill.active')?.dataset.feature || 'all';
+	const selectedFeature = document.querySelector('.category-pill.active')?.dataset.feature || '';
 	const searchTerm = searchInput.value.trim().toLowerCase();
 	const includeLayer2 = layer2Toggle.checked;
 	filteredItems = [];
 	for (let i = 0; i < items.length; i++) {
 		const item = items[i];
-		if (selectedFeature !== 'all' && !item.features.includes(selectedFeature)) continue;
+		if (selectedFeature && selectedFeature !== 'all' && !item.features.includes(selectedFeature)) continue;
 		if (!includeLayer2 && item.features.includes('layer2')) continue;
 		if (searchTerm && !item.name.toLowerCase().includes(searchTerm) && !item.description.toLowerCase().includes(searchTerm)) continue;
 		filteredItems.push(item);
@@ -504,6 +404,7 @@ function filterItems() {
 		loadMoreBtn.style.display = 'none';
 		return;
 	}
+	displayItems = groupItems(!selectedFeature && !searchTerm && sortMode === 'default');
 	renderItems(true);
 }
 
@@ -511,6 +412,7 @@ categoryPills.forEach(pill => pill.addEventListener('click', () => {
 	const isActive = pill.classList.contains('active');
 	categoryPills.forEach(p => p.classList.remove('active'));
 	if (!isActive) pill.classList.add('active');
+	categoryDropdown.value = document.querySelector('.category-pill.active')?.dataset.feature || '';
 	filterItems();
 }));
 

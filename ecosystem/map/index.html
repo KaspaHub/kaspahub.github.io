@@ -291,28 +291,29 @@ footer { margin-top: 4rem; }
 'use strict';
 
 const CATEGORIES = [
-  { id: 'ai',              title: 'Artificial Intelligence', number: '01' },
-  { id: 'analytics',       title: 'Analytics',               number: '02' },
-  { id: 'blockExplorer',   title: 'Block Explorers',         number: '03' },
-  { id: 'bridge',          title: 'Bridges',                 number: '04' },
-  { id: 'cex',             title: 'Centralized Exchanges',   number: '05' },
-  { id: 'dex',             title: 'Decentralized Exchanges', number: '06' },
-  { id: 'education',       title: 'Education',               number: '07' },
-  { id: 'gambling',        title: 'Gambling',                number: '08' },
-  { id: 'gaming',          title: 'Gaming',                  number: '09' },
-  { id: 'launchpad',       title: 'Launchpads',              number: '10' },
-  { id: 'l2',              title: 'Layer 2',                 number: '11' },
-  { id: 'lending',         title: 'Lending',                 number: '12' },
-  { id: 'marketplace',     title: 'Marketplaces',            number: '13' },
-  { id: 'media',           title: 'Media',                   number: '14' },
-  { id: 'mining',          title: 'Mining',                  number: '15' },
-  { id: 'nft',             title: 'NFT',                     number: '16' },
-  { id: 'payments',        title: 'Payment Solutions',       number: '17' },
-  { id: 'privacy',         title: 'Privacy',                 number: '18' },
-  { id: 'stablecoin',      title: 'Stablecoins',             number: '19' },
-  { id: 'social',          title: 'Social',                  number: '20' },
-  { id: 'utilities',       title: 'Utilities',               number: '21' },
-  { id: 'wallet',          title: 'Wallets',                 number: '22' }
+  { id: 'education',       title: 'Education' },
+  { id: 'analytics',       title: 'Analytics' },
+  { id: 'ai',              title: 'Artificial Intelligence' },
+  { id: 'blockExplorer',   title: 'Block Explorers' },
+  { id: 'bridge',          title: 'Bridges' },
+  { id: 'cryptoCard',      title: 'Crypto Cards' },
+  { id: 'dex',             title: 'Decentralized Exchanges' },
+  { id: 'dapp',            title: 'Decentralized Applications' },
+  { id: 'development',     title: 'Developer Tools' },
+  { id: 'gambling',        title: 'Gambling' },
+  { id: 'gaming',          title: 'Gaming' },
+  { id: 'launchpad',       title: 'Launchpads' },
+  { id: 'lending',         title: 'Lending' },
+  { id: 'marketplace',     title: 'Marketplaces' },
+  { id: 'mining',          title: 'Mining' },
+  { id: 'nft',             title: 'NFT' },
+  { id: 'payments',        title: 'Payment Solutions' },
+  { id: 'privacy',         title: 'Privacy' },
+  { id: 'stablecoin',      title: 'Stablecoins' },
+  { id: 'socialmedia',     title: 'Social Media' },
+  { id: 'utilities',       title: 'Utilities' },
+  { id: 'wallet',          title: 'Wallets' },
+  { id: 'cex',             title: 'Centralized Exchanges' }
 ];
 
 const SHORT_LIMIT = 9;
@@ -344,8 +345,13 @@ function renderMap() {
   container.classList.toggle('short-mode', isShort);
 
   let html = '';
+  let categoryNumber = 0;
 
-  CATEGORIES.forEach(cat => {
+  const categories = isShort
+    ? [...CATEGORIES].sort((a, b) => a.title.localeCompare(b.title, 'en'))
+    : CATEGORIES;
+
+  categories.forEach(cat => {
     const projects = allItems.filter(p => {
       if (!p.features || !p.features.includes(cat.id)) return false;
       if (!includeLayer2 && p.features.includes('layer2')) return false;
@@ -360,7 +366,7 @@ function renderMap() {
       <section class="theme-1 category-section" id="${cat.id}">
         <div class="category-header">
           <div class="category-header-left">
-            <span class="category-number">${cat.number}</span>
+            <span class="category-number">${String(++categoryNumber).padStart(2, '0')}</span>
             <h2 class="category-title">${cat.title}</h2>
           </div>
           <span class="muted category-count">${projects.length}</span>
@@ -381,35 +387,6 @@ function renderMap() {
         </div>
       </section>`;
   });
-
-  const uncategorized = allItems.filter(p => {
-    if (!includeLayer2 && p.features && p.features.includes('layer2')) return false;
-    return !CATEGORIES.some(c => p.features && p.features.includes(c.id));
-  });
-
-  if (uncategorized.length) {
-    const shown = isShort ? uncategorized.slice(0, SHORT_LIMIT) : uncategorized;
-    html += `
-      <section class="theme-1 category-section">
-        <div class="category-header">
-          <div class="category-header-left">
-            <span class="category-number">+</span>
-            <h2 class="category-title">Other / Core Infrastructure</h2>
-          </div>
-          <span class="muted category-count">${uncategorized.length}</span>
-        </div>
-        <div class="logo-grid">
-          ${shown.map(p => `
-            <a class="logo-item" href="${p.link}" target="_blank" rel="noopener">
-              <div class="logo-wrapper">
-                <img src="${p.logo}" alt="${p.name}"
-                     onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp'">
-              </div>
-              <span class="name">${p.name}</span>
-            </a>`).join('')}
-        </div>
-      </section>`;
-  }
 
   container.innerHTML = html || '<p class="no-items muted">No projects match the current filters.</p>';
 }

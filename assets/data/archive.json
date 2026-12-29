@@ -1,10 +1,52 @@
 [
 {
+  "name": "Kasplex",
+  "description": "A based-rollup zkEVM Layer 2 on Kaspa that uses L1 for sequencing and data availability, providing the KRC-20 token standard, ZK-proven EVM smart contracts, and $KAS as gas.",
+  "link": "https://kasplex.org",
+  "logo": "https://kaspahub.org/assets/logos/kasplex.webp",
+  "category": ["Layer 2"],
+  "features": ["reviewed", "layer2", "l2"]
+},
+{
+  "name": "Covex Studio",
+  "description": "A development environment for Kaspa covenants that lets users design spending rules in SilverScript, test them, build interactive application interfaces, publish events, and sign transactions.",
+  "link": "https://covex.studio",
+  "logo": "https://kaspahub.org/assets/logos/covex.webp",
+  "category": ["Developer Tools"],
+  "features": ["development"],
+  "added": 1797771026
+},
+{
   "name": "Kas.fyi",
   "description": "Kas.fyi is a user-friendly Kaspa explorer with live metrics, richlist, market stats, and real-time transaction data - perfect for exploring blocks, addresses, and on-chain activity.",
   "link": "https://kas.fyi",
   "logo": "https://kaspahub.org/assets/logos/archive/kasfyi.webp",
   "features": ["blockExplorer"]
+},
+{
+  "name": "Kaspa Finance",
+  "description": "A DEX and DeFi platform on Kaspa's Kasplex zkEVM, offering fast swaps, liquidity, farms, lending, AI-driven DeFai tools, and a Token Creator Tool for KRC20 and other tokens.",
+  "link": "https://kaspafinance.io",
+  "logo": "https://kaspahub.org/assets/logos/kaspafinance.webp",
+  "category": ["DeFi"],
+  "features": ["reviewed", "layer2", "dex"]
+},
+{
+  "name": "Karat",
+  "description": "Token scanner and grading tool for Kaspa KCC20 contracts that rates tokens based on on-chain properties like mint authority, supply, and ownership.",
+  "link": "https://www.karatscan.space",
+  "logo": "https://kaspahub.org/assets/logos/karatscan.webp",
+  "category": ["Analytics"],
+  "features": ["analytics", "utilities"]
+},
+{
+  "name": "Kaspa Notary",
+  "description": "Document notarization on the Kaspa network. Upload PDFs, sign with any Kaspa wallet (single or two-party agreements), and seal immutable proofs with timestamps, hashes, and addresses on the BlockDAG.",
+  "link": "https://kaspanotary.com",
+  "logo": "https://kaspahub.org/assets/logos/kaspero.webp",
+  "category": ["Notarization"],
+  "features": ["reviewed", "utilities"],
+  "added": 1779062400
 },
 {
   "name": "Binance Pool",
@@ -19,6 +61,20 @@
   "link": "https://katscan.xyz",
   "logo": "https://kaspahub.org/assets/logos/archive/katscan.webp",
   "features": ["blockExplorer"]
+},
+{
+  "name": "Kaspa Speed",
+  "description": "An interactive community site that visualizes and compares Kaspa network speed against other blockchains with live dashboards, payment simulations, and block production races.",
+  "link": "https://kaspaspeed.com",
+  "logo": "https://kaspahub.org/assets/logos/kaspaspeed.webp",
+  "features": ["reviewed", "education", "visualizer"]
+},
+{
+  "name": "BMT University",
+  "description": "A learn-to-earn educational platform offering in-depth courses on Kaspa technology and cryptocurrency topics, with interactive quizzes, progress tracking, certificates, and token rewards for completion.",
+  "link": "https://bmtuniversity.com",
+  "logo": "https://kaspahub.org/assets/logos/bmtuniversity.webp",
+  "features": ["reviewed", "layer2", "education"]
 },
 {
   "name": "KaspArchive",
@@ -70,6 +126,14 @@
   "logo": "https://kaspahub.org/assets/logos/kasregister.webp",
   "features": ["reviewed", "development", "payments"],
   "added": 1792438745
+},
+{
+  "name": "KasMart",
+  "description": "A decentralized marketplace on Kaspa where users can buy and sell physical items, services, NFTs, and gigs using $KAS cryptocurrency.",
+  "link": "https://kasmart.org",
+  "logo": "https://kaspahub.org/assets/logos/kaspa-2.webp",
+  "category": ["Marketplaces"],
+  "features": ["marketplace"]
 },
 {
   "name": "KrokoSwap",
@@ -294,13 +358,6 @@
   "link": "https://github.com/KaspaPulse/KaspaGateway",
   "logo": "https://kaspahub.org/assets/logos/archive/kg.webp",
   "features": ["blockExplorer"]
-},
-{
-  "name": "Kaspian",
-  "description": "Simple and lightweight Chrome extension wallet for Kaspa, offering seamless self-custodial storage and management of coins.",
-  "link": "https://chromewebstore.google.com/detail/kaspian/cidcgacclonccobcbihholdncmehnlpl",
-  "logo": "https://kaspahub.org/assets/logos/archive/kaspian.webp",
-  "features": ["openSource", "selfCustodial", "browserExtension"]
 },
 {
   "name": "SeedBuster",
