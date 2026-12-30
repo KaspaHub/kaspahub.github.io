@@ -193,11 +193,35 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 
 const items = [
 {
+	"name": "Rusty Kaspa",
+	"description": "The official Rust implementation of the Kaspa full-node and related libraries, designed for high-performance and scalability. It supports the BlockDAG protocol, enabling rapid transaction confirmations and high throughput.",
+	"link": "https://github.com/kaspanet/rusty-kaspa",
+	"features": ["reviewed", "rust"]
+},
+{
 	"name": "SilverScript Studio",
 	"description": "Browser-based IDE for writing, compiling, and deploying SilverScript smart contracts on Kaspa.",
 	"link": "https://silverscriptstudio.com",
 	"logo": "https://kaspahub.org/assets/logos/silverscriptstudio.webp",
 	"features": ["reviewed", "development"]
+},
+{
+	"name": "HardKAS",
+	"description": "Local-first development framework, transaction simulator, and visual IDE for Kaspa L1. Build, simulate, and test native Kaspa transactions, SilverScript smart contracts, and covenants with reproducible artifacts.",
+	"link": "https://github.com/KasLabDevs/HardKas",
+	"features": ["reviewed", "typescript"],
+},
+{
+	"name": "Ghostlink",
+	"description": "A Kaspa wallet authentication SDK for integrating wallet-based login into dApps, featuring TypeScript packages, Vue and React components, and backend session verification with SQLite or PostgreSQL.",
+	"link": "https://www.ghostlinksdk.com",
+	"features": ["typescript"]
+},
+{
+	"name": "GhostID",
+	"description": "An open-source identity SDK for browser-based applications, featuring encrypted local identity storage, Kaspa address management, cryptographic message signing, and customizable authentication interfaces.",
+	"link": "https://www.ghostid.dev",
+	"features": ["typescript"]
 },
 {
 	"name": "Kasway",
@@ -230,12 +254,6 @@ const items = [
 	"features": ["development"]
 },
 {
-	"name": "Rusty Kaspa",
-	"description": "The official Rust implementation of the Kaspa full-node and related libraries, designed for high-performance and scalability. It supports the BlockDAG protocol, enabling rapid transaction confirmations and high throughput.",
-	"link": "https://github.com/kaspanet/rusty-kaspa",
-	"features": ["reviewed", "rust"]
-},
-{
 	"name": "WASM32 SDK",
 	"description": "WASM bindings for Rusty Kaspa, enabling Rust code integration in JavaScript and TypeScript environments. Ideal for developers building Kaspa applications with web compatibility and high performance.",
 	"link": "https://kaspa.aspectron.org/docs/index.html",
@@ -246,12 +264,6 @@ const items = [
 	"description": "A Rust-based PostgreSQL indexer for Kaspa, optimized for concurrency and compatibility with kaspa-rest-server. Ideal for developers needing efficient blockchain data indexing.",
 	"link": "https://hub.docker.com/r/supertypo/simply-kaspa-indexer",
 	"features": ["reviewed", "rust"]
-},
-{
-	"name": "HardKAS",
-	"description": "Local-first development framework, transaction simulator, and visual IDE for Kaspa L1. Build, simulate, and test native Kaspa transactions, SilverScript smart contracts, and covenants with reproducible artifacts.",
-	"link": "https://github.com/KasLabDevs/HardKas",
-	"features": ["reviewed", "typescript"],
 },
 {
 	"name": "x4kas",
