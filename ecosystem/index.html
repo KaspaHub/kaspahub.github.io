@@ -187,6 +187,22 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 	.category-dropdown { 
 		display: block; 
 	}
+
+	.searchControls {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0.5rem;
+	}
+	.searchControls > .view-controls, .searchControls > .sort-row {
+		width: 100%;
+		min-width: 0;
+		box-sizing: border-box;
+		justify-content: space-between;
+		flex-wrap: nowrap;
+	}
+	.view-controls .view-switch { flex-wrap: nowrap; }
+	.view-controls { overflow-x: auto; }
+	.view-button, .layer2-control { padding-inline: 0.3rem; }
 }
 
 #itemGrid[hidden], #mapContainer[hidden] { display: none; }
@@ -194,6 +210,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 .searchControls { flex-wrap: wrap; }
 .view-controls, .view-switch { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0.25rem; }
 .view-controls { font-size: 0.85rem; }
+.sort-row { display: inline-flex; align-items: center; }
 .view-button, .layer2-control, .searchControls #sortSelect {
 	display: inline-flex;
 	align-items: center;
@@ -282,18 +299,18 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 }
 #mapContainer .logo-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 130px), 1fr));
   gap: 0.7rem 0.5rem;
-  justify-items: center;
 }
 #mapContainer .logo-item {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
+  gap: 0.5rem;
   text-decoration: none;
   color: inherit;
   width: 100%;
-  max-width: 100px;
+  min-width: 0;
   transition: transform 0.15s ease;
 }
 #mapContainer .logo-item:hover { transform: translateY(-3px); }
@@ -310,8 +327,9 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 #mapContainer .logo-item .name {
   font-size: 0.7rem;
   font-weight: 600;
-  text-align: center;
-  margin-top: 0.3rem;
+  text-align: left;
+  min-width: 0;
+  overflow-wrap: anywhere;
   line-height: 1.25;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -331,11 +349,11 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 }
 #mapContainer .logo-wrapper {
   position: relative;
-  display: inline-block;
+  display: inline-flex;
+  flex-shrink: 0;
 }
 @media (max-width: 600px) {
   #mapContainer { column-width: 100%; }
-  #mapContainer .logo-grid { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); }
 }
 </style>
 
@@ -386,7 +404,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 			</label>
 		</div>
 
-		<div style="display: inline-flex;">
+		<div class="sort-row">
 			<p id="counter" aria-live="polite"></p>
 			<select id="sortSelect" aria-label="Sort Menu">
 				<option value="default">Default</option>
@@ -473,7 +491,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
     { id: 'wallet', title: 'Wallets' }
   ];
   const ITEMS_PER_PAGE = 48;
-  const SHORT_LIMIT = 9;
+  const SHORT_LIMIT = 10;
   const CATEGORY_LIMIT = 8;
   const DATA_URL = '/assets/data/ecosystem.json';
   const FALLBACK_LOGO = 'https://kaspahub.org/assets/logos/logo.webp';
