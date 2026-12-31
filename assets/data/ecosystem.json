@@ -2154,8 +2154,8 @@
 	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "mobile"]
 },
 {
-	"name": "Kasware",
-	"description": "The first open-source, non-custodial DeFi wallet for Kaspa, with token support, Kasplex and Igra ecosystem integration, and covenant features.",
+	"name": "KasWare",
+	"description": "The first open-source, non-custodial DeFi wallet for Kaspa, with token support, Igra Layer 2 integration, and covenant features.",
 	"link": "https://www.kasware.xyz",
 	"logo": "https://kaspahub.org/assets/logos/kaswarewallet.webp",
 	"category": "DeFi Wallet",
@@ -2453,14 +2453,6 @@
 	"category": "Software Wallet",
 	"features": ["wallet", "openSource", "selfCustodial", "web", "mobile"],
 	"added": 1798649210
-},
-{
-	"name": "Kache",
-	"description": "The self-custody wallet built for Kaspa, with bridging and swapping across Kasplex and Igra Layer 2 networks, .kas name support, and built-in markets.",
-	"link": "https://kachewallet.com",
-	"logo": "https://kaspahub.org/assets/logos/kachewallet.webp",
-	"category": "DeFi Wallet",
-	"features": ["wallet", "selfCustodial", "kasDomains", "browserExtension"]
 },
 {
 	"name": "Kaspa Kold",

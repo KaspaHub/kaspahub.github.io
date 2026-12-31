@@ -17,6 +17,14 @@
   "added": 1797771026
 },
 {
+  "name": "Kache",
+  "description": "The self-custody wallet built for Kaspa, with bridging and swapping across Kaspa and Igra Layer 2, .kas name support, and built-in markets.",
+  "link": "https://kachewallet.com",
+  "logo": "https://kaspahub.org/assets/logos/kachewallet.webp",
+  "category": "DeFi Wallet",
+  "features": ["wallet", "selfCustodial", "kasDomains", "browserExtension"]
+},
+{
   "name": "Kas.fyi",
   "description": "Kas.fyi is a user-friendly Kaspa explorer with live metrics, richlist, market stats, and real-time transaction data - perfect for exploring blocks, addresses, and on-chain activity.",
   "link": "https://kas.fyi",
