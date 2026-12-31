@@ -87,6 +87,32 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 	margin: 1.5rem 0 0.5rem;
 	font-size: 1.5rem;
 }
+.category-title.clickable {
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	user-select: none;
+}
+.category-title.clickable:hover {
+	filter: brightness(1.15);
+}
+.category-title .category-count {
+	font-weight: 500;
+	opacity: 0.75;
+	font-size: 0.9em;
+}
+.category-title .category-arrow {
+	width: 0.85em;
+	height: 0.85em;
+	flex-shrink: 0;
+	opacity: 0.75;
+	transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.category-title.clickable:hover .category-arrow {
+	transform: translateX(3px);
+	opacity: 1;
+}
 .category-selector {
 	margin-bottom: 1.5rem;
 }
@@ -98,14 +124,15 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 }
 .category-pill {
 	padding: 0.35rem 0.9rem;
-	background: linear-gradient(135deg, #22e39a, #0bbf7a7d);
-	border-radius: 10px;
 	border: 1px solid rgba(80, 255, 200, 0.2);
 	font-size: 0.85rem;
 	font-weight: 700;
 	color: #003326;
 	cursor: pointer;
-	transition: all 0.1s;
+	transition: all 0.2s;
+	box-shadow: 0 8px 22px rgba(53, 169, 149, .24), inset 0 1px 0 rgba(255, 255, 255, .35);
+	border-radius: 14px;
+	background: linear-gradient(110deg, #35a995 0%, #49c6a5 48%, #76d6a8 100%);
 }
 .category-pill.active {
 	color: white;
@@ -139,7 +166,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 	padding: 0 16px;
 	font-weight: 700;
 	transition: all 0.1s;
-	background-color: #22e39a;
+	background-color: #35a995;
 	background-image: url('data:image/svg+xml;utf8,<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 9L12 15L18 9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg>');
 	background-repeat: no-repeat;
 	background-position: right 10px center;
@@ -162,6 +189,154 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 	}
 }
 
+#itemGrid[hidden], #mapContainer[hidden] { display: none; }
+
+.searchControls { flex-wrap: wrap; }
+.view-controls, .view-switch { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0.25rem; }
+.view-controls { font-size: 0.85rem; }
+.view-button, .layer2-control, .searchControls #sortSelect {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	padding: 0.35rem 0.5rem;
+	min-height: 32px;
+	border: 1px solid transparent;
+	border-radius: 6px;
+	background: none;
+	box-shadow: none;
+	font: inherit;
+	white-space: nowrap;
+	cursor: pointer;
+	opacity: 0.65;
+	transition: background-color 0.15s, border-color 0.15s, opacity 0.15s;
+}
+.view-button, .layer2-control { color: inherit; }
+.view-button:hover, .layer2-control:hover, .searchControls #sortSelect:hover {
+	background: color-mix(in srgb, currentColor 5%, transparent);
+	opacity: 1;
+}
+.view-button[aria-pressed="true"], .layer2-control:has(input:checked), .searchControls #sortSelect {
+	background: color-mix(in srgb, currentColor 8%, transparent);
+	border-color: color-mix(in srgb, currentColor 14%, transparent);
+	opacity: 1;
+}
+.view-button:focus-visible, .layer2-control:has(input:focus-visible), .searchControls #sortSelect:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+.searchControls #sortSelect {
+	appearance: auto;
+	font-size: 0.85rem;
+	width: auto;
+	height: auto;
+	box-sizing: border-box;
+	margin-left: 10px;
+}
+.view-button svg { width: 17px; height: 17px; flex-shrink: 0; }
+.layer2-control #layer2Toggle {
+	appearance: auto;
+	width: 15px;
+	height: 15px;
+	margin: 0;
+	flex-shrink: 0;
+	accent-color: #35a995;
+	cursor: pointer;
+}
+
+#itemGrid.list-view { grid-template-columns: minmax(0, 1fr); }
+#itemGrid.list-view .item-card { width: 100%; max-width: none; }
+#itemGrid.list-view .item-description { width: 100%; max-width: none; min-width: 0; }
+
+@media (aspect-ratio > 1 / 1) {
+	#itemGrid.list-view .item-card {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+		align-items: center;
+		gap: 0.75rem;
+	}
+	#itemGrid.list-view .item-description { margin: 0; }
+}
+
+#mapContainer {
+  display: block;
+  column-width: 300px;
+  column-gap: 1.25rem;
+}
+#mapContainer.map-category { column-count: 1; }
+#mapContainer .category-section {
+  padding: 1rem 0.9rem 1.2rem;
+  break-inside: avoid;
+  margin-bottom: 1.25rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+#mapContainer .category-header {
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid #49EACB;
+}
+#mapContainer .category-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0;
+}
+#mapContainer .logo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+  gap: 0.7rem 0.5rem;
+  justify-items: center;
+}
+#mapContainer .logo-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+  max-width: 100px;
+  transition: transform 0.15s ease;
+}
+#mapContainer .logo-item:hover { transform: translateY(-3px); }
+#mapContainer .logo-item img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 9px;
+  background: #fff;
+  padding: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+#dark #mapContainer .logo-item img { background: #2a2a2a; }
+#mapContainer .logo-item .name {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 0.3rem;
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+#mapContainer .layer2-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: #49EACB;
+  color: #003326;
+  font-size: 0.6rem;
+  font-weight: 800;
+  padding: 1px 5px;
+  border-radius: 6px;
+}
+#mapContainer .logo-wrapper {
+  position: relative;
+  display: inline-block;
+}
+@media (max-width: 600px) {
+  #mapContainer { column-width: 100%; }
+  #mapContainer .logo-grid { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); }
+}
 </style>
 
 </head>
@@ -179,23 +354,40 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <div class="main-content-area">
 
 <section class="filter-list-main">
-	
-	<input type="search" id="searchInput" placeholder="Search..."/>
-	
+
+	<input type="search" id="searchInput" placeholder="Search..." aria-label="Search projects"/>
+
 	<div class="category-selector">
 		<div class="category-pills"></div>
-
-		<select id="categoryDropdown" class="category-dropdown mobile-only">
+		<select id="categoryDropdown" class="category-dropdown mobile-only" aria-label="Project category">
 			<option value="" selected>Categories</option>
 		</select>
 	</div>
-	
+
 	<div class="searchControls">
-	
-		<input type="checkbox" id="layer2Toggle" data-feature="layer2Toggle"><label style="font-size: 0.85rem;" for="layer2Toggle">Layer 2</label>
-		
+		<div class="view-controls">
+		<div class="view-switch" role="group" aria-label="Project view">
+      <button type="button" class="view-button" data-view="grid" aria-pressed="true" aria-controls="itemGrid mapContainer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>
+        <span>Grid</span>
+      </button>
+      <button type="button" class="view-button" data-view="list" aria-pressed="false" aria-controls="itemGrid mapContainer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="4" height="4" rx="1"></rect><path d="M11 6h10M11 12h10M11 18h10"></path><rect x="3" y="10" width="4" height="4" rx="1"></rect><rect x="3" y="16" width="4" height="4" rx="1"></rect></svg>
+        <span>List</span>
+      </button>
+      <button type="button" class="view-button" data-view="map" aria-pressed="false" aria-controls="itemGrid mapContainer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="11" rx="1.5"></rect><rect x="14" y="3" width="7" height="6" rx="1.5"></rect><rect x="3" y="18" width="7" height="3" rx="1"></rect><rect x="14" y="13" width="7" height="8" rx="1.5"></rect></svg>
+        <span>Map</span>
+      </button>
+    </div>
+			<label class="layer2-control" for="layer2Toggle">
+				<input type="checkbox" id="layer2Toggle" data-feature="layer2Toggle" checked>
+				<span>Igra L2</span>
+			</label>
+		</div>
+
 		<div style="display: inline-flex;">
-			<p id="counter"></p>
+			<p id="counter" aria-live="polite"></p>
 			<select id="sortSelect" aria-label="Sort Menu">
 				<option value="default">Default</option>
 				<option value="newest">Newest</option>
@@ -203,18 +395,17 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 				<option value="za">Z - A</option>
 			</select>
 		</div>
-	
 	</div>
-	
-	<div class="filter-grid" id="itemGrid"><div class="fade-in" id="loading"><span class="spinner"></span><span>Loading...</span></div></div>
-	
+
+	<div class="filter-grid" id="itemGrid" aria-busy="true"><div class="fade-in" id="loading"><span class="spinner"></span><span>Loading...</span></div></div>
+	<div id="mapContainer" aria-busy="true" hidden></div>
 
 </section>
 
 </div>
 </main>
 
-<button class="theme-1" id="loadMoreBtn">Load More</button>
+<button class="theme-1" id="loadMoreBtn" hidden>Load More</button>
 
 <footer>
 
@@ -254,191 +445,451 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <script type="text/javascript">
 'use strict';
 
+(() => {
 
-const CATEGORIES = [
-  { id: 'education',       title: 'Education' },
-  { id: 'analytics',       title: 'Analytics' },
-  { id: 'ai',              title: 'Artificial Intelligence' },
-  { id: 'blockExplorer',   title: 'Block Explorers' },
-  { id: 'bridge',          title: 'Bridges' },
-  { id: 'cryptoCard',      title: 'Crypto Cards' },
-  { id: 'dex',             title: 'Decentralized Exchanges' },
-  { id: 'dapp',            title: 'Decentralized Applications' },
-  { id: 'development',     title: 'Developer Tools' },
-  { id: 'gambling',        title: 'Gambling' },
-  { id: 'gaming',          title: 'Gaming' },
-  { id: 'launchpad',       title: 'Launchpads' },
-  { id: 'lending',         title: 'Lending' },
-  { id: 'marketplace',     title: 'Marketplaces' },
-  { id: 'mining',          title: 'Mining' },
-  { id: 'nft',             title: 'NFT' },
-  { id: 'payments',        title: 'Payment Solutions' },
-  { id: 'privacy',         title: 'Privacy' },
-  { id: 'stablecoin',      title: 'Stablecoins' },
-  { id: 'socialmedia',     title: 'Social Media' },
-  { id: 'utilities',       title: 'Utilities' },
-  { id: 'wallet',          title: 'Wallets' },
-  { id: 'cex',             title: 'Centralized Exchanges' }
-];
+  const CATEGORIES = [
+    { id: 'education', title: 'Education' },
+    { id: 'analytics', title: 'Analytics' },
+    { id: 'ai', title: 'Artificial Intelligence' },
+    { id: 'blockExplorer', title: 'Block Explorers' },
+    { id: 'bridge', title: 'Bridges' },
+    { id: 'cryptoCard', title: 'Crypto Cards' },
+    { id: 'cex', title: 'Centralized Exchanges' },
+    { id: 'dex', title: 'Decentralized Exchanges' },
+    { id: 'dapp', title: 'Decentralized Applications' },
+    { id: 'development', title: 'Developer Tools' },
+    { id: 'gambling', title: 'Gambling' },
+    { id: 'gaming', title: 'Gaming' },
+    { id: 'launchpad', title: 'Launchpads' },
+    { id: 'lending', title: 'Lending' },
+    { id: 'marketplace', title: 'Marketplaces' },
+    { id: 'mining', title: 'Mining' },
+    { id: 'nft', title: 'NFT' },
+    { id: 'payments', title: 'Payment Solutions' },
+    { id: 'privacy', title: 'Privacy' },
+    { id: 'stablecoin', title: 'Stablecoins' },
+    { id: 'socialmedia', title: 'Social Media' },
+    { id: 'utilities', title: 'Utilities' },
+    { id: 'wallet', title: 'Wallets' }
+  ];
+  const ITEMS_PER_PAGE = 48;
+  const SHORT_LIMIT = 9;
+  const CATEGORY_LIMIT = 8;
+  const DATA_URL = '/assets/data/ecosystem.json';
+  const FALLBACK_LOGO = 'https://kaspahub.org/assets/logos/logo.webp';
 
-const categoryDropdown = document.getElementById('categoryDropdown');
-const categoryOptions = [
-	{ id: 'all', title: 'All' },
-	...CATEGORIES.slice().sort((a, b) => a.title.localeCompare(b.title))
-];
-document.querySelector('.category-pills').innerHTML = categoryOptions.map(({ id, title }) => `<button class="category-pill" data-feature="${id}">${title}</button>`).join('');
-categoryDropdown.insertAdjacentHTML('beforeend', categoryOptions.map(({ id, title }) => `<option value="${id}">${title}</option>`).join(''));
+  const itemGrid = document.getElementById('itemGrid');
+  const mapContainer = document.getElementById('mapContainer');
+  const loadMoreBtn = document.getElementById('loadMoreBtn');
+  const searchInput = document.getElementById('searchInput');
+  const sortSelect = document.getElementById('sortSelect');
+  const layer2Toggle = document.getElementById('layer2Toggle');
+  const counter = document.getElementById('counter');
+  const categoryDropdown = document.getElementById('categoryDropdown');
+  const categoryPillContainer = document.querySelector('.category-pills');
+  const viewButtons = [...document.querySelectorAll('.view-button')];
+  const categoryOptions = [
+    { id: 'all', title: 'All' },
+    ...CATEGORIES.slice().sort((a, b) => a.title.localeCompare(b.title, 'en'))
+  ];
+  let items = [];
+  let filteredItems = [];
+  let displayItems = [];
+  let currentIndex = 0;
+  let selectedCategory = '';
+  let currentView = 'grid';
+  let loadState = 'loading';
+  let requestInFlight = false;
 
+  function element(tag, className = '', text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
 
-categoryDropdown.addEventListener('change', () => {
-	const value = categoryDropdown.value;
-	const pill = Array.from(categoryPills).find(p => p.dataset.feature === value);
-	if (pill) {
-		if (!pill.classList.contains('active')) pill.click();
-	} else {
-		categoryPills.forEach(p => p.classList.remove('active'));
-		filterItems();
-	}
-});
+  function readTimestamp(value) {
+    if (typeof value !== 'number' && typeof value !== 'string') return null;
+    if (typeof value === 'string' && !value.trim()) return null;
+    const timestamp = Number(value);
+    return Number.isFinite(timestamp) && timestamp >= 0 ? timestamp : null;
+  }
 
+  function safeURL(value) {
+    if (typeof value !== 'string' || !value.trim()) return '';
+    try {
+      const url = new URL(value, document.baseURI);
+      return ['https:', 'http:'].includes(url.protocol) ? url.href : '';
+    } catch {
+      return '';
+    }
+  }
 
-const itemGrid = document.getElementById('itemGrid');
-const loadMoreBtn = document.getElementById('loadMoreBtn');
-const searchInput = document.getElementById('searchInput');
-const sortSelect = document.getElementById('sortSelect');
-const counter = document.getElementById('counter');
-const itemsPerPage = 48;
-let currentIndex = 0;
-let items = [];
-let filteredItems = [];
-let displayItems = [];
+  function normalizeItem(raw, sourceIndex) {
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+    const text = value => typeof value === 'string' ? value : '';
+    const features = [...new Set(Array.isArray(raw.features) ? raw.features.filter(value => typeof value === 'string') : [])];
+    return {
+      name: text(raw.name).trim() || 'Unnamed project',
+      description: text(raw.description),
+      category: raw.category ?? '',
+      link: safeURL(raw.link),
+      logo: safeURL(raw.logo) || FALLBACK_LOGO,
+      features,
+      added: readTimestamp(raw.added),
+      sourceIndex
+    };
+  }
 
-const categoryPills = document.querySelectorAll('.category-pill');
-const layer2Toggle = document.getElementById('layer2Toggle');
+  function createLogo(item, size) {
+    const image = element('img');
+    image.src = item.logo;
+    image.alt = '';
+    if (size) {
+      image.width = size;
+      image.height = size;
+    }
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    image.addEventListener('error', () => {
+      if (image.src !== FALLBACK_LOGO) image.src = FALLBACK_LOGO;
+    }, { once: true });
+    return image;
+  }
 
-function renderItems(reset = false) {
-	if (reset) {
-		itemGrid.innerHTML = '';
-		currentIndex = 0;
-	}
-	
-	const slice = displayItems.slice(currentIndex, currentIndex + itemsPerPage);
-	const htmlParts = [];
-	
-	slice.forEach(({ item, title }) => {
-		if (title) htmlParts.push(`<h2 class="category-title">${title}</h2>`);
-		let badgeHtml = '';
-		if (item.features.includes('verified')) {
-			badgeHtml = '<span class="feature-tag verified"></span>';
-		} else if (item.features.includes('reviewed')) {
-			badgeHtml = '<span class="feature-tag reviewed"></span>';
-		}
-	
-		htmlParts.push(`<a href="${item.link}" target="_blank" rel="noopener" class="item-card theme-1"><div class="item-wrapper"><div class="item-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-head"><span class="item-title">${item.name}&nbsp;${badgeHtml ?? ''}</span><span class="item-category">${item.category ?? ''}</span></div></div><p class="item-description">${item.description ?? ''}</p></a>`);
-	});
-	
-	itemGrid.insertAdjacentHTML('beforeend', htmlParts.join(''));
-	
-	currentIndex += slice.length;
-	counter.textContent = `(${filteredItems.length} of ${items.length})`;
-	loadMoreBtn.style.display = currentIndex < displayItems.length ? 'block' : 'none';
+  function projectElement(item, className, fallbackTag) {
+    const node = element(item.link ? 'a' : fallbackTag, className);
+    node.dataset.projectIndex = String(item.sourceIndex);
+    if (item.link) {
+      node.href = item.link;
+      node.target = '_blank';
+      node.rel = 'noopener noreferrer';
+    }
+    return node;
+  }
+
+  function createProjectCard(item) {
+    const card = projectElement(item, 'item-card theme-1', 'article');
+    const wrapper = element('div', 'item-wrapper');
+    const logo = element('div', 'item-logo');
+    logo.append(createLogo(item));
+    const head = element('div', 'item-head');
+    const title = element('span', 'item-title', item.name);
+    if (item.features.includes('verified')) {
+      title.append(document.createTextNode('\u00a0'), element('span', 'feature-tag verified'));
+    } else if (item.features.includes('reviewed')) {
+      title.append(document.createTextNode('\u00a0'), element('span', 'feature-tag reviewed'));
+    }
+    head.append(title);
+    head.append(element('span', 'item-category', item.category));
+    wrapper.append(logo, head);
+    const description = element('p', 'item-description', item.description);
+    card.append(wrapper, description);
+    return card;
+  }
+
+  function createMapProject(item) {
+    const project = projectElement(item, 'logo-item', 'div');
+    project.title = item.name;
+    const wrapper = element('div', 'logo-wrapper');
+    wrapper.append(createLogo(item, 40));
+    if (item.features.includes('layer2')) {
+      const badge = element('span', 'layer2-badge', 'L2');
+      badge.setAttribute('aria-label', 'Layer 2');
+      wrapper.append(badge);
+    }
+    project.append(wrapper, element('span', 'name', item.name));
+    return project;
+  }
+
+  function categorySections(entries, alphabetical = false) {
+    const categories = alphabetical
+      ? CATEGORIES.slice().sort((a, b) => a.title.localeCompare(b.title, 'en'))
+      : CATEGORIES;
+    const sections = categories.map(category => ({
+      ...category,
+      entries: entries.filter(item => item.features.includes(category.id))
+    })).filter(section => section.entries.length);
+
+    return sections;
+  }
+
+  function createCategoryTitle(title, count, categoryId, showArrow = true) {
+    const heading = element('h2', 'category-title');
+    heading.append(document.createTextNode(title));
+    if (count !== undefined) {
+      const countSpan = element('span', 'category-count', `(${count})`);
+      heading.append(document.createTextNode(' '), countSpan);
+    }
+    if (categoryId) {
+      heading.classList.add('clickable');
+      heading.setAttribute('role', 'button');
+      heading.setAttribute('tabindex', '0');
+      heading.setAttribute('aria-label', `Open ${title} category`);
+      if (showArrow) {
+        const arrow = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        arrow.setAttribute('class', 'category-arrow');
+        arrow.setAttribute('viewBox', '0 0 24 24');
+        arrow.setAttribute('fill', 'none');
+        arrow.setAttribute('stroke', 'currentColor');
+        arrow.setAttribute('stroke-width', '2.2');
+        arrow.setAttribute('stroke-linecap', 'round');
+        arrow.setAttribute('stroke-linejoin', 'round');
+        arrow.setAttribute('aria-hidden', 'true');
+        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        path.setAttribute('d', 'M9 18l6-6-6-6');
+        arrow.append(path);
+        heading.append(arrow);
+      }
+      const activate = () => {
+        selectCategory(categoryId);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      heading.addEventListener('click', activate);
+      heading.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          activate();
+        }
+      });
+    }
+    return heading;
+  }
+
+  function groupItems(grouped) {
+    if (!grouped) return filteredItems.map(item => ({ item }));
+    const sections = [];
+    const sponsored = filteredItems.filter(item => item.features.includes('sponsored')).slice(0, 4);
+    const popular = filteredItems.filter(item => item.features.includes('popular')).slice(0, 4);
+    const recent = filteredItems.filter(item => item.added !== null)
+      .sort((a, b) => b.added - a.added).slice(0, 4);
+    if (sponsored.length) sections.push({ title: 'Sponsored', entries: sponsored });
+    if (popular.length) sections.push({ title: 'Popular', entries: popular });
+    if (recent.length) sections.push({ title: 'Newly listed', entries: recent });
+    const catSections = categorySections(filteredItems);
+    for (const section of catSections) {
+      sections.push({
+        title: section.title,
+        id: section.id,
+        entries: section.entries.slice(0, CATEGORY_LIMIT),
+        total: section.entries.length
+      });
+    }
+    return sections.flatMap(({ title, id, entries, total }) => entries.map((item, index) => ({
+      item,
+      title: index === 0 ? title : '',
+      categoryId: index === 0 ? id : undefined,
+      count: index === 0 && id ? total : undefined
+    })));
+  }
+
+  function emptyMessage() {
+    return element('p', 'no-items-message', items.length
+      ? 'No items match your search and filters.'
+      : 'No projects are available yet.');
+  }
+
+  function updateLoadMore() {
+    const visible = loadState === 'ready' && currentView !== 'map' && currentIndex < displayItems.length;
+    loadMoreBtn.hidden = !visible;
+    loadMoreBtn.style.display = visible ? 'block' : 'none';
+  }
+
+  function renderItems(reset = false) {
+    if (reset) {
+      itemGrid.replaceChildren();
+      currentIndex = 0;
+    }
+    if (!displayItems.length) {
+      itemGrid.replaceChildren(emptyMessage());
+      updateLoadMore();
+      return;
+    }
+    const slice = displayItems.slice(currentIndex, currentIndex + ITEMS_PER_PAGE);
+    const fragment = document.createDocumentFragment();
+    for (const { item, title, categoryId, count } of slice) {
+      if (title) fragment.append(createCategoryTitle(title, count, categoryId));
+      fragment.append(createProjectCard(item));
+    }
+    itemGrid.append(fragment);
+    currentIndex += slice.length;
+    updateLoadMore();
+  }
+
+function renderMap() {
+  mapContainer.replaceChildren();
+  const selected = CATEGORIES.find(category => category.id === selectedCategory);
+  mapContainer.classList.toggle('map-category', Boolean(selected));
+  if (!filteredItems.length) {
+    mapContainer.append(emptyMessage());
+    return;
+  }
+
+  const sections = categorySections(filteredItems, true).filter(section => !selected || section.id === selected.id);
+  if (!sections.length) {
+    mapContainer.append(emptyMessage());
+    return;
+  }
+  const fragment = document.createDocumentFragment();
+  for (const section of sections) {
+    const panel = element('section', 'theme-1 category-section');
+    const logos = element('div', 'logo-grid');
+
+    for (const item of (selected ? section.entries : section.entries.slice(0, SHORT_LIMIT))) {
+      logos.append(createMapProject(item));
+    }
+
+    if (selected) {
+      panel.append(logos);
+    } else {
+      const titleId = `map-category-${section.id}`;
+      panel.setAttribute('aria-labelledby', titleId);
+      const header = element('div', 'category-header');
+      const title = createCategoryTitle(section.title, section.entries.length, section.id, false);
+      title.id = titleId;
+      header.append(title);
+      panel.append(header, logos);
+    }
+
+    fragment.append(panel);
+  }
+  mapContainer.append(fragment);
 }
 
-function groupItems(grouped) {
-	if (!grouped) return filteredItems.map(item => ({ item }));
-	const sponsored = filteredItems.filter(item => item.features?.includes('sponsored')).slice(0, 4);
-	const popular = filteredItems.filter(item => item.features?.includes('popular')).slice(0, 4);
-	const recent = filteredItems.filter(item => item.added != null && Number.isFinite(Number(item.added)))
-		.sort((a, b) => b.added - a.added).slice(0, 4);
-	const sections = CATEGORIES.map(({ id, title }) => [title, filteredItems.filter(item => item.features?.includes(id))])
-		.filter(([, entries]) => entries.length);
-	if (recent.length) sections.unshift(['Newly listed', recent]);
-	if (popular.length) sections.unshift(['Popular', popular]);
-	if (sponsored.length) sections.unshift(['Sponsored', sponsored]);
-	return sections.flatMap(([title, entries]) => entries.map((item, index) => ({ item, title: index === 0 ? title : '' })));
-}
+  function renderStatus() {
+    const failed = loadState === 'error';
+    for (const container of [itemGrid, mapContainer]) {
+      const message = element('div', 'no-items-message');
+      message.setAttribute('role', 'status');
+      if (failed) {
+        message.append(element('p', '', 'Failed to load projects. Please try again.'));
+        const retry = element('button', 'theme-1', 'Retry');
+        retry.type = 'button';
+        retry.addEventListener('click', loadItems);
+        message.append(retry);
+      } else {
+        const spinner = element('span', 'spinner');
+        spinner.setAttribute('aria-hidden', 'true');
+        message.append(spinner, document.createTextNode(' Loading...'));
+      }
+      container.replaceChildren(message);
+      container.setAttribute('aria-busy', String(!failed));
+    }
+    counter.textContent = failed ? 'Unavailable' : '';
+    updateLoadMore();
+  }
 
-function filterItems() {
-	const selectedFeature = document.querySelector('.category-pill.active')?.dataset.feature || '';
-	const searchTerm = searchInput.value.trim().toLowerCase();
-	const includeLayer2 = layer2Toggle.checked;
-	filteredItems = [];
-	for (let i = 0; i < items.length; i++) {
-		const item = items[i];
-		if (selectedFeature && selectedFeature !== 'all' && !item.features.includes(selectedFeature)) continue;
-		if (!includeLayer2 && item.features.includes('layer2')) continue;
-		if (searchTerm && !item.name.toLowerCase().includes(searchTerm) && !item.description.toLowerCase().includes(searchTerm)) continue;
-		filteredItems.push(item);
-	}
-	const sortMode = sortSelect.value;
+  function filterItems() {
+    if (loadState !== 'ready') return;
+    const searchTerm = searchInput.value.trim().toLowerCase();
+    const includeLayer2 = layer2Toggle.checked;
+    filteredItems = items.filter(item => {
+      if (!includeLayer2 && item.features.includes('layer2')) return false;
+      if (selectedCategory && selectedCategory !== 'all' && !item.features.includes(selectedCategory)) return false;
+      return !searchTerm || item.name.toLowerCase().includes(searchTerm) || item.description.toLowerCase().includes(searchTerm);
+    });
+    const sortMode = sortSelect.value;
+    if (sortMode === 'newest') {
+      filteredItems.sort((a, b) => {
 
-	// if (sortMode === 'newest') {
-	// 	filteredItems.sort((a, b) => (b.added ?? 0) - (a.added ?? 0));
-	// }
-	
-	if (sortMode === 'newest') {
-		const withAdded = [];
-		const withoutAdded = [];
-		for (const item of filteredItems) {
-			if (item.added != null) withAdded.push(item);
-			else withoutAdded.push(item);
-		}
-		withAdded.sort((a, b) => b.added - a.added);
-		withoutAdded.reverse();
-		filteredItems = withAdded.concat(withoutAdded);
-	} else if (sortMode === 'az') {
-		filteredItems.sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
-	} else if (sortMode === 'za') {
-		filteredItems.sort((a, b) => b.name.localeCompare(a.name, 'en', { sensitivity: 'base' }));
-	}
-	
-	if (!filteredItems.length) {
-		itemGrid.innerHTML = '<p class="no-items-message">No items match your search and filters.</p>';
-		counter.textContent = `(0 of ${items.length})`;
-		loadMoreBtn.style.display = 'none';
-		return;
-	}
-	displayItems = groupItems(!selectedFeature && !searchTerm && sortMode === 'default');
-	renderItems(true);
-}
+        if (a.added === null && b.added === null) return b.sourceIndex - a.sourceIndex;
+        if (a.added === null) return 1;
+        if (b.added === null) return -1;
+        return b.added - a.added || a.sourceIndex - b.sourceIndex;
+      });
+    } else if (sortMode === 'az') {
+      filteredItems.sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
+    } else if (sortMode === 'za') {
+      filteredItems.sort((a, b) => b.name.localeCompare(a.name, 'en', { sensitivity: 'base' }));
+    }
 
-categoryPills.forEach(pill => pill.addEventListener('click', () => {
-	const isActive = pill.classList.contains('active');
-	categoryPills.forEach(p => p.classList.remove('active'));
-	if (!isActive) pill.classList.add('active');
-	categoryDropdown.value = document.querySelector('.category-pill.active')?.dataset.feature || '';
-	filterItems();
-}));
+    displayItems = groupItems(!selectedCategory && !searchTerm && sortMode === 'default');
+    counter.textContent = `(${filteredItems.length} of ${items.length})`;
+    itemGrid.setAttribute('aria-busy', 'false');
+    mapContainer.setAttribute('aria-busy', 'false');
+    renderItems(true);
+    if (currentView === 'map') renderMap();
+  }
 
-searchInput.addEventListener('input', filterItems);
-sortSelect.addEventListener('change', filterItems);
-layer2Toggle.addEventListener('change', filterItems);
-loadMoreBtn.addEventListener('click', () => renderItems());
+  function selectCategory(value) {
+    selectedCategory = categoryOptions.some(category => category.id === value) ? value : '';
+    categoryDropdown.value = selectedCategory;
+    for (const pill of categoryPillContainer.querySelectorAll('.category-pill')) {
+      const active = pill.dataset.feature === selectedCategory;
+      pill.classList.toggle('active', active);
+      pill.setAttribute('aria-pressed', String(active));
+    }
+    filterItems();
+  }
 
-fetch('/assets/data/ecosystem.json')
-	.then(res => res.json())
-	.then(data => {
-		items = data;
-		applyCategoryFromURL();
-		filterItems();
-	})
-	.catch(() => itemGrid.innerHTML = '<p class="no-items-message">Failed to load projects.</p>');
+  function setView(view) {
+    if (!['grid', 'list', 'map'].includes(view)) return;
+    currentView = view;
+    const isMap = view === 'map';
+    itemGrid.hidden = isMap;
+    mapContainer.hidden = !isMap;
+    itemGrid.classList.toggle('list-view', view === 'list');
+    for (const button of viewButtons) {
+      const active = button.dataset.view === view;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    }
+    if (loadState === 'ready' && isMap) renderMap();
+    else if (loadState !== 'ready') renderStatus();
+    updateLoadMore();
+  }
 
+  function applyCategoryFromURL() {
+    const requested = new URLSearchParams(location.search).get('category');
+    if (!requested) return;
+    const category = categoryOptions.find(option => option.id.toLowerCase() === requested.toLowerCase());
+    if (category) selectCategory(category.id);
+  }
 
-function applyCategoryFromURL() {
-	const category = new URLSearchParams(location.search).get('category');
-	if (!category) return;
+  async function loadItems() {
+    if (requestInFlight) return;
+    requestInFlight = true;
+    loadState = 'loading';
+    renderStatus();
+    try {
+      const response = await fetch(DATA_URL);
+      if (!response.ok) throw new Error(`Project request failed (${response.status})`);
+      const data = await response.json();
+      if (!Array.isArray(data)) throw new TypeError('Expected an array of projects');
+      items = data.map(normalizeItem).filter(Boolean);
+      loadState = 'ready';
+      filterItems();
+    } catch (error) {
+      console.error('Unable to load projects:', error);
+      loadState = 'error';
+      renderStatus();
+    } finally {
+      requestInFlight = false;
+    }
+  }
 
-	const pill = Array.from(categoryPills).find(p => 
-		p.dataset.feature.toLowerCase() === category.toLowerCase()
-	);
+  for (const category of categoryOptions) {
+    const pill = element('button', 'category-pill', category.title);
+    pill.type = 'button';
+    pill.dataset.feature = category.id;
+    pill.setAttribute('aria-pressed', 'false');
+    pill.addEventListener('click', () => selectCategory(selectedCategory === category.id ? '' : category.id));
+    categoryPillContainer.append(pill);
+    const option = element('option', '', category.title);
+    option.value = category.id;
+    categoryDropdown.append(option);
+  }
+  categoryDropdown.addEventListener('change', () => selectCategory(categoryDropdown.value));
+  searchInput.addEventListener('input', filterItems);
+  sortSelect.addEventListener('change', filterItems);
+  layer2Toggle.addEventListener('change', filterItems);
+  loadMoreBtn.addEventListener('click', () => renderItems());
+  for (const button of viewButtons) button.addEventListener('click', () => setView(button.dataset.view));
 
-	if (pill) {
-		document.querySelector('.category-pill.active')?.classList.remove('active');
-		pill.classList.add('active');
-		if (categoryDropdown) categoryDropdown.value = pill.dataset.feature;
-	}
-}
+  applyCategoryFromURL();
+  setView('grid');
+  loadItems();
+})();
 </script>
 
 </body>
