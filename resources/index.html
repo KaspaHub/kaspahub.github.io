@@ -31,7 +31,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <meta property="og:image" content="https://kaspahub.org/assets/logo.jpg" />
 
 <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-<link rel="stylesheet" type="text/css" href="/assets/styles/main.css?v=1" />
+<link rel="stylesheet" type="text/css" href="/assets/styles/main.css?v=2" />
 <script defer src="/assets/scripts/main.js"></script>
 
 <link rel="manifest" href="/assets/manifest.json" />
@@ -116,9 +116,9 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 	<h2>Features</h2>
 	<div class="filter-category">
 		<div class="filter-group"><input type="radio" name="feature" id="blogs" data-feature="blogs"><label for="blogs">Blogs</label></div>
+		<div class="filter-group"><input type="radio" name="feature" id="blockExplorer" data-feature="blockExplorer"><label for="blockExplorer">Block Explorers</label></div>
 		<div class="filter-group"><input type="radio" name="feature" id="book" data-feature="book"><label for="book">Books</label></div>
 		<div class="filter-group"><input type="radio" name="feature" id="calculator" data-feature="calculator"><label for="calculator">Calculators</label></div>
-		<div class="filter-group"><input type="radio" name="feature" id="blockExplorer" data-feature="blockExplorer"><label for="blockExplorer">Explorers</label></div>
 		<div class="filter-group"><input type="radio" name="feature" id="visualizer" data-feature="visualizer"><label for="visualizer">Visualizers</label></div>
 	</div>
 </section>
@@ -176,6 +176,7 @@ const items = [
 	"description": "The PHANTOM GHOSTDAG whitepaper introduces a scalable generalization of Nakamoto Consensus, utilizing a blockDAG structure to enhance throughput and security, implemented in the Kaspa cryptocurrency.",
 	"link": "https://eprint.iacr.org/2018/104.pdf",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Research Papers"],
 	"features": ["reviewed"]
 },
 {
@@ -183,6 +184,7 @@ const items = [
 	"description": "The DAG KNIGHT whitepaper presents a parameterless evolution of the PHANTOM protocol, enabling a permissionless consensus without a priori latency bounds, enhancing speed and security for Kaspa’s blockDAG.",
 	"link": "https://eprint.iacr.org/2022/1494.pdf",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Research Papers"],
 	"features": ["reviewed"]
 },
 {
@@ -190,6 +192,7 @@ const items = [
 	"description": "The Kaspa Verifiable Programs (vProgs) Protocol Specification yellow paper outlines a sovereign, zk-based architecture for off-chain execution with on-chain verification, enabling scalable and composable dapps on Kaspa.",
 	"link": "https://github.com/kaspanet/research/blob/main/vProgs/vProgs_yellow_paper.pdf",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Research Papers"],
 	"features": ["reviewed"]
 },
 {
@@ -197,6 +200,7 @@ const items = [
 	"description": "A book by N.R. Crowningshield exploring Kaspa’s BlockDAG architecture, GHOSTDAG protocol, and its role in advancing digital finance, offering insights into its technology and community.",
 	"link": "https://www.amazon.com/dp/B0CCVTFM2N",
 	"logo": "https://kaspahub.org/assets/logos/B0CCVTFM2N.webp",
+	"category": ["Books"],
 	"features": ["reviewed", "book"]
 },
 {
@@ -204,6 +208,7 @@ const items = [
 	"description": "A book by Mickey Maler exploring Kaspa’s block-DAG tech and Dr. Sompolinsky’s vision to solve blockchain scalability, security, and decentralization.",
 	"link": "https://www.amazon.com/dp/B0D2VK4PVR",
 	"logo": "https://kaspahub.org/assets/logos/B0D2VK4PVR.webp",
+	"category": ["Books"],
 	"features": ["reviewed", "book"]
 },
 {
@@ -211,6 +216,7 @@ const items = [
 	"description": "A book by Nadeem exploring Kaspa’s GHOSTDAG and DAGKNIGHT protocols, highlighting its high transaction throughput, scalability, and energy efficiency as a revolutionary digital currency.",
 	"link": "https://www.amazon.com/dp/B0FT1V2NL4",
 	"logo": "https://kaspahub.org/assets/logos/B0FT1V2NL4.webp",
+	"category": ["Books"],
 	"features": ["reviewed", "book"]
 },
 {
@@ -218,6 +224,7 @@ const items = [
 	"description": "A book by Alexander Brandenburger exploring money as energy, critiquing traditional views, and highlighting Bitcoin as a starting point while positioning Kaspa as the perfect sound money.",
 	"link": "https://www.amazon.com/dp/B0G1HQ5QZZ",
 	"logo": "https://kaspahub.org/assets/logos/B0G1HQ5QZZ.webp",
+	"category": ["Books"],
 	"features": ["reviewed", "book"]
 },
 {
@@ -225,6 +232,7 @@ const items = [
 	"description": "Japanese-language Kindle book by Ross K explaining why Kaspa is called 'Bitcoin 2.0' and 'Digital Silver'.",
 	"link": "https://www.amazon.com/dp/B0F5LNM6BJ",
 	"logo": "https://kaspahub.org/assets/logos/B0F5LNM6BJ.webp",
+	"category": ["Books"],
 	"features": ["reviewed", "book"]
 },
 {
@@ -232,6 +240,7 @@ const items = [
 	"description": "A Japanese-language Kindle book by BitBallot kas proposing a National OS for Japan built on Kaspa’s BlockDAG, reimagining Japan’s infrastructure and digital systems.",
 	"link": "https://www.amazon.com/dp/B0GF2WY9VQ",
 	"logo": "https://kaspahub.org/assets/logos/B0GF2WY9VQ.webp",
+	"category": ["Books"],
 	"features": ["reviewed", "book"]
 },
 {
@@ -239,6 +248,7 @@ const items = [
 	"description": "Medium profile of Yonatan Sompolinsky, inventor of the GHOSTDAG protocol and founder of DAGLabs, providing insights into Kaspa and blockchain technology.",
 	"link": "https://hashdag.medium.com",
 	"logo": "https://kaspahub.org/assets/logos/medium.webp",
+	"category": ["Blogs"],
 	"features": ["reviewed", "blogs"]
 },
 {
@@ -246,6 +256,7 @@ const items = [
 	"description": "Medium profile of Shai (Deshe) Wyborski, Ph.D. in quantum cryptography from Hebrew University, key Kaspa contributor and GHOSTDAG paper co-author, sharing insights on Kaspa, blockDAGs, blockchain technology, and cryptography.",
 	"link": "https://medium.com/@shai.wyborski",
 	"logo": "https://kaspahub.org/assets/logos/medium.webp",
+	"category": ["Blogs"],
 	"features": ["reviewed", "blogs"]
 },
 {
@@ -253,6 +264,7 @@ const items = [
 	"description": "Medium profile of Michael Sutton, a core Kaspa developer with an M.Sc. from Hebrew University in parallel algorithms and distributed systems, co-author of DAG KNIGHT, sharing insights on Kaspa’s Rust rewrite, Crescendo Hard-Fork, and Bitcoin.",
 	"link": "https://medium.com/@michaelsuttonil",
 	"logo": "https://kaspahub.org/assets/logos/medium.webp",
+	"category": ["Blogs"],
 	"features": ["reviewed", "blogs"]
 },
 {
@@ -260,6 +272,7 @@ const items = [
 	"description": "Medium profile of Aviv Zohar, Hebrew University professor and PHANTOM GHOSTDAG co-author, sharing insights on Kaspa’s blockDAG, Bitcoin economics, and blockchain protocols.",
 	"link": "https://medium.com/@avivzohar",
 	"logo": "https://kaspahub.org/assets/logos/medium.webp",
+	"category": ["Blogs"],
 	"features": ["reviewed", "blogs"]
 },
 {
@@ -267,6 +280,7 @@ const items = [
 	"description": "Medium profile of Ori Newman, a core Kaspa developer and Bitcoin enthusiast since 2013, sharing insights on Kaspa’s BlockDAG, Bitcoin scaling, and blockchain security.",
 	"link": "https://someone235.medium.com",
 	"logo": "https://kaspahub.org/assets/logos/medium.webp",
+	"category": ["Blogs"],
 	"features": ["reviewed", "blogs"]
 },
 {
@@ -274,6 +288,7 @@ const items = [
 	"description": "Medium profile of coderofstuff, sharing articles and insights on Kaspa’s blockDAG, covering its technology, updates, and ecosystem developments.",
 	"link": "https://medium.com/@coderofstuff",
 	"logo": "https://kaspahub.org/assets/logos/medium.webp",
+	"category": ["Blogs"],
 	"features": ["reviewed", "blogs"]
 },
 {
@@ -281,6 +296,7 @@ const items = [
 	"description": "A Medium post detailing Yonatan Sompolinsky's contributions to cryptocurrency, emphasizing his citations and involvement in Ethereum, Polkadot, Avalanche, and others, based on extensive online research.",
 	"link": "https://nrcrowningshield.medium.com/the-crypto-chronicles-of-yonatan-sompolinsky-a-retelling-by-captain-sats-452c73077388",
 	"logo": "https://kaspahub.org/assets/logos/medium.webp",
+	"category": ["Blogs"],
 	"features": ["reviewed", "blogs"]
 },
 {
@@ -288,41 +304,23 @@ const items = [
 	"description": "Personal website of Yonatan Sompolinsky featuring writings on coordination markets, blockchain philosophy, and Kaspa-related ideas.",
 	"link": "https://hashd.ag",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Blogs"],
 	"features": ["reviewed", "blogs"]
 },
 {
-	"name": "KASmedia",
-	"description": "A media outlet publishing research and articles on Kaspa’s financial markets, distributed systems, and philosophy, while supporting PR, events, and ecosystem collaboration.",
-	"link": "https://www.kasmedia.com",
-	"logo": "https://kaspahub.org/assets/logos/kasmedia.webp",
-	"features": ["reviewed", "blogs"]
-},
-{
-	"name": "Kaspa Core R&D (public) Telegram",
-	"description": "A public topic-based group for Kaspa core research and development. Enthusiasts and developers can join to follow dev discussions.",
-	"link": "https://t.me/kasparnd",
-	"logo": "https://kaspahub.org/assets/logos/telegram.webp",
-	"features": ["reviewed"]
-},
-{
-	"name": "Kaspa.org",
-	"description": "A community website that provides comprehensive information about Kaspa technology and ecosystem, including links to wallets, explorers, development tools, and resources.",
-	"link": "https://kaspa.org",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed"]
-},
-{
-	"name": "Kaspa.com",
-	"description": "Educational blogs from a leading DeFi platform that help you explore Kaspa’s ecosystem - from BlockDAG basics to tokens, NFTs, and scaling solutions.",
-	"link": "https://kaspa.com/learn-kaspa",
-	"logo": "https://kaspahub.org/assets/logos/kaspacom.webp",
-	"features": ["reviewed", "blogs"]
+	"name": "Kaspa Hub Articles",
+	"description": "A collection of articles exploring Kaspa and the cryptocurrency ecosystem, providing insights and practical information for users.",
+	"link": "/posts/",
+	"logo": "https://kaspahub.org/assets/logos/kaspahub.webp",
+	"category": ["Blogs"],
+	"features": ["verified", "blogs"]
 },
 {
 	"name": "Kaspa Eco Foundation",
 	"description": "Supports Kaspa’s ecosystem growth via grants, events, and community initiatives, publishing monthly reports and news to foster a strong, thriving network.",
 	"link": "https://www.kaspafoundation.org/#/aboutKaspa",
 	"logo": "https://kaspahub.org/assets/logos/kef.webp",
+	"category": ["Foundations"],
 	"features": ["reviewed", "videos"]
 },
 {
@@ -330,55 +328,39 @@ const items = [
 	"description": "Foundation using Kaspa’s fast DAG-based tech to boost innovation in industry and enterprise, growing a strong ecosystem through events, outreach, and education.",
 	"link": "https://kaspa-kii.org",
 	"logo": "https://kaspahub.org/assets/logos/kii.webp",
+	"category": ["Foundations"],
 	"features": ["reviewed", "videos"]
-},
-{
-	"name": "Kaspa Research",
-	"description": "A community platform for discussing and developing on Kaspa, covering topics such as consensus, mining, privacy, and more.",
-	"link": "https://research.kas.pa",
-	"logo": "https://kaspahub.org/assets/logos/kasparesearch.webp",
-	"features": ["reviewed", "social"]
-},
-{
-	"name": "Kas Smiths",
-	"description": "A workshop for Kaspa ecosystem coordination. A place to discuss and forge standards, protocols, tooling, wallets, applications, and the shared infrastructure being built on top of Kaspa.",
-	"link": "https://kas-smiths.org",
-	"logo": "https://kaspahub.org/assets/logos/kas-smiths.webp",
-	"features": ["reviewed", "social", "education"]
-},
-{
-	"name": "Kaspa Wiki",
-	"description": "A wiki page for Kaspa, providing comprehensive documentation and information on the Kaspa blockchain, its protocol, and ecosystem.",
-	"link": "https://wiki.kaspa.org",
-	"logo": "https://kaspahub.org/assets/logos/kaspawiki.webp",
-	"features": ["reviewed"]
-},
-{
-	"name": "Kaspa Q&A",
-	"description": "A community-driven Q&A platform for Kaspa, built on the open-source QPixel engine by Codidact, fostering knowledge sharing about Kaspa’s blockchain, technology, and ecosystem.",
-	"link": "https://qa.kas.pa",
-	"logo": "https://kaspahub.org/assets/logos/qa.kas.pa.webp",
-	"features": ["reviewed", "social"]
-},
-{
-	"name": "Kaspa Social",
-	"description": "A community-driven social media platform for the Kaspa ecosystem, enabling users to share news, articles, X and YouTube content, and engage in forums with minimal moderation and personalized dashboards.",
-	"link": "https://kaspa.social",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.social.webp",
-	"features": ["reviewed", "social", "blogs"]
 },
 {
 	"name": "KasMap",
 	"description": "A community-driven platform for Kaspa, enabling users to find merchants, connect with local communities, join events, compete on leaderboards, try Kaspa apps, and promote real-world $KAS adoption.",
 	"link": "https://kasmap.org",
 	"logo": "https://kaspahub.org/assets/logos/kasmap.webp",
-	"features": ["verified", "social", "visualizer"]
+	"category": ["Business"],
+	"features": ["verified", "socialmedia", "visualizer"]
+},
+{
+	"name": "Kaspa Map",
+	"description": "A community-driven map listing real-world locations where Kaspa (KAS) is accepted as payment, with free downloadable 'Kaspa Accepted Here' buttons for businesses.",
+	"link": "https://kaspamap.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Business"],
+	"features": ["reviewed", "utilities"]
+},
+{
+	"name": "The Business Directory",
+	"description": "Decentralized B2B AI directory on Kaspa connecting businesses for networking, collaboration, and growth with AI-driven tools for discovery, insights, automation, and seamless connectivity.",
+	"link": "https://tbd.directory",
+	"logo": "https://kaspahub.org/assets/logos/tbdai.webp",
+	"category": ["Business"],
+	"features": ["reviewed", "socialmedia"]
 },
 {
 	"name": "Kaspalytics",
 	"description": "A platform providing on-chain analysis of the Kaspa network, featuring real-time data on hashrate, difficulty, transactions, supply, and addresses, with tools like HODL waves and UTXO analytics.",
 	"link": "https://www.kaspalytics.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspalytics.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "analytics", "visualizer"]
 },
 {
@@ -386,104 +368,31 @@ const items = [
 	"description": "AI-powered tool for real-time Kaspa market analysis, offering sentiment analysis, news summaries, predictive charting, and instant price movement notifications.",
 	"link": "https://kaspa-lens.com",
 	"logo": "https://kaspahub.org/assets/logos/kaslens.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "analytics"]
 },
 {
-	"name": "PoW University Covenants",
-	"description": "Interactive guide explaining Kaspa Covenants and V-Progs for programmable money on PoW.",
-	"link": "https://pow-protocol-university.web.app/covenants-v2",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed"]
-},
-{
-	"name": "PoW University Genesis",
-	"description": "Interactive cryptographic proof demonstrating Kaspa launched with zero premine, where users can click verify to watch the math, fingerprints, and chain integrity checks in real time.",
-	"link": "https://pow-protocol-university.web.app/kaspa-genesis-v3",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed"]
-},
-{
-	"name": "PoW University Data",
-	"description": "Interactive educational explainer on Kaspa's early transaction data issue, recovery, and supply integrity.",
-	"link": "https://pow-protocol-university.web.app/kaspa-lost-data",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed"]
-},
-{
-	"name": "Explorer Infrastructure",
-	"description": "Community resource explaining Kaspa's explorer infrastructure, current scaling challenges during high throughput, and proposed solutions for wallets and exchanges.",
-	"link": "https://kaspa-explorer-info.web.app/",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed"]
-},
-{
-	"name": "UTXO & Covenants",
-	"description": "Explains how UTXOs work and how covenants enable programmable spending rules in Kaspa.",
-	"link": "https://utxo-covenants.vercel.app",
-	"logo": "https://kaspahub.org/assets/logos/vercel.webp",
-	"features": ["reviewed"]
-},
-{
-	"name": "Toccata Field Guide",
-	"description": "Interactive educational guide explaining Kaspa's Toccata hard fork and its new programmability features including SilverScript, covenants, and ZK support.",
-	"link": "https://weirdtualguy.github.io/toccata-guide/",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed"]
-},
-{
-	"name": "PoW University",
-	"description": "Interactive educational platform comparing the top 12 Proof of Work networks across 12 pillars including security budget, decentralization, fair launch, and more, with clickable protocols for detailed learning.",
-	"link": "https://protocol-university.web.app",
-	"logo": "https://kaspahub.org/assets/logos/mining.webp",
-	"features": ["reviewed"]
-},
-{
-	"name": "Kaspa University",
-	"description": "The first Learn-to-Earn platform on Kaspa L1. Study Kaspa technology, earn Kaspa for completing quizzes and courses, get on-chain achievement proofs, and mint a KRC-721 diploma NFT when you finish.",
-	"link": "https://kaspa.university",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.university.webp",
-	"features": ["reviewed", "education"]
-},
-{
-	"name": "Lyceum Protocol",
-	"description": "The premier Learn-to-Earn platform and education layer for crypto. Enables projects to deploy white-label academies with interactive courses, quizzes, token rewards on Kasplex L2, on-chain SBT diplomas, and NFT staking.",
-	"link": "https://lyceumprotocol.com",
-	"logo": "https://kaspahub.org/assets/logos/lyceumprotocol.webp",
-	"features": ["reviewed", "layer2", "education"]
-},
-{
-	"name": "Hello Kaspa",
-	"description": "An independent, community-run plain-English educational guide to Kaspa’s blockDAG, GHOSTDAG consensus, technology, tokenomics, mining, history, roadmap, wallets, and ecosystem.",
-	"link": "https://hellokaspa.com",
-	"logo": "https://kaspahub.org/assets/logos/hellokaspa.webp",
-	"features": ["reviewed", "education"]
-},
-{
-	"name": "KasStacker",
-	"description": "Educational platform and builder reference explaining Kaspa’s programmability stack in plain language, with guided tours, comparison matrix, live chain/repo status, and a verified ecosystem directory of projects.",
-	"link": "https://kasstacker.org",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "education"]
+	"name": "Kaspa Daily",
+	"description": "A Kaspa analytics and research platform offering on-chain indicators, market analysis, interactive charts, mining statistics, exchange reserves, whale activity, derivatives data, and ecosystem news.",
+	"link": "https://kaspadaily.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspadaily.webp",
+	"category": ["Analytics"],
+	"features": ["reviewed", "analytics"]
 },
 {
 	"name": "KAS Watch",
 	"description": "Kaspa-first market intelligence and research platform offering real-time market context, network metrics, wallet intelligence, curated news, ecosystem analytics, grounded AI assistant, and 24/7 alerts with sourced data and historical charts.",
 	"link": "https://kaswatch.app",
 	"logo": "https://kaspahub.org/assets/logos/kaswatch.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "analytics", "education"]
-},
-{
-	"name": "Geek Protocol",
-	"description": "Kaspa education and gaming built around Proof of Learning: free lessons, quizzes, daily challenges and brain games. Public alpha; no wallet needed to start.",
-	"link": "https://www.geekprotocol.xyz",
-	"logo": "https://kaspahub.org/assets/logos/geekprotocol.webp",
-	"features": ["education", "gaming"]
 },
 {
 	"name": "Kaspa Token Hub",
 	"description": "All-in-one Kaspa Token Hub offering token markets, live stats, and portfolio tracking for KRC20, KRC721, KNS, L2 and more.",
 	"link": "https://kashub.fyi",
 	"logo": "https://kaspahub.org/assets/logos/kashub.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -491,6 +400,7 @@ const items = [
 	"description": "The home of Kaspa covenant tokens. Lookup any wallet address to view held Kaspa assets and tokens, generate Koinly-compatible tax report files, and browse top wallets.",
 	"link": "https://kaspa2.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa2.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -498,6 +408,7 @@ const items = [
 	"description": "Kaspa Covenant & DeFi Explorer with real-time on-chain data, TVL, DEX volumes, covenant decoding, MEV tracking and analytics for Kaspa L1 and L2.",
 	"link": "https://www.kaspakaha.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspakaha.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -505,104 +416,31 @@ const items = [
 	"description": "Data, discovery and alerts hub for Kaspa NFTs (KRC-721). Explore collections, view wallets, check live listings, rarity rankings, statistics (volume, floor, minted), and receive real-time Telegram alerts.",
 	"link": "https://kasnfthub.com",
 	"logo": "https://kaspahub.org/assets/logos/kasnfthub.webp",
+	"category": ["Analytics"],
 	"features": ["verified", "analytics"]
-},
-{
-	"name": "KIGS",
-	"description": "An interactive learning platform focused on Kaspa, offering engaging modules on network, wallets, transactions, UTXOs, and BlockDAG, designed for beginners with links to deeper resources.",
-	"link": "https://kigs.pages.dev",
-	"logo": "https://kaspahub.org/assets/logos/kigs.webp",
-	"features": ["reviewed"]
 },
 {
 	"name": "Kaspa Pulse",
 	"description": "A free dashboard that adds up all of Kaspa in one place. Live DeFi TVL across both L2s, network hashrate, block reward, and holder behaviour.",
 	"link": "https://kaspapulse.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspapulse.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "analytics", "education"]
-},
-{
-	"name": "Kaspa Daily",
-	"description": "A media platform providing news, insights, and updates on Kaspa ecosystem, covering Layer-2 developments, market trends, community updates, and partnerships.",
-	"link": "https://kaspadaily.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspadaily.webp",
-	"features": ["reviewed", "analytics", "blogs"]
-},
-{
-	"name": "Kaspa Explained",
-	"description": "Independent plain-English educational resource and research guide for Kaspa. Provides clear explanations of real-time Proof of Work, blockDAG, GHOSTDAG, current live network status (Crescendo 10 BPS), and more.",
-	"link": "https://kaspaexplained.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "blogs"]
-},
-{
-	"name": "MyKai",
-	"description": "A beginner-friendly AI tool for Kaspa users, offering clear guidance on wallets, mining, tools, and crypto basics, drawing from trusted and verified resources.",
-	"link": "https://mykai.app",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["verified"]
 },
 {
 	"name": "KasNodes",
 	"description": "KasNodes tracks Kaspa network nodes, providing performance metrics and geographic distribution data to monitor network health and decentralization for researchers and node operators.",
 	"link": "https://kasnodes.com",
 	"logo": "https://kaspahub.org/assets/logos/kasnodes.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "analytics", "visualizer"]
-},
-{
-	"name": "LearnKaspa",
-	"description": "Open-source educational platform explaining Kaspa in plain language across beginner, crypto-native, and developer levels, covering blockDAG, origins, speed, tokenomics, and the network’s long-term design.",
-	"link": "https://learnkaspa.com",
-	"logo": "https://kaspahub.org/assets/logos/learnkaspa.webp",
-	"features": ["reviewed", "education"] 
-},
-{
-	"name": "Kaspa News",
-	"description": "A news site publishing the latest Kaspa updates and research articles on protocol development, covenants, wallets, tokens, and ecosystem tools, with short explainers and videos.",
-	"link": "https://kaspa.news",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.news.webp",
-	"features": ["reviewed", "education"]
-},
-{
-	"name": "Kaspa FAQ",
-	"description": "Kaspa FAQ provides detailed answers on Kaspa cryptocurrency, covering wallet setup, exchanges, tokens, NFTs, and the ecosystem, designed for both beginners and seasoned crypto enthusiasts.",
-	"link": "https://www.kaspafaq.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspafaq.webp",
-	"features": ["reviewed"]
-},
-{
-	"name": "Kaspa Flow",
-	"description": "Brazilian Kaspa community focused on creating educational content, tutorials, blog posts, and actively participating in real-life events and conferences.",
-	"link": "https://kaspaflow.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspaflow.webp",
-	"features": ["reviewed", "blogs", "videos"]
-},
-{
-	"name": "Kaspa Br",
-	"description": "Brazilian community website dedicated to Kaspa, covering technology, ecosystem, and community information about the world’s fastest decentralized cryptocurrency network.",
-	"link": "https://www.kaspabr.com.br",
-	"logo": "https://kaspahub.org/assets/logos/kaspabr.webp",
-	"features": ["reviewed", "education"]
-},
-{
-	"name": "BuyKas",
-	"description": "A comprehensive Chinese-language resource introducing Kaspa, covering its technology, history, ecosystem, and key resources.",
-	"link": "https://buykas.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "blogs"]
-},
-{
-	"name": "Kaspa NG",
-	"description": "KNG is a p2p node, wallet, and BlockDAG visualizer built on Rusty Kaspa. Its visualizer displays Kaspa’s blockDAG topology, aiding researchers in analyzing network structure and performance.",
-	"link": "https://kaspa-ng.org",
-	"logo": "https://kaspahub.org/assets/logos/kaspang.webp",
-	"features": ["reviewed", "visualizer"]
 },
 {
 	"name": "Kaspa Report",
 	"description": "A platform providing visually engaging Kaspa-related data, including real-time metrics on price, hashrate, blocks, stock-to-flow, and blockDAG visualizer.",
 	"link": "https://www.kaspa.report",
 	"logo": "https://kaspahub.org/assets/logos/kaspa-2.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "visualizer"]
 },
 {
@@ -610,153 +448,15 @@ const items = [
 	"description": "KaspHub is a comprehensive dashboard for Kaspa cryptocurrency metrics, providing real-time data, market analysis, comparative insights, and tools like mining calculator.",
 	"link": "https://kasphub.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "blogs", "calculator", "utilities"]
-},
-{
-	"name": "Kaspa Map",
-	"description": "A community-driven map listing real-world locations where Kaspa (KAS) is accepted as payment, with free downloadable 'Kaspa Accepted Here' buttons for businesses.",
-	"link": "https://kaspamap.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "utilities"]
-},
-{
-	"name": "Kaspa Globe",
-	"description": "Interactive globe showing Kaspa network peers in real-time, with search, stats on nodes, connections, peers, and toggle for Peers/Peers-Graph views.",
-	"link": "https://kaspaglo.be",
-	"logo": "https://kaspahub.org/assets/logos/kaspaglobe.webp",
-	"features": ["reviewed", "visualizer", "utilities"]
-},
-{
-	"name": "Kaspa Node Map",
-	"description": "A map of public Kaspa nodes providing real-time data on node distribution and status, useful for monitoring network health and launching new nodes.",
-	"link": "https://nodes.kaspa.ws",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "visualizer", "utilities"]
-},
-{
-	"name": "Kaspadrome",
-	"description": "Real-time visualization of Kaspa's BlockDAG and transaction flow where users can boost network throughput to thousands of TPS by sending KAS to the fuel wallet and watch live high-performance activity.",
-	"link": "https://kaspadrome.xyz",
-	"logo": "https://kaspahub.org/assets/logos/kaspadrome.webp",
-	"features": ["reviewed", "visualizer"]
-},
-{
-	"name": "Kaspa Gravity",
-	"description": "A real-time 3D BlockDAG visualizer for Kaspa, rendering parallel blocks in a helix structure with address tracking and live transaction flow.",
-	"link": "https://kaspagravity.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspagravity.webp",
-	"features": ["reviewed", "visualizer"]
-},
-{
-	"name": "Kaspa.Host",
-	"description": "A tool to test if your Kaspa node is publicly accessible via P2P-gRPC, ensuring proper configuration for P2P connectivity in the Kaspa network.",
-	"link": "https://kaspa.host",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "utilities"]
-},
-{
-	"name": "Kaspa Hashrate",
-	"description": "An interactive visualization tool displaying accurate Kaspa network hashrate data, providing real-time insights and historical measurements since genesis.",
-	"link": "https://hashrate.kaspa.ws",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "mining", "analytics", "utilities"]
-},
-{
-	"name": "Kaspa Graph Inspector",
-	"description": "The KGI BlockDAG Visualizer is designed to display Kaspa’s blockDAG topology, helping researchers understand the structure and relationships of parallel blocks in the network.",
-	"link": "https://kgi.kaspad.net",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "visualizer"]
-},
-{
-	"name": "Kaspa Dagknight Protocol Visualizer",
-	"description": "A real-time Kaspa BlockDAG visualizer showing block processing, chain selection, and network state. Features interactive linear and DAG views, and BPS simulations.",
-	"link": "https://rossku.github.io/dagknight-pv/",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "visualizer"]
 },
 {
 	"name": "Kaspa Rainbow Chart",
 	"description": "A visualization tool that plots Kaspa's price trend using the power law on a rainbow chart, helping users understand potential price movements based on historical data.",
 	"link": "https://www.kasparainbowchart.com",
 	"logo": "https://kaspahub.org/assets/logos/kasparainbowchart.webp",
-	"features": ["reviewed", "visualizer"]
-},
-{
-	"name": "Mining Now",
-	"description": "A cryptocurrency mining platform offering real-time data, profitability calculators, market trends, and efficient hardware solutions, with support for Kaspa.",
-	"link": "https://miningnow.com/coins/kaspa/",
-	"logo": "https://kaspahub.org/assets/logos/miningnow.webp",
-	"features": ["reviewed", "analytics", "mining", "calculator", "utilities"]
-},
-{
-	"name": "Mining Pool Stats",
-	"description": "A real-time mining pool statistics aggregator for Proof-of-Work cryptocurrencies, providing live hashrate distribution, pool fees, miner counts and more",
-	"link": "https://miningpoolstats.stream/kaspa",
-	"logo": "https://kaspahub.org/assets/logos/miningpoolstats.webp",
-	"features": ["reviewed", "mining", "analytics", "utilities"]
-},
-{
-	"name": "Kaspa vs. Bitcoin Miner Revenue Calculator",
-	"description": "A calculator comparing Kaspa and Bitcoin miner revenue, simulating future scenarios to demonstrate Kaspa’s potential to outperform Bitcoin in hashrate and security budget.",
-	"link": "https://cryptoodie.github.io/KASPA-VS.-BITCOIN-MINER-REVENUE-/",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "calculator", "utilities"]
-},
-{
-	"name": "KasMetrix",
-	"description": "A comprehensive tool for tracking Kaspa's price, converting currencies, simulating investments, and monitoring live rates and portfolio performance.",
-	"link": "https://kasview.netlify.app",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "calculator", "utilities"]
-},
-{
-	"name": "Kaspa Breakeven Calculator",
-	"description": "Kaspa Breakeven Calculator computes breakeven points for Kaspa mining or investments, helping users assess profitability with cost and revenue inputs.",
-	"link": "https://kas-breakeven-calc.vercel.app",
-	"logo": "https://kaspahub.org/assets/logos/vercel.webp",
-	"features": ["reviewed", "calculator", "utilities"]
-},
-{
-	"name": "Kaspa Mining Calculator",
-	"description": "A straightforward Kaspa mining profitability calculator that estimates net cost, daily/weekly/monthly profits in USD and KAS coins, expected block finds, and more.",
-	"link": "https://kaspacalc.net",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "calculator", "utilities"]
-},
-{
-	"name": "Depth Tool",
-	"description": "Real-time orderbook depth and price impact comparison tool for Kaspa ecosystem tokens. Compare liquidity across centralized exchanges and DEXes like ZealousSwap on Igra and Kasplex L2s.",
-	"link": "https://depthtool.com",
-	"logo": "https://kaspahub.org/assets/logos/depthtool.webp",
-	"features": ["reviewed", "analytics", "utilities"]
-},
-{
-	"name": "Kaspa GHOSTDAG Visualizer",
-	"description": "An interactive tool visualizing Kaspa’s GHOSTDAG protocol, showcasing real-time parallel block processing and deterministic block ordering with network stats like blue score, DAA score, and blocks per second.",
-	"link": "https://kaspa-gdpv.net",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "visualizer"]
-},
-{
-	"name": "Kas Music 3D Visualizer",
-	"description": "A 3D visualizer for the Kaspa block DAG that provides an interactive and auditory experience of the network's structure.",
-	"link": "https://kas-music.pages.dev",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "visualizer"]
-},
-{
-	"name": "Kaspa 10 BPS Speed Visualizer",
-	"description": "Real-time Kaspa blockchain speed visualizer that pulls live data directly from the mainnet. Includes an integrated Kaspa DAG visualizer showing real-time block creation and network activity.",
-	"link": "https://symphonious-mooncake-ad7cca.netlify.app",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "visualizer"]
-},
-{
-	"name": "Kaspa Network Visualizer",
-	"description": "An interactive 3D visualization of the Kaspa blockchain network, allowing users to observe real-time block creation and network dynamics, inspired by the book 'Kaspa: From Ghost to Knight'.",
-	"link": "https://macmachi.github.io/kaspa-network-visualizer",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "visualizer"]
 },
 {
@@ -764,34 +464,15 @@ const items = [
 	"description": "Live on-chain dashboard showing Kaspa supply distribution across holder tiers, with and without exchange holdings.",
 	"link": "https://kasupply.netlify.app",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Analytics"],
 	"features": ["reviewed", "analytics"]
-},
-{
-	"name": "UnderDAG",
-	"description": "Real-time artistic BlockDAG visualizer for Kaspa. A living generative art piece that reacts to live network data with dynamic blocks, connections, and effects.",
-	"link": "https://weirdtualguy.github.io/UnderDAG/",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "visualizer"]
-},
-{
-	"name": "Kaspa Galaxy Station",
-	"description": "Interactive 3D telemetry dashboard and visual command center for the Kaspa network, featuring real-time data, BlockDAG visualization, live AI agent, and music radio streaming.",
-	"link": "https://kaspa-galaxy-station.vercel.app",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"features": ["reviewed", "visualizer"]
-},
-{
-	"name": "ChainVsDag",
-	"description": "An embeddable 3D visualization comparing Kaspa’s BlockDAG with traditional blockchains, featuring real-time animations, glass-morphism design, and customizable themes to illustrate Kaspa’s performance and scalability.",
-	"link": "https://chainvsdag.com",
-	"logo": "https://kaspahub.org/assets/logos/chainvsdag.webp",
-	"features": ["reviewed", "visualizer"]
 },
 {
 	"name": "Kaspa.Stream",
 	"description": "Advanced Kaspa Block Explorer providing real-time block and transaction details, top addresses, miner insights, network metrics, node statistics and more.",
 	"link": "https://kaspa.stream",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.stream.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -799,6 +480,7 @@ const items = [
 	"description": "An open-source block explorer allowing querying addresses, blocks, and transactions, including KRC-20 token transactions, providing essential on-chain data.",
 	"link": "https://explorer.kaspa.org",
 	"logo": "https://kaspahub.org/assets/logos/kaspaexplorer.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -806,6 +488,7 @@ const items = [
 	"description": "Covenant and smart coin explorer for Kaspa. Tracks coin events with full history preservation, script decoder for post-Toccata opcodes including ZK verification, and SilverScript contract recognition.",
 	"link": "https://kascov.io",
 	"logo": "https://kaspahub.org/assets/logos/kascov.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -813,6 +496,7 @@ const items = [
 	"description": "Covenant explorer for Kaspa that discovers and tracks KCC20 tokens and smart coins on mainnet, helping projects gain visibility in the growing covenant-based ecosystem.",
 	"link": "https://kasvio.network",
 	"logo": "https://kaspahub.org/assets/logos/kasvio.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "blockExplorer", "visualizer"]
 },
 {
@@ -820,6 +504,7 @@ const items = [
 	"description": "An open-source, community-developed, multi-indexer block explorer for Kaspa, designed to be best-in-class, with support for L1 data, KRC20 tokens, KRC721 NFTs, and KNS domains.",
 	"link": "https://kaspaexplorer.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa-explorer.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -827,6 +512,7 @@ const items = [
 	"description": "A super lightweight, fully open-source Kaspa BlockDAG explorer for searching transactions, blocks, and addresses. Features live TPS, BPS, hashrate, top miners, rich list, and real-time network stats.",
 	"link": "https://kascan.io",
 	"logo": "https://kaspahub.org/assets/logos/kascan.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -834,20 +520,15 @@ const items = [
 	"description": "KaspaCoin is home to Kaspa Live, an interactive BlockDAG explorer for Mainnet and Testnet 14. Watch blocks arrive live, then open a block to see its transactions and direct parents.",
 	"link": "https://kaspacoin.info/kaspa-live/",
 	"logo": "https://kaspahub.org/assets/logos/kaspacoin.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "analytics", "visualizer", "education", "blockExplorer"]
-},
-{
-	"name": "BlockDAG City",
-	"description": "Interactive Kaspa Graph Inspector that lets users fly through six glass-built districts or switch to a live graph view. Floating cubes represent real Kaspa mainnet blocks with lines showing parent connections.",
-	"link": "https://blockdag.city",
-	"logo": "https://kaspahub.org/assets/logos/blockdag.city.webp",
-	"features": ["reviewed", "visualizer", "blockExplorer"]
 },
 {
 	"name": "Kaspatrol ",
 	"description": "Real-time Kaspa BlockDAG explorer providing live blocks, transactions, addresses, network statistics, hashrate monitoring, and an immersive 360° DAG visualization streamed directly from a full node.",
 	"link": "https://www.kaspatrol.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspatrol.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -855,6 +536,7 @@ const items = [
 	"description": "A modern Kaspa block explorer offering real-time network stats, wallet and transaction monitoring, market data, and whale watcher for top addresses.",
 	"link": "https://kassandra.fyi",
 	"logo": "https://kaspahub.org/assets/logos/kassandra.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -862,6 +544,7 @@ const items = [
 	"description": "An open-source block explorer for Kasplex Layer 2 on Kaspa, by Blockscout, enabling searches for transactions, smart contract verification, address analysis, and network activity tracking.",
 	"link": "https://explorer.kasplex.org",
 	"logo": "https://kaspahub.org/assets/logos/explorer.kasplex.org.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "layer2", "blockExplorer"]
 },
 {
@@ -869,6 +552,7 @@ const items = [
 	"description": "An open-source block explorer for Igra Layer 2 on Kaspa, by Blockscout, enabling searches for transactions, smart contract verification, address analysis, and network activity tracking.",
 	"link": "https://explorer.igralabs.com",
 	"logo": "https://kaspahub.org/assets/logos/igralabs.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "layer2", "blockExplorer"]
 },
 {
@@ -876,6 +560,7 @@ const items = [
 	"description": "DagScan is a comprehensive block explorer for Igra Layer 2, offering real-time data on tokens, pools, and dApps, including price history, market caps, and pool analytics.",
 	"link": "https://www.dagscan.xyz",
 	"logo": "https://kaspahub.org/assets/logos/dagscan.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "layer2", "blockExplorer"]
 },
 {
@@ -883,6 +568,7 @@ const items = [
 	"description": "A comprehensive Kaspa explorer providing real-time data on blocks, transactions, and addresses, with support for KRC20 tokens.",
 	"link": "https://www.kasplore.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "blockExplorer", "visualizer"]
 },
 {
@@ -890,6 +576,7 @@ const items = [
 	"description": "A platform for Kaspa network interaction, offering a DM Slider to send messages with KAS, a mempool visualizer, and energy trading simulations with real-time network stats like transactions and blocks per second.",
 	"link": "https://www.lookintokaspa.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Block Explorers"],
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -897,6 +584,7 @@ const items = [
 	"description": "KaspaDash is an app for exploring KRC-20 tokens on Kaspa, featuring a token directory and a dashboard for portfolio management and transaction tracking using the Kasware wallet.",
 	"link": "https://krc-20.org",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Block Explorers"],
 	"features": ["blockExplorer"]
 },
 {
@@ -904,27 +592,479 @@ const items = [
 	"description": "A Kaspa blockDAG Explorer providing real-time insight into transactions, wallets, tokens, and domains on the decentralized ledger for easy network monitoring.",
 	"link": "https://kaspahub.org/explorer/",
 	"logo": "https://kaspahub.org/assets/logos/kaspahub.webp",
+	"category": ["Block Explorers"],
 	"features": ["verified", "blockExplorer"]
 },
 {
-	"name": "Kaspa Hub Articles",
-	"description": "A collection of articles exploring Kaspa and the cryptocurrency ecosystem, providing insights and practical information for users.",
-	"link": "/posts/",
-	"logo": "https://kaspahub.org/assets/logos/kaspahub.webp",
-	"features": ["verified", "blogs"]
+	"name": "Kaspa vs. Bitcoin Miner Revenue Calculator",
+	"description": "A calculator comparing Kaspa and Bitcoin miner revenue, simulating future scenarios to demonstrate Kaspa’s potential to outperform Bitcoin in hashrate and security budget.",
+	"link": "https://cryptoodie.github.io/KASPA-VS.-BITCOIN-MINER-REVENUE-/",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Calculators"],
+	"features": ["reviewed", "calculator", "utilities"]
+},
+{
+	"name": "KasMetrix",
+	"description": "A comprehensive tool for tracking Kaspa's price, converting currencies, simulating investments, and monitoring live rates and portfolio performance.",
+	"link": "https://kasview.netlify.app",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Calculators"],
+	"features": ["reviewed", "calculator", "utilities"]
+},
+{
+	"name": "Kaspa Breakeven Calculator",
+	"description": "Kaspa Breakeven Calculator computes breakeven points for Kaspa mining or investments, helping users assess profitability with cost and revenue inputs.",
+	"link": "https://kas-breakeven-calc.vercel.app",
+	"logo": "https://kaspahub.org/assets/logos/vercel.webp",
+	"category": ["Calculators"],
+	"features": ["reviewed", "calculator", "utilities"]
+},
+{
+	"name": "Kaspa Mining Calculator",
+	"description": "A straightforward Kaspa mining profitability calculator that estimates net cost, daily/weekly/monthly profits in USD and KAS coins, expected block finds, and more.",
+	"link": "https://kaspacalc.net",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Calculators"],
+	"features": ["reviewed", "calculator", "utilities"]
+},
+{
+	"name": "Kaspa Core R&D (public) Telegram",
+	"description": "A public topic-based group for Kaspa core research and development. Enthusiasts and developers can join to follow dev discussions.",
+	"link": "https://t.me/kasparnd",
+	"logo": "https://kaspahub.org/assets/logos/telegram.webp",
+	"category": ["Community"],
+	"features": ["reviewed"]
+},
+{
+	"name": "Kaspa Research",
+	"description": "A community platform for discussing and developing on Kaspa, covering topics such as consensus, mining, privacy, and more.",
+	"link": "https://research.kas.pa",
+	"logo": "https://kaspahub.org/assets/logos/kasparesearch.webp",
+	"category": ["Community"],
+	"features": ["reviewed", "socialmedia"]
+},
+{
+	"name": "Kas Smiths",
+	"description": "A workshop for Kaspa ecosystem coordination. A place to discuss and forge standards, protocols, tooling, wallets, applications, and the shared infrastructure being built on top of Kaspa.",
+	"link": "https://kas-smiths.org",
+	"logo": "https://kaspahub.org/assets/logos/kas-smiths.webp",
+	"category": ["Community"],
+	"features": ["reviewed", "socialmedia", "education"]
+},
+{
+	"name": "Kaspa Q&A",
+	"description": "A community-driven Q&A platform for Kaspa, built on the open-source QPixel engine by Codidact, fostering knowledge sharing about Kaspa’s blockchain, technology, and ecosystem.",
+	"link": "https://qa.kas.pa",
+	"logo": "https://kaspahub.org/assets/logos/qa.kas.pa.webp",
+	"category": ["Community"],
+	"features": ["reviewed", "socialmedia"]
+},
+{
+	"name": "Kaspa Social",
+	"description": "A community-driven social media platform for the Kaspa ecosystem, enabling users to share news, articles, X and YouTube content, and engage in forums with minimal moderation and personalized dashboards.",
+	"link": "https://kaspa.social",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.social.webp",
+	"category": ["Community"],
+	"features": ["reviewed", "socialmedia", "blogs"]
+},
+{
+	"name": "Kaspa.co.il",
+	"description": "Hebrew-language community site for the Israeli Kaspa community, offering articles, guides, news, and resources on Kaspa technology and ecosystem.",
+	"link": "https://kaspa.co.il",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Community"],
+	"features": ["reviewed", "education"]
+},
+{
+	"name": "Kaspa Flow",
+	"description": "Brazilian Kaspa community focused on creating educational content, tutorials, blog posts, and actively participating in real-life events and conferences.",
+	"link": "https://kaspaflow.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspaflow.webp",
+	"category": ["Community"],
+	"features": ["reviewed", "blogs", "videos"]
+},
+{
+	"name": "Kaspa Br",
+	"description": "Brazilian community website dedicated to Kaspa, covering technology, ecosystem, and community information about the world’s fastest decentralized cryptocurrency network.",
+	"link": "https://www.kaspabr.com.br",
+	"logo": "https://kaspahub.org/assets/logos/kaspabr.webp",
+	"category": ["Community"],
+	"features": ["reviewed", "education"]
+},
+{
+	"name": "Kaspa.org",
+	"description": "A community website that provides comprehensive information about Kaspa technology and ecosystem, including links to wallets, explorers, development tools, and resources.",
+	"link": "https://kaspa.org",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Education"],
+	"features": ["reviewed"]
+},
+{
+	"name": "Kaspa.com",
+	"description": "Educational blogs from a leading DeFi platform that help you explore Kaspa’s ecosystem - from BlockDAG basics to tokens, NFTs, and scaling solutions.",
+	"link": "https://kaspa.com/learn-kaspa",
+	"logo": "https://kaspahub.org/assets/logos/kaspacom.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "blogs"]
+},
+{
+	"name": "Kaspa Wiki",
+	"description": "A wiki page for Kaspa, providing comprehensive documentation and information on the Kaspa blockchain, its protocol, and ecosystem.",
+	"link": "https://wiki.kaspa.org",
+	"logo": "https://kaspahub.org/assets/logos/kaspawiki.webp",
+	"category": ["Education"],
+	"features": ["reviewed"]
+},
+{
+	"name": "PoW University Covenants",
+	"description": "Interactive guide explaining Kaspa Covenants and V-Progs for programmable money on PoW.",
+	"link": "https://pow-protocol-university.web.app/covenants-v2",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Education"],
+	"features": ["reviewed"]
+},
+{
+	"name": "PoW University Genesis",
+	"description": "Interactive cryptographic proof demonstrating Kaspa launched with zero premine, where users can click verify to watch the math, fingerprints, and chain integrity checks in real time.",
+	"link": "https://pow-protocol-university.web.app/kaspa-genesis-v3",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Education"],
+	"features": ["reviewed"]
+},
+{
+	"name": "PoW University Data",
+	"description": "Interactive educational explainer on Kaspa's early transaction data issue, recovery, and supply integrity.",
+	"link": "https://pow-protocol-university.web.app/kaspa-lost-data",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Education"],
+	"features": ["reviewed"]
+},
+{
+	"name": "Explorer Infrastructure",
+	"description": "Community resource explaining Kaspa's explorer infrastructure, current scaling challenges during high throughput, and proposed solutions for wallets and exchanges.",
+	"link": "https://kaspa-explorer-info.web.app/",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Education"],
+	"features": ["reviewed"]
+},
+{
+	"name": "UTXO & Covenants",
+	"description": "Explains how UTXOs work and how covenants enable programmable spending rules in Kaspa.",
+	"link": "https://utxo-covenants.vercel.app",
+	"logo": "https://kaspahub.org/assets/logos/vercel.webp",
+	"category": ["Education"],
+	"features": ["reviewed"]
+},
+{
+	"name": "Toccata Field Guide",
+	"description": "Interactive educational guide explaining Kaspa's Toccata hard fork and its new programmability features including SilverScript, covenants, and ZK support.",
+	"link": "https://weirdtualguy.github.io/toccata-guide/",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Education"],
+	"features": ["reviewed"]
+},
+{
+	"name": "PoW University",
+	"description": "Interactive educational platform comparing the top 12 Proof of Work networks across 12 pillars including security budget, decentralization, fair launch, and more, with clickable protocols for detailed learning.",
+	"link": "https://protocol-university.web.app",
+	"logo": "https://kaspahub.org/assets/logos/mining.webp",
+	"category": ["Education"],
+	"features": ["reviewed"]
+},
+{
+	"name": "Kaspa University",
+	"description": "The first Learn-to-Earn platform on Kaspa L1. Study Kaspa technology, earn Kaspa for completing quizzes and courses, get on-chain achievement proofs, and mint a KRC-721 diploma NFT when you finish.",
+	"link": "https://kaspa.university",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.university.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "education"]
+},
+{
+	"name": "Lyceum Protocol",
+	"description": "The premier Learn-to-Earn platform and education layer for crypto. Enables projects to deploy white-label academies with interactive courses, quizzes, token rewards on Kasplex L2, on-chain SBT diplomas, and NFT staking.",
+	"link": "https://lyceumprotocol.com",
+	"logo": "https://kaspahub.org/assets/logos/lyceumprotocol.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "layer2", "education"]
+},
+{
+	"name": "Hello Kaspa",
+	"description": "An independent, community-run plain-English educational guide to Kaspa’s blockDAG, GHOSTDAG consensus, technology, tokenomics, mining, history, roadmap, wallets, and ecosystem.",
+	"link": "https://hellokaspa.com",
+	"logo": "https://kaspahub.org/assets/logos/hellokaspa.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "education"]
+},
+{
+	"name": "KasStacker",
+	"description": "Educational platform and builder reference explaining Kaspa’s programmability stack in plain language, with guided tours, comparison matrix, live chain/repo status, and a verified ecosystem directory of projects.",
+	"link": "https://kasstacker.org",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "education"]
+},
+{
+	"name": "Geek Protocol",
+	"description": "Kaspa education and gaming built around Proof of Learning: free lessons, quizzes, daily challenges and brain games. Public alpha; no wallet needed to start.",
+	"link": "https://www.geekprotocol.xyz",
+	"logo": "https://kaspahub.org/assets/logos/geekprotocol.webp",
+	"category": ["Education"],
+	"features": ["education", "gaming"]
+},
+{
+	"name": "KIGS",
+	"description": "An interactive learning platform focused on Kaspa, offering engaging modules on network, wallets, transactions, UTXOs, and BlockDAG, designed for beginners with links to deeper resources.",
+	"link": "https://kigs.pages.dev",
+	"logo": "https://kaspahub.org/assets/logos/kigs.webp",
+	"category": ["Education"],
+	"features": ["reviewed"]
+},
+{
+	"name": "Kaspa Explained",
+	"description": "Independent plain-English educational resource and research guide for Kaspa. Provides clear explanations of real-time Proof of Work, blockDAG, GHOSTDAG, current live network status (Crescendo 10 BPS), and more.",
+	"link": "https://kaspaexplained.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "blogs"]
+},
+{
+	"name": "MyKai",
+	"description": "A beginner-friendly AI tool for Kaspa users, offering clear guidance on wallets, mining, tools, and crypto basics, drawing from trusted and verified resources.",
+	"link": "https://mykai.app",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Education"],
+	"features": ["verified"]
+},
+{
+	"name": "LearnKaspa",
+	"description": "Open-source educational platform explaining Kaspa in plain language across beginner, crypto-native, and developer levels, covering blockDAG, origins, speed, tokenomics, and the network’s long-term design.",
+	"link": "https://learnkaspa.com",
+	"logo": "https://kaspahub.org/assets/logos/learnkaspa.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "education"] 
+},
+{
+	"name": "Kaspa FAQ",
+	"description": "Kaspa FAQ provides detailed answers on Kaspa cryptocurrency, covering wallet setup, exchanges, tokens, NFTs, and the ecosystem, designed for both beginners and seasoned crypto enthusiasts.",
+	"link": "https://www.kaspafaq.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspafaq.webp",
+	"category": ["Education"],
+	"features": ["reviewed"]
+},
+{
+	"name": "BuyKas",
+	"description": "A comprehensive Chinese-language resource introducing Kaspa, covering its technology, history, ecosystem, and key resources.",
+	"link": "https://buykas.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "blogs"]
+},
+{
+	"name": "KasBay",
+	"description": "A comprehensive resource hub for the Kaspa ecosystem, featuring projects and dApps across the network to showcase innovation, utility, and growth within the community.",
+	"link": "https://kasbay.org",
+	"logo": "https://kaspahub.org/assets/logos/kasbay.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "education"]
+},
+{
+	"name": "KIGS",
+	"description": "An interactive learning platform focused on Kaspa, offering engaging modules on network, wallets, transactions, UTXOs, and BlockDAG, designed for beginners with links to deeper resources.",
+	"link": "https://kigs.pages.dev",
+	"logo": "https://kaspahub.org/assets/logos/kigs.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "education"]
+},
+{
+	"name": "Mineable Money",
+	"description": "Community website promoting Kaspa as decentralized, mineable Proof-of-Work money, aggregating educational resources, development documentation, and links to ecosystem projects.",
+	"link": "https://mineable.money",
+	"logo": "https://kaspahub.org/assets/logos/mineablemoney.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "education"]
 },
 {
 	"name": "Kaspa Hub Overview",
 	"description": "A visual infographic showing the current state of Kaspa at a glance, with essential technical highlights and a clear map of the growing ecosystem.",
 	"link": "/overview/",
 	"logo": "https://kaspahub.org/assets/logos/kaspahub.webp",
+	"category": ["Education"],
 	"features": ["verified"]
+},
+{
+	"name": "Kaspa Hashrate",
+	"description": "An interactive visualization tool displaying accurate Kaspa network hashrate data, providing real-time insights and historical measurements since genesis.",
+	"link": "https://hashrate.kaspa.ws",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Mining"],
+	"features": ["reviewed", "mining", "analytics", "utilities"]
+},
+{
+	"name": "Mining Now",
+	"description": "A cryptocurrency mining platform offering real-time data, profitability calculators, market trends, and efficient hardware solutions, with support for Kaspa.",
+	"link": "https://miningnow.com/coins/kaspa/",
+	"logo": "https://kaspahub.org/assets/logos/miningnow.webp",
+	"category": ["Mining"],
+	"features": ["reviewed", "analytics", "mining", "calculator", "utilities"]
+},
+{
+	"name": "Mining Pool Stats",
+	"description": "A real-time mining pool statistics aggregator for Proof-of-Work cryptocurrencies, providing live hashrate distribution, pool fees, miner counts and more",
+	"link": "https://miningpoolstats.stream/kaspa",
+	"logo": "https://kaspahub.org/assets/logos/miningpoolstats.webp",
+	"category": ["Mining"],
+	"features": ["reviewed", "mining", "analytics", "utilities"]
+},
+{
+	"name": "KASmedia",
+	"description": "A media outlet publishing research and articles on Kaspa’s financial markets, distributed systems, and philosophy, while supporting PR, events, and ecosystem collaboration.",
+	"link": "https://www.kasmedia.com",
+	"logo": "https://kaspahub.org/assets/logos/kasmedia.webp",
+	"category": ["News"],
+	"features": ["reviewed", "blogs"]
+},
+{
+	"name": "Kaspa News",
+	"description": "A news site publishing the latest Kaspa updates and research articles on protocol development, covenants, wallets, tokens, and ecosystem tools, with short explainers and videos.",
+	"link": "https://kaspa.news",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.news.webp",
+	"category": ["News"],
+	"features": ["reviewed", "education"]
+},
+{
+	"name": "Kaspa.Host",
+	"description": "A tool to test if your Kaspa node is publicly accessible via P2P-gRPC, ensuring proper configuration for P2P connectivity in the Kaspa network.",
+	"link": "https://kaspa.host",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Utilities"],
+	"features": ["reviewed", "utilities"]
+},
+{
+	"name": "Kaspa NG",
+	"description": "KNG is a p2p node, wallet, and BlockDAG visualizer built on Rusty Kaspa. Its visualizer displays Kaspa’s blockDAG topology, aiding researchers in analyzing network structure and performance.",
+	"link": "https://kaspa-ng.org",
+	"logo": "https://kaspahub.org/assets/logos/kaspang.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "Kaspa Globe",
+	"description": "Interactive globe showing Kaspa network peers in real-time, with search, stats on nodes, connections, peers, and toggle for Peers/Peers-Graph views.",
+	"link": "https://kaspaglo.be",
+	"logo": "https://kaspahub.org/assets/logos/kaspaglobe.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer", "utilities"]
+},
+{
+	"name": "Kaspa Node Map",
+	"description": "A map of public Kaspa nodes providing real-time data on node distribution and status, useful for monitoring network health and launching new nodes.",
+	"link": "https://nodes.kaspa.ws",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer", "utilities"]
+},
+{
+	"name": "Kaspadrome",
+	"description": "Real-time visualization of Kaspa's BlockDAG and transaction flow where users can boost network throughput to thousands of TPS by sending KAS to the fuel wallet and watch live high-performance activity.",
+	"link": "https://kaspadrome.xyz",
+	"logo": "https://kaspahub.org/assets/logos/kaspadrome.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "Kaspa Gravity",
+	"description": "A real-time 3D BlockDAG visualizer for Kaspa, rendering parallel blocks in a helix structure with address tracking and live transaction flow.",
+	"link": "https://kaspagravity.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspagravity.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "Kaspa Graph Inspector",
+	"description": "The KGI BlockDAG Visualizer is designed to display Kaspa’s blockDAG topology, helping researchers understand the structure and relationships of parallel blocks in the network.",
+	"link": "https://kgi.kaspad.net",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "Kaspa Dagknight Protocol Visualizer",
+	"description": "A real-time Kaspa BlockDAG visualizer showing block processing, chain selection, and network state. Features interactive linear and DAG views, and BPS simulations.",
+	"link": "https://rossku.github.io/dagknight-pv/",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "Kaspa GHOSTDAG Visualizer",
+	"description": "An interactive tool visualizing Kaspa’s GHOSTDAG protocol, showcasing real-time parallel block processing and deterministic block ordering with network stats like blue score, DAA score, and blocks per second.",
+	"link": "https://kaspa-gdpv.net",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "Kas Music 3D Visualizer",
+	"description": "A 3D visualizer for the Kaspa block DAG that provides an interactive and auditory experience of the network's structure.",
+	"link": "https://kas-music.pages.dev",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "Kaspa 10 BPS Speed Visualizer",
+	"description": "Real-time Kaspa blockchain speed visualizer that pulls live data directly from the mainnet. Includes an integrated Kaspa DAG visualizer showing real-time block creation and network activity.",
+	"link": "https://symphonious-mooncake-ad7cca.netlify.app",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "Kaspa Network Visualizer",
+	"description": "An interactive 3D visualization of the Kaspa blockchain network, allowing users to observe real-time block creation and network dynamics, inspired by the book 'Kaspa: From Ghost to Knight'.",
+	"link": "https://macmachi.github.io/kaspa-network-visualizer",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "UnderDAG",
+	"description": "Real-time artistic BlockDAG visualizer for Kaspa. A living generative art piece that reacts to live network data with dynamic blocks, connections, and effects.",
+	"link": "https://weirdtualguy.github.io/UnderDAG/",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "Kaspa Galaxy Station",
+	"description": "Interactive 3D telemetry dashboard and visual command center for the Kaspa network, featuring real-time data, BlockDAG visualization, live AI agent, and music radio streaming.",
+	"link": "https://kaspa-galaxy-station.vercel.app",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "ChainVsDag",
+	"description": "An embeddable 3D visualization comparing Kaspa’s BlockDAG with traditional blockchains, featuring real-time animations, glass-morphism design, and customizable themes to illustrate Kaspa’s performance and scalability.",
+	"link": "https://chainvsdag.com",
+	"logo": "https://kaspahub.org/assets/logos/chainvsdag.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer"]
+},
+{
+	"name": "BlockDAG City",
+	"description": "Interactive Kaspa Graph Inspector that lets users fly through six glass-built districts or switch to a live graph view. Floating cubes represent real Kaspa mainnet blocks with lines showing parent connections.",
+	"link": "https://blockdag.city",
+	"logo": "https://kaspahub.org/assets/logos/blockdag.city.webp",
+	"category": ["Visualizers"],
+	"features": ["reviewed", "visualizer", "blockExplorer"]
 },
 {
 	"name": "Kaspa Hub Speed",
 	"description": "An interactive real-time visualization comparing blockchain block speeds across major networks.",
 	"link": "/comparison/",
 	"logo": "https://kaspahub.org/assets/logos/kaspahub.webp",
+	"category": ["Visualizers"],
 	"features": ["verified", "visualizer"]
 }
 ];
@@ -958,7 +1098,13 @@ function renderItems(reset = false) {
 			badgeHtml = '<span class="feature-tag reviewed"></span>';
 		}
 
-		htmlParts.push(`<a href="${item.link}" target="_blank" class="filter-card theme-1"><div class="item-header"><div class="filter-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-top-actions"></div></div><h3>${item.name} ${badgeHtml}</h3><p class="filter-description">${item.description}</p></a>`);
+		const titleHtml = badgeHtml
+			? item.name.trimEnd().replace(/\S+$/, word =>
+				`<span class="title-tail">${word}&nbsp;${badgeHtml}</span>`
+			)
+			: item.name;
+
+		htmlParts.push(`<a href="${item.link}" target="_blank" rel="noopener" class="item-card theme-1"><div class="item-wrapper"><div class="item-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-head"><span class="item-title">${titleHtml}</span><span class="item-category">${item.category ?? ''}</span></div></div><p class="item-description">${item.description ?? ''}</p></a>`);
 	});
 
 	itemGrid.insertAdjacentHTML('beforeend', htmlParts.join(''));

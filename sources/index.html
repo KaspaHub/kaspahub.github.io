@@ -31,7 +31,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <meta property="og:image" content="https://kaspahub.org/assets/logo.jpg" />
 
 <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-<link rel="stylesheet" type="text/css" href="/assets/styles/main.css" />
+<link rel="stylesheet" type="text/css" href="/assets/styles/main.css?v=2.9" />
 <script defer src="/assets/scripts/main.js"></script>
 
 <link rel="manifest" href="/assets/manifest.json" />
@@ -705,6 +705,13 @@ const items = [
 	"features": ["reviewed", "bluesky"]
 },
 {
+	"name": "s c a p e . 𐤊",
+	"description": "Seasoned investor focused on Kaspa and memecoins. Shares insights, critiques scams, and engages community with witty, informed crypto commentary.",
+	"link": "https://bsky.app/profile/scape-k.bsky.social",
+	"logo": "https://kaspahub.org/assets/logos/bluesky.webp",
+	"features": ["reviewed", "bluesky"]
+},
+{
 	"name": "Kaspa Calls",
 	"description": "Call channel for the newest KRC20 tokens in the Kaspa ecosystem, featuring fresh updates, exclusive news, and engaging discussions for the community.",
 	"link": "https://t.me/kaspacalls",
@@ -770,7 +777,7 @@ function renderItems(reset = false) {
 			badgeHtml = '<span class="feature-tag reviewed"></span>';
 		}
 
-		htmlParts.push(`<a href="${item.link}" target="_blank" class="filter-card theme-1"><div class="item-header"><div class="filter-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';" loading="lazy"></div><div class="item-top-actions"></div></div><h3>${item.name} ${badgeHtml}</h3><p class="filter-description">${item.description}</p></a>`);
+		htmlParts.push(`<a href="${item.link}" target="_blank" rel="noopener" class="item-card theme-1"><div class="item-wrapper"><div class="item-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-head"><span class="item-title">${item.name}&nbsp;${badgeHtml ?? ''}</span><span class="item-category">${item.category ?? ''}</span></div></div><p class="item-description">${item.description ?? ''}</p></a>`);
 	});
 
 	itemGrid.insertAdjacentHTML('beforeend', htmlParts.join(''));

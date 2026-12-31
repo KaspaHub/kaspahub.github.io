@@ -18,9 +18,9 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <meta name="twitter:title" content="Kaspa Ecosystem - Kaspa Hub" />
 <meta property="og:title" content="Kaspa Ecosystem - Kaspa Hub" />
 
-<meta name="description" content="The projects and initiatives building Kaspa ecosystem. Explore apps, protocols, and community-driven efforts shaping the Kaspa ecosystem." />
-<meta name="twitter:description" content="Discover the apps, protocols, and community projects driving innovation in the Kaspa ecosystem." />
-<meta property="og:description" content="Explore the projects and initiatives powering the Kaspa ecosystem, from apps to protocols to community-driven efforts." />
+<meta name="description" content="The directory of projects and initiatives building the Kaspa ecosystem. Explore apps, protocols, and community-driven efforts shaping the Kaspa ecosystem." />
+<meta name="twitter:description" content="Discover the Kaspa ecosystem directory featuring apps, protocols, and community projects driving innovation across Kaspa." />
+<meta property="og:description" content="Explore the projects and initiatives powering the Kaspa ecosystem, from innovative apps and protocols to community-driven efforts." />
 
 <link rel="canonical" href="https://kaspahub.org/ecosystem/" />
 <meta name="twitter:url" content="https://kaspahub.org/ecosystem/" />
@@ -31,7 +31,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <meta property="og:image" content="https://kaspahub.org/assets/logo.jpg" />
 
 <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-<link rel="stylesheet" type="text/css" href="/assets/styles/main.css" />
+<link rel="stylesheet" type="text/css" href="/assets/styles/main.css?v=2.9" />
 <script defer src="/assets/scripts/main.js"></script>
 
 <link rel="manifest" href="/assets/manifest.json" />
@@ -160,12 +160,6 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 	.category-dropdown { 
 		display: block; 
 	}
-}
-.item-title {
-	display: flex; 
-	align-self: center; 
-	flex-direction: column; 
-	gap: 3px;
 }
 
 </style>
@@ -340,7 +334,7 @@ function renderItems(reset = false) {
 			badgeHtml = '<span class="feature-tag reviewed"></span>';
 		}
 	
-		htmlParts.push(`<a href="${item.link}" target="_blank" class="filter-card theme-1"><div class="item-header"><div class="filter-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-title"><span style="font-weight: 700; font-size: 1.2em;">${item.name}&nbsp;${badgeHtml}</span><span style="opacity: 0.85;">${item.category}</span></div></div><div class="filter-description-wrap"><p class="filter-description">${item.description}</p></div></a>`);
+		htmlParts.push(`<a href="${item.link}" target="_blank" rel="noopener" class="item-card theme-1"><div class="item-wrapper"><div class="item-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-head"><span class="item-title">${item.name}&nbsp;${badgeHtml ?? ''}</span><span class="item-category">${item.category ?? ''}</span></div></div><p class="item-description">${item.description ?? ''}</p></a>`);
 	});
 	
 	itemGrid.insertAdjacentHTML('beforeend', htmlParts.join(''));

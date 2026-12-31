@@ -13,7 +13,7 @@
 	"link": "https://www.kaspa.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspacom.webp",
 	"category": ["DeFi"],
-	"features": ["reviewed", "dex", "launchpad", "education"]
+	"features": ["reviewed", "dex", "launchpad", "education", "blockExplorer"]
 },
 {
 	"name": "Kaspa Kii",
@@ -113,23 +113,6 @@
 	"features": ["reviewed", "socialmedia", "education"]
 },
 {
-	"name": "KaspHub",
-	"description": "An independent real-time dashboard for Kaspa providing live price, market cap, supply metrics, mining data, hashrate, block rewards, stock-to-flow, currency conversions, and comparative insights.",
-	"link": "https://kasphub.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Analytics"],
-	"features": ["reviewed", "analytics", "calculator", "utilities", "education"]
-},
-{
-	"name": "KAS Watch",
-	"description": "Kaspa-first market intelligence and research platform offering real-time market context, network metrics, wallet intelligence, curated news, ecosystem analytics, and grounded AI assistant",
-	"link": "https://kaswatch.app",
-	"logo": "https://kaspahub.org/assets/logos/kaswatch.webp",
-	"category": ["Analytics"],
-	"features": ["reviewed", "analytics", "education"],
-	"added": 1798296320
-},
-{
 	"name": "hashd.ag",
 	"description": "Personal website of Yonatan Sompolinsky featuring writings on coordination markets, blockchain philosophy, and Kaspa-related ideas.",
 	"link": "https://hashd.ag",
@@ -217,34 +200,18 @@
 	"added": 1788998400
 },
 {
+	"name": "DAGKnight",
+	"description": "An independent Kaspa community platform featuring DAGKnight and GHOSTDAG protocol explainers, network upgrade tracking, live network analytics, interactive blockDAG visualizations, and blockchain comparisons.",
+	"link": "https://dagknight.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspa-2.webp",
+	"category": ["Education"],
+	"features": ["reviewed", "education", "visualizer"]
+},
+{
 	"name": "Kaspa FAQ",
 	"description": "Kaspa FAQ provides detailed answers on Kaspa cryptocurrency, covering wallet setup, exchanges, tokens, NFTs, and the ecosystem, designed for both beginners and seasoned crypto enthusiasts.",
 	"link": "https://www.kaspafaq.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspafaq.webp",
-	"category": ["Education"],
-	"features": ["reviewed", "education"]
-},
-{
-	"name": "KIGS",
-	"description": "An interactive learning platform focused on Kaspa, offering engaging modules on network, wallets, transactions, UTXOs, and BlockDAG, designed for beginners with links to deeper resources.",
-	"link": "https://kigs.pages.dev",
-	"logo": "https://kaspahub.org/assets/logos/kigs.webp",
-	"category": ["Education"],
-	"features": ["reviewed", "education"]
-},
-{
-	"name": "Mineable Money",
-	"description": "Community website promoting Kaspa as decentralized, mineable Proof-of-Work money, aggregating educational resources, development documentation, and links to ecosystem projects.",
-	"link": "https://mineable.money",
-	"logo": "https://kaspahub.org/assets/logos/mineablemoney.webp",
-	"category": ["Education"],
-	"features": ["reviewed", "education"]
-},
-{
-	"name": "KasBay",
-	"description": "A comprehensive resource hub for the Kaspa ecosystem, featuring projects and dApps across the network to showcase innovation, utility, and growth within the community.",
-	"link": "https://kasbay.org",
-	"logo": "https://kaspahub.org/assets/logos/kasbay.webp",
 	"category": ["Education"],
 	"features": ["reviewed", "education"]
 },
@@ -296,6 +263,23 @@
 	"logo": "https://kaspahub.org/assets/logos/kaslens.webp",
 	"category": ["Analytics"],
 	"features": ["reviewed", "analytics"]
+},
+{
+	"name": "KaspHub",
+	"description": "An independent real-time dashboard for Kaspa providing live price, market cap, supply metrics, mining data, hashrate, block rewards, stock-to-flow, currency conversions, and comparative insights.",
+	"link": "https://kasphub.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": ["Analytics"],
+	"features": ["reviewed", "analytics", "calculator", "utilities", "education"]
+},
+{
+	"name": "KAS Watch",
+	"description": "Kaspa-first market intelligence and research platform offering real-time market context, network metrics, wallet intelligence, curated news, ecosystem analytics, and grounded AI assistant",
+	"link": "https://kaswatch.app",
+	"logo": "https://kaspahub.org/assets/logos/kaswatch.webp",
+	"category": ["Analytics"],
+	"features": ["reviewed", "analytics"],
+	"added": 1798296320
 },
 {
 	"name": "Kaspa Token Hub",
@@ -361,7 +345,7 @@
 },
 {
 	"name": "Kaspa Daily",
-	"description": "A media platform providing news, insights, and updates on Kaspa ecosystem, covering Layer-2 developments, market trends, community updates, and partnerships.",
+	"description": "A Kaspa analytics and research platform offering on-chain indicators, market analysis, interactive charts, mining statistics, exchange reserves, whale activity, derivatives data, and ecosystem news.",
 	"link": "https://kaspadaily.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspadaily.webp",
 	"category": ["Analytics"],
@@ -837,7 +821,7 @@
 	"link": "https://krak.app",
 	"logo": "https://kaspahub.org/assets/logos/krak.webp",
 	"category": ["Crypto Cards"],
-	"features": ["cryptoCard"]
+	"features": ["reviewed", "cryptoCard"]
 },
 {
 	"name": "KYO",
@@ -1074,6 +1058,15 @@
 	"category": ["Escrow"],
 	"features": ["dapp"],
 	"added": 1782518400
+},
+{
+	"name": "Kaswin",
+	"description": "An open-source, permissionless lottery platform on Kaspa L1 using SilverScript covenants. Supports KAS and KCC-20 tokens, including kUSDT, with verifiable on-chain draws, automated payouts, refunds, and zero platform fees.",
+	"link": "https://win.kaspay.top",
+	"logo": "https://kaspahub.org/assets/logos/kaspay.webp",
+	"category": ["Gambling"],
+	"features": ["dapp", "gambling"],
+	"added": 1798648811
 },
 {
 	"name": "KOmarkets",
@@ -1384,10 +1377,10 @@
 	"added": 1791814149
 },
 {
-	"name": "PumpForge",
+	"name": "KasForge",
 	"description": "Non-custodial launchpad for Solana, Base, BNB Chain, Robinhood Chain and Kaspa, with native Kaspa support via KasForge for bonding-curve token launches and trading.",
-	"link": "https://kaspa.pumpforge.tech",
-	"logo": "https://kaspahub.org/assets/logos/pumpforge.webp",
+	"link": "https://kasforge.tech",
+	"logo": "https://kaspahub.org/assets/logos/kasforge.webp",
 	"category": ["DeFi"],
 	"features": ["launchpad"],
 	"added": 1792246149
@@ -1408,14 +1401,6 @@
 	"logo": "https://kaspahub.org/assets/logos/kaskad.webp",
 	"category": ["Loans"],
 	"features": ["reviewed", "layer2", "lending"]
-},
-{
-	"name": "CoinRabbit",
-	"description": "Custodial multi-currency wallet offering storage, swapping, lending, and borrowing crypto in one platform, focusing on user convenience.",
-	"link": "https://coinrabbit.io/wallet/",
-	"logo": "https://kaspahub.org/assets/logos/coinrabbit.webp",
-	"category": ["Wallets"],
-	"features": ["wallet", "lending", "multiChain", "web"]
 },
 {
 	"name": "OverBuild Labs",
@@ -2095,20 +2080,11 @@
 	"features": ["reviewed", "calculator", "utilities"]
 },
 {
-	"name": "Dagger",
-	"description": "Telegram bot for fast trading of Kaspa KCC-20 tokens across multiple venues with buy, sell, limit orders, and automation.",
-	"link": "https://t.me/Daggerkcc20bot",
-	"logo": "https://kaspahub.org/assets/logos/daggertrade.webp",
-	"category": ["Utilities"],
-	"features": ["reviewed", "utilities"],
-	"added": 1792352572
-},
-{
 	"name": "ChainChime",
 	"description": "Telegram bot that watches any Kaspa address and messages you when KAS comes in or goes out. Name each address, set a minimum amount, check balances with the USD value.",
 	"link": "https://t.me/ChainChimeBot",
 	"logo": "https://kaspahub.org/assets/logos/chainchime.webp",
-	"category": ["Utilities"],
+	"category": ["Telegram Bot"],
 	"features": ["reviewed", "utilities"],
 	"added": 1798638902
 },
@@ -2296,7 +2272,7 @@
 },
 {
 	"name": "ELLIPAL",
-	"description": "Air-gapped cold storage hardware wallet with EAL5+ secure element and anti-tamper self-destruct protection. Supports Kaspa and Kasplex L2.",
+	"description": "Air-gapped cold storage hardware wallet with EAL5+ secure element and anti-tamper self-destruct protection.",
 	"link": "https://www.ellipal.com",
 	"logo": "https://kaspahub.org/assets/logos/ellipal.webp",
 	"category": ["Wallets"],
@@ -2365,14 +2341,6 @@
 	"added": 1789570594
 },
 {
-	"name": "Kache",
-	"description": "The self-custody wallet built for Kaspa. Supports KAS, KRC-20, KRC-721, bridging & swapping on Kasplex and Igra L2s, .kas names, and built-in markets.",
-	"link": "https://kachewallet.com",
-	"logo": "https://kaspahub.org/assets/logos/kachewallet.webp",
-	"category": ["Wallets"],
-	"features": ["wallet", "selfCustodial", "krc20", "krc721", "knsDomains", "browserExtension"]
-},
-{
 	"name": "Kaspa Kold",
 	"description": "Offline air-gapped cold storage solution for Kaspa, supporting secure wallet creation, transaction management, and message signing with mnemonic phrase security.",
 	"link": "https://kaskold.com",
@@ -2381,12 +2349,46 @@
 	"features": ["wallet", "openSource", "selfCustodial", "web"]
 },
 {
+	"name": "KCC20 Wallet",
+	"description": "An open-source, non-custodial web wallet for Kaspa supporting native KAS, KCC20 covenant tokens, and KRC20 tokens. Features time-locked vaults, token freezing, integrated KRON trading, and covenant management tools.",
+	"link": "https://kcc-20-wallet.vercel.app",
+	"logo": "https://kaspahub.org/assets/logos/kcc20wallet.webp",
+	"category": ["Wallets"],
+	"features": ["wallet", "openSource", "selfCustodial", "web"],
+	"added": 1795449914
+},
+{
 	"name": "Kaspian",
 	"description": "Simple and lightweight Chrome extension wallet for Kaspa, offering seamless self-custodial storage and management of coins.",
 	"link": "https://chromewebstore.google.com/detail/kaspian/cidcgacclonccobcbihholdncmehnlpl",
 	"logo": "https://kaspahub.org/assets/logos/kaspian.webp",
 	"category": ["Wallets"],
-	"features": ["wallet"]
+	"features": ["wallet", "openSource", "selfCustodial", "browserExtension"]
+},
+{
+	"name": "Atomik Wallet",
+	"description": "A cross-platform wallet from Kasway designed for easy and secure payments on the Kaspa network, focused on simplicity for all users.",
+	"link": "https://github.com/Atomik-Global/atomik-wallet",
+	"logo": "https://kaspahub.org/assets/logos/atomikwallet.webp",
+	"category": ["Wallets"],
+	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "mobile"]
+},
+{
+	"name": "Kache",
+	"description": "The self-custody wallet built for Kaspa. Supports KAS, KRC-20, KRC-721, bridging & swapping on Kasplex and Igra L2s, .kas names, and built-in markets.",
+	"link": "https://kachewallet.com",
+	"logo": "https://kaspahub.org/assets/logos/kachewallet.webp",
+	"category": ["Wallets"],
+	"features": ["wallet", "selfCustodial", "krc20", "krc721", "knsDomains", "browserExtension"]
+},
+{
+	"name": "SLH Wallet",
+	"description": "Open-source post-quantum Kaspa wallet using stateless SLH-DSA-SHA2-128s signatures, with air-gapped offline signing, watch-only mode, encrypted backups, and mobile support.",
+	"link": "https://agang0311.github.io/slh-wallet/v2.0.3/",
+	"logo": "https://kaspahub.org/assets/logos/slhwallet.webp",
+	"category": ["Wallets"],
+	"features": ["wallet", "openSource", "selfCustodial", "web", "mobile"],
+	"added": 1798649210
 },
 {
 	"name": "Token Depot",
@@ -2395,14 +2397,6 @@
 	"logo": "https://kaspahub.org/assets/logos/token-depot.webp",
 	"category": ["Wallets"],
 	"features": ["wallet"]
-},
-{
-	"name": "Atomik Wallet",
-	"description": "A cross-platform wallet from Kasway designed for easy and secure payments on the Kaspa network, focused on simplicity for all users. <b>Work in progress.</b>",
-	"link": "https://github.com/Atomik-Global/atomik-wallet",
-	"logo": "https://kaspahub.org/assets/logos/atomikwallet.webp",
-	"category": ["Wallets"],
-	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "mobile"]
 },
 {
 	"name": "SafePal",
@@ -2485,12 +2479,20 @@
 	"features": ["wallet", "multiChain", "web"]
 },
 {
+	"name": "CoinRabbit",
+	"description": "Custodial multi-currency wallet offering storage, swapping, lending, and borrowing crypto in one platform, focusing on user convenience.",
+	"link": "https://coinrabbit.io/wallet/",
+	"logo": "https://kaspahub.org/assets/logos/coinrabbit.webp",
+	"category": ["Wallets"],
+	"features": ["wallet", "lending", "multiChain", "web"]
+},
+{
 	"name": "Kraken",
 	"description": "Kraken is a United States-based trading platform founded in 2011, providing crypto and fiat trading services.",
 	"link": "https://www.kraken.com",
 	"logo": "https://kaspahub.org/assets/logos/kraken.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "mica", "cex", "googleApplePay", "futuresTrading", "withdrawals", "popular"]
+	"features": ["reviewed", "mica", "cex", "googleApplePay", "leverageTrading", "withdrawals", "popular"]
 },
 {
 	"name": "Uphold",
@@ -2515,7 +2517,7 @@
 	"link": "https://www.bybit.com",
 	"logo": "https://kaspahub.org/assets/logos/bybit.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "googleApplePay", "futuresTrading", "withdrawals"]
+	"features": ["reviewed", "cex", "googleApplePay", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "KuCoin",
@@ -2523,7 +2525,7 @@
 	"link": "https://www.kucoin.com",
 	"logo": "https://kaspahub.org/assets/logos/kucoin.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "futuresTrading"]
+	"features": ["reviewed", "cex", "leverageTrading"]
 },
 {
 	"name": "Gate",
@@ -2531,7 +2533,7 @@
 	"link": "https://www.gate.io",
 	"logo": "https://kaspahub.org/assets/logos/gate.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading"]
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "HTX",
@@ -2539,7 +2541,7 @@
 	"link": "https://www.htx.com",
 	"logo": "https://kaspahub.org/assets/logos/htx.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "noKyc", "futuresTrading", "withdrawals"],
+	"features": ["reviewed", "cex", "noKyc", "leverageTrading", "withdrawals"],
 	"added": 1767218400
 },
 {
@@ -2548,7 +2550,7 @@
 	"link": "https://www.bitget.com",
 	"logo": "https://kaspahub.org/assets/logos/bitget.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "googleApplePay", "futuresTrading"]
+	"features": ["reviewed", "cex", "googleApplePay", "leverageTrading"]
 },
 {
 	"name": "Poloniex",
@@ -2556,7 +2558,7 @@
 	"link": "https://www.poloniex.com",
 	"logo": "https://kaspahub.org/assets/logos/poloniex.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "futuresTrading", "withdrawals"]
+	"features": ["reviewed", "cex", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "BingX",
@@ -2564,7 +2566,7 @@
 	"link": "https://bingx.com",
 	"logo": "https://kaspahub.org/assets/logos/bingx.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "futuresTrading"]
+	"features": ["reviewed", "cex", "leverageTrading"]
 },
 {
 	"name": "MEXC",
@@ -2572,7 +2574,7 @@
 	"link": "https://www.mexc.com",
 	"logo": "https://kaspahub.org/assets/logos/mexc.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "noKyc", "futuresTrading"]
+	"features": ["reviewed", "cex", "noKyc", "leverageTrading"]
 },
 {
 	"name": "BTCC",
@@ -2580,7 +2582,7 @@
 	"link": "https://www.btcc.com",
 	"logo": "https://kaspahub.org/assets/logos/btcc.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "noKyc", "futuresTrading", "withdrawals"]
+	"features": ["cex", "noKyc", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "XT",
@@ -2588,7 +2590,7 @@
 	"link": "https://www.xt.com",
 	"logo": "https://kaspahub.org/assets/logos/xt.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "noKyc", "futuresTrading", "withdrawals"]
+	"features": ["reviewed", "cex", "noKyc", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "Neverless",
@@ -2636,7 +2638,7 @@
 	"link": "https://www.ju.com",
 	"logo": "https://kaspahub.org/assets/logos/ju.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading"]
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "Bit2Me",
@@ -2692,7 +2694,7 @@
 	"link": "https://www.coinw.com",
 	"logo": "https://kaspahub.org/assets/logos/coinw.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "noKyc", "futuresTrading"]
+	"features": ["reviewed", "cex", "noKyc", "leverageTrading"]
 },
 {
 	"name": "DigiFinex",
@@ -2700,7 +2702,7 @@
 	"link": "https://www.digifinex.com",
 	"logo": "https://kaspahub.org/assets/logos/digifinex.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading"]
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "Coinstash",
@@ -2740,7 +2742,7 @@
 	"link": "https://www.bigone.com",
 	"logo": "https://kaspahub.org/assets/logos/bigone.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading", "withdrawals"]
+	"features": ["cex", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "Bitvavo",
@@ -2764,7 +2766,7 @@
 	"link": "https://www.btse.com",
 	"logo": "https://kaspahub.org/assets/logos/btse.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading"]
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "EasyBit",
@@ -2789,7 +2791,7 @@
 	"link": "https://coindcx.com",
 	"logo": "https://kaspahub.org/assets/logos/coindcx.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading"]
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "Godex",
@@ -2805,7 +2807,7 @@
 	"link": "https://www.bitrue.com",
 	"logo": "https://kaspahub.org/assets/logos/bitrue.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading"]
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "NovaDAX",
@@ -2853,7 +2855,7 @@
 	"link": "https://www.biconomy.com",
 	"logo": "https://kaspahub.org/assets/logos/biconomy.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "futuresTrading"]
+	"features": ["reviewed", "cex", "leverageTrading"]
 },
 {
 	"name": "Phemex",
@@ -2861,7 +2863,7 @@
 	"link": "https://phemex.com",
 	"logo": "https://kaspahub.org/assets/logos/phemex.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "futuresTrading"]
+	"features": ["reviewed", "cex", "leverageTrading"]
 },
 {
 	"name": "Pionex",
@@ -2869,7 +2871,7 @@
 	"link": "https://www.pionex.com",
 	"logo": "https://kaspahub.org/assets/logos/pionex.webp",
 	"category": ["Exchanges"],
-	"features": ["reviewed", "cex", "futuresTrading"]
+	"features": ["reviewed", "cex", "leverageTrading"]
 },
 {
 	"name": "AceChange",
@@ -2903,7 +2905,7 @@
 	"link": "https://www.ourbit.com",
 	"logo": "https://kaspahub.org/assets/logos/ourbit.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading"]
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "CoinRabbit",
@@ -2935,7 +2937,7 @@
 	"link": "https://www.bydfi.com",
 	"logo": "https://kaspahub.org/assets/logos/bydfi.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading"]
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "Swapuz",
@@ -2975,7 +2977,7 @@
 	"link": "https://www.orangex.com",
 	"logo": "https://kaspahub.org/assets/logos/orangex.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading", "withdrawals"]
+	"features": ["cex", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "KCEX",
@@ -2983,7 +2985,7 @@
 	"link": "https://www.kcex.com",
 	"logo": "https://kaspahub.org/assets/logos/kcex.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading"]
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "HiBT",
@@ -3166,7 +3168,7 @@
 	"link": "https://www.lbank.com",
 	"logo": "https://kaspahub.org/assets/logos/lbank.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading"]
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "Tapbit",
@@ -3182,7 +3184,7 @@
 	"link": "https://www.weex.com",
 	"logo": "https://kaspahub.org/assets/logos/weex.webp",
 	"category": ["Exchanges"],
-	"features": ["cex", "futuresTrading"]
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "GroveX",

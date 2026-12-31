@@ -31,7 +31,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <meta property="og:image" content="https://kaspahub.org/assets/logo.jpg" />
 
 <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-<link rel="stylesheet" type="text/css" href="/assets/styles/main.css" />
+<link rel="stylesheet" type="text/css" href="/assets/styles/main.css?v=2.9" />
 <script defer src="/assets/scripts/main.js"></script>
 
 <link rel="manifest" href="/assets/manifest.json" />
@@ -117,8 +117,8 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 	<div class="filter-category">
 		<div class="filter-group"><input type="checkbox" id="cryptoCard" data-feature="cryptoCard"><label for="cryptoCard">Crypto Card</label></div>
 		<div class="filter-group"><input type="checkbox" id="dex" data-feature="dex"><label for="dex">Decentralized Exchange</label></div>
-		<div class="filter-group"><input type="checkbox" id="futuresTrading" data-feature="futuresTrading"><label for="futuresTrading">Futures Trading</label></div>
 		<div class="filter-group"><input type="checkbox" id="googleApplePay" data-feature="googleApplePay"><label for="googleApplePay">Google & Apple Pay</label></div>
+		<div class="filter-group"><input type="checkbox" id="leverageTrading" data-feature="leverageTrading"><label for="leverageTrading">Leverage Trading</label></div>
 		<div class="filter-group"><input type="checkbox" id="mica" data-feature="mica"><label for="mica">MiCA Licence</label></div>
 		<div class="filter-group"><input type="checkbox" id="noKyc" data-feature="noKyc"><label for="noKyc">No KYC</label></div>
 		<div class="filter-group"><input type="checkbox" id="swap" data-feature="swap"><label for="swap">Instant Swaps</label></div>
@@ -180,13 +180,15 @@ const items = [
 	"description": "Kraken is a United States-based trading platform founded in 2011, providing crypto and fiat trading services.",
 	"link": "https://www.kraken.com",
 	"logo": "https://kaspahub.org/assets/logos/kraken.webp",
-	"features": ["reviewed", "mica", "cex", "cryptoCard", "googleApplePay", "futuresTrading", "withdrawals"]
+	"category": ["CEX"],
+	"features": ["reviewed", "mica", "cex", "googleApplePay", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "Uphold",
 	"description": "Uphold is a United States-based exchange platform founded in 2013, offering crypto, fiat, and metals.",
 	"link": "https://uphold.com",
 	"logo": "https://kaspahub.org/assets/logos/uphold.webp",
+	"category": ["CEX"],
 	"features": ["reviewed", "mica", "cex", "cryptoCard", "googleApplePay", "withdrawals"]
 },
 {
@@ -194,83 +196,143 @@ const items = [
 	"description": "eToro is an Israel-based multi-asset trading platform founded in 2007, offering social trading, cryptoassets, stocks, ETFs, and CFDs.",
 	"link": "https://www.etoro.com",
 	"logo": "https://kaspahub.org/assets/logos/etoro.webp",
+	"category": ["Brokerage"],
 	"features": ["reviewed", "mica", "cex"]
+},
+{
+	"name": "Braid",
+	"description": "DEX aggregator and exchange for Kaspa that finds the best swap prices across exchanges, shares arbitrage profits with users, and keeps full self-custody.",
+	"link": "https://www.braidswap.com",
+	"logo": "https://kaspahub.org/assets/logos/braidswap.webp",
+	"category": ["DeFi"],
+	"features": ["launchpad", "dex", "swap", "withdrawals", "noKyc"]
+},
+{
+	"name": "KRON",
+	"description": "A native Kaspa Layer 1 launchpad and decentralized exchange, offering bonding-curve token launches and permanently locked automated market maker (AMM) trading.",
+	"link": "https://kron.technology",
+	"logo": "https://kaspahub.org/assets/logos/kron.webp",
+	"category": ["DeFi"],
+	"features": ["launchpad", "dex", "swap", "withdrawals", "noKyc"]
+},
+{
+	"name": "KaspaRocket",
+	"description": "Memecoin launchpad on Kaspa L1. Create, discover, and trade KCC20 tokens with bonding curve and AMM mechanics powered by covenants.",
+	"link": "https://kasparocket.fun",
+	"logo": "https://kaspahub.org/assets/logos/kasparocket.webp",
+	"category": ["DeFi"],
+	"features": ["launchpad", "dex", "swap", "withdrawals", "noKyc"]
+},
+{
+	"name": "Kasseal",
+	"description": "Native Kaspa L1 token launchpad using KCC-20 covenants. Launch tokens with sealed supply, trade on a fair bonding curve, and graduate to a locked liquidity pool.",
+	"link": "https://app.kasseal.com",
+	"logo": "https://kaspahub.org/assets/logos/kasseal.webp",
+	"category": ["DeFi"],
+	"features": ["launchpad", "dex", "swap", "withdrawals", "noKyc"]
+},
+{
+	"name": "KForge",
+	"description": "A permissionless fair-launch launchpad and DEX on Kaspa L1 built entirely from Kaspa covenants. Tokens climb a bonding curve and graduate into an ownerless pool.",
+	"link": "https://www.kforge.xyz",
+	"logo": "https://kaspahub.org/assets/logos/kforge.webp",
+	"category": ["DeFi"],
+	"features": ["launchpad", "dex", "swap", "withdrawals", "noKyc"]
+},
+{
+	"name": "KasForge",
+	"description": "Non-custodial launchpad for Solana, Base, BNB Chain, Robinhood Chain and Kaspa, with native Kaspa support via KasForge for bonding-curve token launches and trading.",
+	"link": "https://kasforge.tech",
+	"logo": "https://kaspahub.org/assets/logos/kasforge.webp",
+	"category": ["DeFi"],
+	"features": ["launchpad", "dex", "swap", "withdrawals", "noKyc"]
 },
 {
 	"name": "Bybit",
 	"description": "Bybit is a United Arab Emirates-based trading platform founded in 2018, focusing on crypto derivatives trading.",
 	"link": "https://www.bybit.com",
 	"logo": "https://kaspahub.org/assets/logos/bybit.webp",
-	"features": ["reviewed", "cex", "cryptoCard", "googleApplePay", "futuresTrading", "withdrawals"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "cryptoCard", "googleApplePay", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "KuCoin",
 	"description": "KuCoin is a Seychelles-based trading platform founded in 2017, providing diverse crypto services.",
 	"link": "https://www.kucoin.com",
 	"logo": "https://kaspahub.org/assets/logos/kucoin.webp",
-	"features": ["reviewed", "cex", "cryptoCard", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "cryptoCard", "leverageTrading"]
 },
 {
 	"name": "Gate",
 	"description": "Gate.io is a Seychelles-based trading platform founded in 2013, offering crypto and NFT services.",
 	"link": "https://www.gate.io",
 	"logo": "https://kaspahub.org/assets/logos/gate.webp",
-	"features": ["cex", "cryptoCard", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["cex", "cryptoCard", "leverageTrading"]
 },
 {
 	"name": "HTX",
 	"description": "HTX is a Seychelles-based trading platform founded in 2013 (formerly known as Huobi), offering spot trading, futures, and a wide range of crypto services.",
 	"link": "https://www.htx.com",
 	"logo": "https://kaspahub.org/assets/logos/htx.webp",
-	"features": ["reviewed", "cex", "noKyc", "futuresTrading", "withdrawals"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "noKyc", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "Bitget",
 	"description": "Bitget is a Seychelles-based trading platform established in 2018, featuring crypto and copy trading.",
 	"link": "https://www.bitget.com",
 	"logo": "https://kaspahub.org/assets/logos/bitget.webp",
-	"features": ["reviewed", "cex", "cryptoCard", "googleApplePay", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "cryptoCard", "googleApplePay", "leverageTrading"]
 },
 {
 	"name": "Poloniex",
 	"description": "Poloniex is a Seychelles-based trading platform established in 2014, offering crypto spot and futures trading.",
 	"link": "https://www.poloniex.com",
 	"logo": "https://kaspahub.org/assets/logos/poloniex.webp",
-	"features": ["reviewed", "cex", "futuresTrading", "withdrawals"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "BingX",
 	"description": "BingX is a Singapore-based trading platform founded in 2018, offering crypto and copy trading services.",
 	"link": "https://bingx.com",
 	"logo": "https://kaspahub.org/assets/logos/bingx.webp",
-	"features": ["reviewed", "cex", "cryptoCard", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "cryptoCard", "leverageTrading"]
 },
 {
 	"name": "MEXC",
 	"description": "MEXC is a Seychelles-based trading platform founded in 2018, offering zero-fee spot trading, Launchpad for new projects, and simple interface.",
 	"link": "https://www.mexc.com",
 	"logo": "https://kaspahub.org/assets/logos/mexc.webp",
-	"features": ["reviewed", "cex", "cryptoCard", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "cryptoCard", "leverageTrading"]
 },
 {
 	"name": "BTCC",
 	"description": "BTCC is a UK-based trading platform established in 2011, offering crypto futures and spot trading services.",
 	"link": "https://www.btcc.com",
 	"logo": "https://kaspahub.org/assets/logos/btcc.webp",
-	"features": ["cex", "noKyc", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["cex", "noKyc", "leverageTrading"]
 },
 {
 	"name": "XT",
 	"description": "XT.com is a Seychelles-based trading platform founded in 2018, providing diverse crypto trading services.",
 	"link": "https://www.xt.com",
 	"logo": "https://kaspahub.org/assets/logos/xt.webp",
-	"features": ["reviewed", "cex", "noKyc", "cryptoCard", "futuresTrading", "withdrawals"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "noKyc", "cryptoCard", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "Neverless",
 	"description": "Neverless is a UK-based crypto exchange platform founded in 2022, offering commission-free trading, automated investment, and EU-regulated security.",
 	"link": "https://neverless.com",
 	"logo": "https://kaspahub.org/assets/logos/neverless.webp",
+	"category": ["CEX"],
 	"features": ["reviewed", "mica", "cex", "googleApplePay"]
 },
 {
@@ -278,6 +340,7 @@ const items = [
 	"description": "Bitpanda is an Austrian exchange platform founded in 2014, offering crypto, stocks, and ETFs.",
 	"link": "https://www.bitpanda.com",
 	"logo": "https://kaspahub.org/assets/logos/bitpanda.webp",
+	"category": ["Brokerage"],
 	"features": ["cex", "mica", "cryptoCard", "googleApplePay"]
 },
 {
@@ -285,6 +348,7 @@ const items = [
 	"description": "BestChange is a United Arab Emirates-based exchanger monitoring platform founded in 2007, offering aggregated rates for buying and selling crypto, fiat, and e-currencies.",
 	"link": "https://www.bestchange.com",
 	"logo": "https://kaspahub.org/assets/logos/bestchange.webp",
+	"category": ["Aggregators"],
 	"features": ["reviewed", "cex"]
 },
 {
@@ -292,6 +356,7 @@ const items = [
 	"description": "CEX.IO is a UK-based trading platform founded in 2013, providing crypto and fiat trading services.",
 	"link": "https://www.cex.io",
 	"logo": "https://kaspahub.org/assets/logos/cexio.webp",
+	"category": ["CEX"],
 	"features": ["cex", "googleApplePay"]
 },
 {
@@ -299,6 +364,7 @@ const items = [
 	"description": "CoinSpot is an Australian exchange platform established in 2013, offering crypto trading and NFT marketplace.",
 	"link": "https://www.coinspot.com.au",
 	"logo": "https://kaspahub.org/assets/logos/coinspot.webp",
+	"category": ["CEX"],
 	"features": ["cex", "cryptoCard"]
 },
 {
@@ -306,13 +372,15 @@ const items = [
 	"description": "JuCom is a Singapore-based trading platform established in 2013, offering crypto trading and Web3 services.",
 	"link": "https://www.ju.com",
 	"logo": "https://kaspahub.org/assets/logos/ju.webp",
-	"features": ["cex", "futuresTrading", "cryptoCard"]
+	"category": ["CEX"],
+	"features": ["cex", "leverageTrading", "cryptoCard"]
 },
 {
 	"name": "Bit2Me",
 	"description": "Bit2Me is a Spain-based trading platform founded in 2014, offering crypto trading, wallet, fiat on-ramp, and loans.",
 	"link": "https://pro.bit2me.com",
 	"logo": "https://kaspahub.org/assets/logos/bit2me.webp",
+	"category": ["CEX"],
 	"features": ["cex", "mica", "cryptoCard"]
 },
 {
@@ -320,13 +388,23 @@ const items = [
 	"description": "Topper Pay is a service of Uphold that offers a crypto payment solution for buying and selling digital assets.",
 	"link": "https://www.topperpay.com",
 	"logo": "https://kaspahub.org/assets/logos/topper.webp",
+	"category": ["Fiat Onramps"],
 	"features": ["reviewed", "cex", "swap", "googleApplePay", "withdrawals", "payments"]
+},
+{
+	"name": "Krak",
+	"description": "Krak is a United States-based global money app from Kraken (Payward, Inc.), launched in 2025, offering instant peer-to-peer payments, crypto and fiat transfers, yield earning, crypto investing, and debit/credit cards.",
+	"link": "https://krak.app",
+	"logo": "https://kaspahub.org/assets/logos/krak.webp",
+	"category": ["Crypto Cards"],
+	"features": ["reviewed", "mica", "cex", "cryptoCard", "googleApplePay", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "Simplex",
 	"description": "Simplex is an Israel-based crypto payment gateway established in 2014, allowing users to buy and sell crypto instantly with credit card, bank transfer, and more.",
 	"link": "https://www.simplex.com",
 	"logo": "https://kaspahub.org/assets/logos/simplex.webp",
+	"category": ["Fiat Onramps"],
 	"features": ["cex", "mica", "swap", "googleApplePay", "withdrawals", "payments"]
 },
 {
@@ -334,6 +412,7 @@ const items = [
 	"description": "Coinone is a South Korean trading platform established in 2014, offering crypto and KRW trading.",
 	"link": "https://coinone.co.kr",
 	"logo": "https://kaspahub.org/assets/logos/coinone.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -341,6 +420,7 @@ const items = [
 	"description": "Paxful is a US-based peer-to-peer crypto marketplace established in 2015, supporting multiple payment methods.",
 	"link": "https://paxful.com",
 	"logo": "https://kaspahub.org/assets/logos/paxful.webp",
+	"category": ["P2P"],
 	"features": ["cex"]
 },
 {
@@ -348,6 +428,7 @@ const items = [
 	"description": "Altcoin Trader is a South Africa-based trading platform established in 2015, offering crypto trading with ZAR pairs.",
 	"link": "https://www.altcointrader.co.za",
 	"logo": "https://kaspahub.org/assets/logos/altcointrader.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -355,6 +436,7 @@ const items = [
 	"description": "Changelly is a Czech Republic-based crypto swap platform established in 2015, offering instant exchanges and fiat on-ramp services.",
 	"link": "https://changelly.com",
 	"logo": "https://kaspahub.org/assets/logos/changelly.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "swap", "noKyc", "withdrawals", "payments"]
 },
 {
@@ -362,6 +444,7 @@ const items = [
 	"description": "Caleb & Brown, based in Australia, was founded in 2016 and provides personalized crypto brokerage with 24/7 support.",
 	"link": "https://calebandbrown.com",
 	"logo": "https://kaspahub.org/assets/logos/calebandbrown.webp",
+	"category": ["Brokerage"],
 	"features": ["cex"]
 },
 {
@@ -369,6 +452,7 @@ const items = [
 	"description": "SwissBorg is a Switzerland-based meta-exchange platform founded in 2017, offering crypto trading, earning yields, bundles, and access to pre-sales.",
 	"link": "https://swissborg.com",
 	"logo": "https://kaspahub.org/assets/logos/swissborg.webp",
+	"category": ["Aggregators"],
 	"features": ["reviewed", "mica", "cex"]
 },
 {
@@ -376,6 +460,7 @@ const items = [
 	"description": "ChangeNOW is a Seychelles-based crypto swap platform established in 2017, offering non-custodial exchanges without registration.",
 	"link": "https://changenow.io",
 	"logo": "https://kaspahub.org/assets/logos/changenow.webp",
+	"category": ["Instant Swaps"],
 	"features": ["reviewed", "cex", "swap", "noKyc", "googleApplePay", "withdrawals", "payments"]
 },
 {
@@ -383,6 +468,7 @@ const items = [
 	"description": "ChangeHero is an Estonia-based instant crypto swap platform founded in 2017, offering quick, account-free exchanges.",
 	"link": "https://changehero.io",
 	"logo": "https://kaspahub.org/assets/logos/changehero.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
 },
 {
@@ -390,20 +476,23 @@ const items = [
 	"description": "CoinW is a Singapore-based trading platform established in 2017, offering spot and futures crypto trading.",
 	"link": "https://www.coinw.com",
 	"logo": "https://kaspahub.org/assets/logos/coinw.webp",
-	"features": ["reviewed", "cex", "noKyc", "cryptoCard", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "noKyc", "cryptoCard", "leverageTrading"]
 },
 {
 	"name": "DigiFinex",
 	"description": "DigiFinex is a Seychelles-based trading platform established in 2017, providing crypto spot and margin trading.",
 	"link": "https://www.digifinex.com",
 	"logo": "https://kaspahub.org/assets/logos/digifinex.webp",
-	"features": ["cex", "cryptoCard", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["cex", "cryptoCard", "leverageTrading"]
 },
 {
 	"name": "Coinstash",
 	"description": "Coinstash is an Australia-based crypto exchange established in 2017, offering a secure platform with competitive fees, and investor-focused services.",
 	"link": "https://coinstash.com.au",
 	"logo": "https://kaspahub.org/assets/logos/coinstash.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -411,6 +500,7 @@ const items = [
 	"description": "Hotcoin is an Australia-based trading platform founded in 2017, offering crypto, forex, spot, margin, futures, options.",
 	"link": "https://www.hotcoin.com",
 	"logo": "https://kaspahub.org/assets/logos/hotcoin.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -418,6 +508,7 @@ const items = [
 	"description": "Dex-Trade is a Belize-based trading platform founded in 2017, with low fees, high liquidity, demo trading, and referral program.",
 	"link": "https://dex-trade.com",
 	"logo": "https://kaspahub.org/assets/logos/dextrade.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -425,6 +516,7 @@ const items = [
 	"description": "Coinmerce is a Netherlands-based trading platform founded in 2017, focused on simplicity with seamless fiat on-ramp services.",
 	"link": "https://coinmerce.io",
 	"logo": "https://kaspahub.org/assets/logos/coinmerce.webp",
+	"category": ["CEX"],
 	"features": ["reviewed", "mica", "cex"]
 },
 {
@@ -432,6 +524,7 @@ const items = [
 	"description": "Guardarian is an Estonia-based exchange platform founded in 2017, offering fiat-to-crypto services with user-friendly interface.",
 	"link": "https://guardarian.com",
 	"logo": "https://kaspahub.org/assets/logos/guardarian.webp",
+	"category": ["Fiat Onramps"],
 	"features": ["cex", "swap", "googleApplePay", "payments"]
 },
 {
@@ -439,6 +532,7 @@ const items = [
 	"description": "SwapSpace is a Marshall Islands-based crypto exchange aggregator initiated in 2017, known for non-custodial swaps without KYC.",
 	"link": "https://swapspace.co",
 	"logo": "https://kaspahub.org/assets/logos/swapspace.webp",
+	"category": ["Aggregators"],
 	"features": ["cex", "noKyc", "swap", "googleApplePay", "withdrawals", "payments"]
 },
 {
@@ -446,6 +540,7 @@ const items = [
 	"description": "Digital Surge is an Australia-based exchange platform founded in 2017, noted for its beginner-friendly trading experience with fiat support.",
 	"link": "https://digitalsurge.com.au",
 	"logo": "https://kaspahub.org/assets/logos/digitalsurge.webp",
+	"category": ["CEX"],
 	"features": ["cex", "payments"]
 },
 {
@@ -453,13 +548,15 @@ const items = [
 	"description": "BigONE is a Seychelles-based trading platform founded in 2017, providing crypto trading and investment services.",
 	"link": "https://www.bigone.com",
 	"logo": "https://kaspahub.org/assets/logos/bigone.webp",
-	"features": ["cex", "futuresTrading", "withdrawals"]
+	"category": ["CEX"],
+	"features": ["cex", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "Bitvavo",
 	"description": "Bitvavo is a Netherlands-based trading platform established in 2018, offering crypto trading and staking.",
 	"link": "https://www.bitvavo.com",
 	"logo": "https://kaspahub.org/assets/logos/bitvavo.webp",
+	"category": ["CEX"],
 	"features": ["reviewed", "cex", "mica"]
 },
 {
@@ -467,6 +564,7 @@ const items = [
 	"description": "SimpleSwap is a Cayman Islands-based crypto swap platform founded in 2018, providing instant exchanges without KYC requirements.",
 	"link": "https://simpleswap.io",
 	"logo": "https://kaspahub.org/assets/logos/simpleswap.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
 },
 {
@@ -474,6 +572,7 @@ const items = [
 	"description": "LCX is a Liechtenstein-based trading platform established in 2018, offering crypto trading and tokenization services.",
 	"link": "https://www.lcx.com",
 	"logo": "https://kaspahub.org/assets/logos/lcx.webp",
+	"category": ["CEX"],
 	"features": ["cex", "withdrawals"]
 },
 {
@@ -481,13 +580,15 @@ const items = [
 	"description": "BTSE is a Seychelles-based trading platform established in 2018, providing crypto and fiat trading services.",
 	"link": "https://www.btse.com",
 	"logo": "https://kaspahub.org/assets/logos/btse.webp",
-	"features": ["cex", "cryptoCard", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["cex", "cryptoCard", "leverageTrading"]
 },
 {
 	"name": "EasyBit",
 	"description": "EasyBit is a Cyprus-based non-custodial crypto-to-crypto exchange founded in 2018, offering instant swaps with competitive rates and Volatility Protection Mode.",
 	"link": "https://easybit.com",
 	"logo": "https://kaspahub.org/assets/logos/easybit.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -495,6 +596,7 @@ const items = [
 	"description": "StealthEX is a Cayman Islands-based swap platform launched in 2018, offering private, non-custodial swaps with fast transactions and no registration.",
 	"link": "https://stealthex.io",
 	"logo": "https://kaspahub.org/assets/logos/stealthex.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
 },
 {
@@ -502,6 +604,7 @@ const items = [
 	"description": "Nexo is a Switzerland-based exchange platform founded in 2018, offering crypto lending, borrowing, earning, swapping, and trading services.",
 	"link": "https://nexo.com",
 	"logo": "https://kaspahub.org/assets/logos/nexo.webp",
+	"category": ["Crypto Finance"],
 	"features": ["cex", "cryptoCard", "googleApplePay"]
 },
 {
@@ -509,13 +612,15 @@ const items = [
 	"description": "CoinDCX is an India-based trading platform established in 2018, excelling in futures trading with robust fiat support.",
 	"link": "https://coindcx.com",
 	"logo": "https://kaspahub.org/assets/logos/coindcx.webp",
-	"features": ["cex", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "Swyftx",
 	"description": "Swyftx is an Australia-based exchange platform founded in 2018, recognized for its user-friendly interface and fiat integration.",
 	"link": "https://swyftx.com",
 	"logo": "https://kaspahub.org/assets/logos/swyftx.webp",
+	"category": ["CEX"],
 	"features": ["cex", "payments"]
 },
 {
@@ -523,6 +628,7 @@ const items = [
 	"description": "Godex is a Seychelles-based crypto swap platform founded in 2018, offering anonymous exchanges without registration.",
 	"link": "https://godex.io",
 	"logo": "https://kaspahub.org/assets/logos/godex.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -530,13 +636,15 @@ const items = [
 	"description": "Bitrue is a Singapore-based trading platform founded in 2018, offering crypto spot, margin, futures, staking.",
 	"link": "https://www.bitrue.com",
 	"logo": "https://kaspahub.org/assets/logos/bitrue.webp",
-	"features": ["cex", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "NovaDAX",
 	"description": "NovaDAX is a Brazil-based trading platform established in 2018, offering crypto trading with BRL pairs.",
 	"link": "https://www.novadax.com.br",
 	"logo": "https://kaspahub.org/assets/logos/novadax.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -544,6 +652,7 @@ const items = [
 	"description": "Young Platform is an Italy-based exchange platform founded in 2018, known for its user-friendly interface and ease of use.",
 	"link": "https://youngplatform.com",
 	"logo": "https://kaspahub.org/assets/logos/youngplatform.webp",
+	"category": ["CEX"],
 	"features": ["cex", "mica"]
 },
 {
@@ -551,6 +660,7 @@ const items = [
 	"description": "Reku is an Indonesia-based trading platform founded in 2018, offering access to crypto and US stock assets with regulatory compliance.",
 	"link": "https://reku.id",
 	"logo": "https://kaspahub.org/assets/logos/reku.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -558,6 +668,7 @@ const items = [
 	"description": "Exolix is an Estonia-based crypto swap platform founded in 2018, offering instant exchanges with fixed rates.",
 	"link": "https://exolix.com",
 	"logo": "https://kaspahub.org/assets/logos/exolix.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
 },
 {
@@ -565,6 +676,7 @@ const items = [
 	"description": "Quickex is a Seychelles-based instant crypto swap platform founded in 2018, offering fast swaps without registration.",
 	"link": "https://quickex.io",
 	"logo": "https://kaspahub.org/assets/logos/quickex.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
 },
 {
@@ -572,6 +684,7 @@ const items = [
 	"description": "WazirX is an India-based trading platform founded in 2018, offering crypto spot and futures trading services.",
 	"link": "https://wazirx.com",
 	"logo": "https://kaspahub.org/assets/logos/wazirx.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -579,6 +692,7 @@ const items = [
 	"description": "Swapzone is a Georgia-based crypto exchange aggregator launched in 2019, specializing in instant swaps without requiring KYC.",
 	"link": "https://swapzone.io",
 	"logo": "https://kaspahub.org/assets/logos/swapzone.webp",
+	"category": ["Aggregators"],
 	"features": ["reviewed", "cex", "swap", "withdrawals"]
 },
 {
@@ -586,27 +700,31 @@ const items = [
 	"description": "Biconomy is a Canada-based trading platform founded in 2019, offering crypto trading and DeFi solutions.",
 	"link": "https://www.biconomy.com",
 	"logo": "https://kaspahub.org/assets/logos/biconomy.webp",
-	"features": ["reviewed", "cex", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "leverageTrading"]
 },
 {
 	"name": "Phemex",
 	"description": "Phemex is a Singapore-based trading platform founded in 2019, offering crypto spot and derivatives trading.",
 	"link": "https://phemex.com",
 	"logo": "https://kaspahub.org/assets/logos/phemex.webp",
-	"features": ["reviewed", "cex", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "leverageTrading"]
 },
 {
 	"name": "Pionex",
 	"description": "Pionex is a Singapore-based trading platform founded in 2019, offering crypto spot, futures & 16 free trading bots.",
 	"link": "https://www.pionex.com",
 	"logo": "https://kaspahub.org/assets/logos/pionex.webp",
-	"features": ["reviewed", "cex", "cryptoCard", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["reviewed", "cex", "cryptoCard", "leverageTrading"]
 },
 {
 	"name": "AceChange",
 	"description": "Anonymous crypto swap service, online since 2019. Swaps native KAS to and from Bitcoin, USDT and other coins, wallet to wallet. No account, no ID.",
 	"link": "https://www.acechange.io",
 	"logo": "https://kaspahub.org/assets/logos/acechange.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -614,6 +732,7 @@ const items = [
 	"description": "Flashift is an Australia-based non-custodial crypto swap aggregator founded in 2020, using AI to compare rates for instant cross-chain exchanges without registration or KYC.",
 	"link": "https://flashift.app",
 	"logo": "https://kaspahub.org/assets/logos/flashift.webp",
+	"category": ["Aggregators"],
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -621,6 +740,7 @@ const items = [
 	"description": "Eclipse Exchange is a Nigeria-based privacy-focused non-custodial crypto swap platform operating since 2020, offering secure cross-chain swaps with no sign-ups or KYC.",
 	"link": "https://eclipseex.com",
 	"logo": "https://kaspahub.org/assets/logos/eclipseex.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -628,13 +748,15 @@ const items = [
 	"description": "Ourbit is a British Virgin Islands-based trading platform founded in 2020, offering spot trading for crypto, tokenized stocks, ETFs, and commodities.",
 	"link": "https://www.ourbit.com",
 	"logo": "https://kaspahub.org/assets/logos/ourbit.webp",
-	"features": ["cex", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "CoinRabbit",
 	"description": "CoinRabbit is a Estonia-based cryptocurrency swap platform founded in 2020, offering loans, a wallet, and exchange services with no credit checks.",
 	"link": "https://coinrabbit.io",
 	"logo": "https://kaspahub.org/assets/logos/coinrabbit.webp",
+	"category": ["Crypto Finance"],
 	"features": ["cex", "noKyc"]
 },
 {
@@ -642,6 +764,7 @@ const items = [
 	"description": "RocketX is a Netherlands-based crypto swap and bridge platform founded in 2020, aggregating top DEXs and CEXs for seamless cross-chain swaps.",
 	"link": "https://www.rocketx.exchange",
 	"logo": "https://kaspahub.org/assets/logos/rocketx.webp",
+	"category": ["Aggregators"],
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -649,6 +772,7 @@ const items = [
 	"description": "Coinstore is a Singapore-based trading platform founded in 2020, offering crypto trading and launchpad services.",
 	"link": "https://www.coinstore.com",
 	"logo": "https://kaspahub.org/assets/logos/coinstore.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -656,13 +780,15 @@ const items = [
 	"description": "BYDFi is a Singapore-based trading platform launched in 2020, offering spot, futures, copy trading & fiat.",
 	"link": "https://www.bydfi.com",
 	"logo": "https://kaspahub.org/assets/logos/bydfi.webp",
-	"features": ["cex", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "Swapuz",
 	"description": "Swapuz is a Ukraine-based non-custodial crypto swap platform founded in 2020, offering anonymous exchanges with no KYC requirements.",
 	"link": "https://swapuz.com",
 	"logo": "https://kaspahub.org/assets/logos/swapuz.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -670,6 +796,7 @@ const items = [
 	"description": "Swapswop is an Estonia-based crypto swap platform established in 2020, emphasizing privacy with instant crypto swaps and no KYC.",
 	"link": "https://swapswop.io",
 	"logo": "https://kaspahub.org/assets/logos/swapswop.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -677,6 +804,7 @@ const items = [
 	"description": "Bridgers is a non-custodial cross-chain swap aggregator launched in 2021, offering instant token swaps without registration.",
 	"link": "https://app.bridgers.xyz",
 	"logo": "https://kaspahub.org/assets/logos/bridgers.webp",
+	"category": ["Aggregators"],
 	"features": ["cex", "noKyc", "swap", "withdrawals"] 
 },
 {
@@ -684,6 +812,7 @@ const items = [
 	"description": "CoinTR is a Turkey-based trading platform founded in 2021, offering spot crypto trading with TRY pairs and fiat services.",
 	"link": "https://www.cointr.com",
 	"logo": "https://kaspahub.org/assets/logos/cointr.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -691,20 +820,23 @@ const items = [
 	"description": "OrangeX is a Czech Republic-based crypto trading platform launched in 2021, offering spot, futures, and copy trading services.",
 	"link": "https://www.orangex.com",
 	"logo": "https://kaspahub.org/assets/logos/orangex.webp",
-	"features": ["cex", "futuresTrading", "withdrawals"]
+	"category": ["CEX"],
+	"features": ["cex", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "KCEX",
 	"description": "KCEX is a Seychelles-based trading platform founded in 2021, offering crypto spot and futures trading.",
 	"link": "https://www.kcex.com",
 	"logo": "https://kaspahub.org/assets/logos/kcex.webp",
-	"features": ["cex", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "HiBT",
 	"description": "HiBT is a Canada-based trading platform founded in 2021, offering crypto spot, futures, options & wealth products.",
 	"link": "https://hibt.com",
 	"logo": "https://kaspahub.org/assets/logos/hibt.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -712,6 +844,7 @@ const items = [
 	"description": "Bittime is an Indonesia-based trading platform founded in 2021, offering secure crypto trading and staking.",
 	"link": "https://www.bittime.com",
 	"logo": "https://kaspahub.org/assets/logos/bittime.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -719,6 +852,7 @@ const items = [
 	"description": "Finst is a Netherlands-based cryptocurrency exchange founded in 2022, offering spot trading, crypto bundles, and staking with a focus on transparency and low fees.",
 	"link": "https://finst.com/en",
 	"logo": "https://kaspahub.org/assets/logos/finst.webp",
+	"category": ["CEX"],
 	"features": ["mica", "cex"]
 },
 {
@@ -726,6 +860,7 @@ const items = [
 	"description": "HoudiniSwap is a Saint Vincent-based privacy-focused crypto swap platform founded in 2022, offering anonymous cross-chain swaps without KYC.",
 	"link": "https://houdiniswap.com",
 	"logo": "https://kaspahub.org/assets/logos/houdiniswap.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
 },
 {
@@ -733,6 +868,7 @@ const items = [
 	"description": "OnrampMoney is an India-based fiat-to-crypto payment gateway launched in 2022, enabling seamless fiat-to-crypto conversions.",
 	"link": "https://onramp.money",
 	"logo": "https://kaspahub.org/assets/logos/onrampmoney.webp",
+	"category": ["Fiat Onramps"],
 	"features": ["cex", "googleApplePay", "swap", "withdrawals", "payments"]
 },
 {
@@ -740,6 +876,7 @@ const items = [
 	"description": "Xgram.io is a Costa Rica-based non-custodial instant crypto swap platform launched in 2022, offering a DEX-like experience with no mandatory registration.",
 	"link": "https://xgram.io",
 	"logo": "https://kaspahub.org/assets/logos/xgram.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -747,6 +884,7 @@ const items = [
 	"description": "BITmarkets is a Lithuania-based trading platform founded in 2022, offering low trading fees and a straightforward trading experience.",
 	"link": "https://bitmarkets.com",
 	"logo": "https://kaspahub.org/assets/logos/bitmarkets.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -754,6 +892,7 @@ const items = [
 	"description": "Nanswap is a Netherlands-based swap platform launched in 2022, specializing in fast, private crypto swaps with no account required.",
 	"link": "https://nanswap.com",
 	"logo": "https://kaspahub.org/assets/logos/nanswap.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -761,6 +900,7 @@ const items = [
 	"description": "FinchPay is a Lithuania-based swap platform founded in 2022, offering OTC services, and is EU regulated.",
 	"link": "https://finchpay.io",
 	"logo": "https://kaspahub.org/assets/logos/finchpay.webp",
+	"category": ["Fiat Onramps"],
 	"features": ["cex", "swap", "googleApplePay", "withdrawals"]
 },
 {
@@ -768,6 +908,7 @@ const items = [
 	"description": "Swapter is a Ukraine-based crypto swap platform founded in 2022, offering exchanges for a variety of cryptocurrencies without KYC.",
 	"link": "https://swapter.io",
 	"logo": "https://kaspahub.org/assets/logos/swapter.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -775,6 +916,7 @@ const items = [
 	"description": "SuperEx is a Canada-based Web 3.0 cryptocurrency exchange founded in 2022, offering spot, futures, and margin trading.",
 	"link": "https://www.superex.com",
 	"logo": "https://kaspahub.org/assets/logos/superex.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -782,6 +924,7 @@ const items = [
 	"description": "CoinoSwap is a US-based swap platform founded in 2022, offering best rates across exchanges with simple, no-account swaps.",
 	"link": "https://www.coinoswap.com",
 	"logo": "https://kaspahub.org/assets/logos/coinoswap.webp",
+	"category": ["Aggregators"],
 	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
 },
 {
@@ -789,6 +932,7 @@ const items = [
 	"description": "Trocador is a privacy-focused cryptocurrency swap aggregator launched in 2022, offering anonymous swaps, prepaid cards, and gift cards without KYC.",
 	"link": "https://trocador.app",
 	"logo": "https://kaspahub.org/assets/logos/trocador.webp",
+	"category": ["Aggregators"],
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -796,6 +940,7 @@ const items = [
 	"description": "GoExme is a cryptocurrency swap platform launched in 2022, offering crypto exchanges without registration or KYC.",
 	"link": "https://goexme.io",
 	"logo": "https://kaspahub.org/assets/logos/goexme.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -803,6 +948,7 @@ const items = [
 	"description": "NonKYC.io is a Seychelles-based trading platform founded in 2023, offering crypto trading without KYC requirements.",
 	"link": "https://nonkyc.io",
 	"logo": "https://kaspahub.org/assets/logos/nonkyc.webp",
+	"category": ["CEX"],
 	"features": ["cex", "noKyc"]
 },
 {
@@ -810,6 +956,7 @@ const items = [
 	"description": "SolCex is a United Arab Emirates-based trading platform launched in 2024, offering crypto trading with a focus on the Solana ecosystem.",
 	"link": "https://www.solcex.cc",
 	"logo": "https://kaspahub.org/assets/logos/solcex.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -817,6 +964,7 @@ const items = [
 	"description": "UEX.US is a United States-based exchange platform founded in 2024, offering fiat on-ramp, savings accounts, and crypto-backed loans.",
 	"link": "https://uex.us",
 	"logo": "https://kaspahub.org/assets/logos/uex.us.webp",
+	"category": ["Crypto Finance"],
 	"features": ["cex", "withdrawals"]
 },
 {
@@ -824,6 +972,7 @@ const items = [
 	"description": "StereoSwap is a Hungary-based privacy-focused crypto swap platform founded in 2024, offering instant NO-KYC exchanges.",
 	"link": "https://stereoswap.app",
 	"logo": "https://kaspahub.org/assets/logos/stereoswap.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -831,6 +980,7 @@ const items = [
 	"description": "Baltex is a Costa Rica-based Cross-Chain DEX Aggregator & Crypto Swap Platform founded in 2025, offering private non-custodial swaps without mandatory KYC.",
 	"link": "https://baltex.io",
 	"logo": "https://kaspahub.org/assets/logos/baltex.webp",
+	"category": ["Aggregators"],
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -838,6 +988,7 @@ const items = [
 	"description": "The premier Kaspa (KRC20) exchange, offering L1 token trading with preloaded liquidity for top tokens, weekly volume-based buybacks, and an L2 smart contract DEX on Kasplex for scalable DeFi.",
 	"link": "https://krchange.com",
 	"logo": "https://kaspahub.org/assets/logos/krchange.webp",
+	"category": ["DeFi"],
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -845,6 +996,7 @@ const items = [
 	"description": "NoirTrade is a Japan-based privacy-focused trading platform founded in 2026, offering no-KYC crypto spot trading with global access.",
 	"link": "https://noirtrade.com",
 	"logo": "https://kaspahub.org/assets/logos/noirtrade.webp",
+	"category": ["CEX"],
 	"features": ["cex", "noKyc", "withdrawals"]
 },
 {
@@ -852,6 +1004,7 @@ const items = [
 	"description": "SwapDusk is a privacy-focused crypto swap platform founded in 2026, offering no-account, no-KYC instant exchanges at live order-book rates with support for privacy coins.",
 	"link": "https://swapdusk.com",
 	"logo": "https://kaspahub.org/assets/logos/swapdusk.webp",
+	"category": ["Instant Swaps"],
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -859,6 +1012,7 @@ const items = [
 	"description": "Xendris is a privacy-first crypto exchange platform launched in 2026, offering no-KYC spot trading, order books, instant swaps, liquidity pools, and a native blockchain.",
 	"link": "https://xendris.com",
 	"logo": "https://kaspahub.org/assets/logos/xendris.webp",
+	"category": ["CEX"],
 	"features": ["cex", "noKyc"]
 },
 {
@@ -866,6 +1020,7 @@ const items = [
 	"description": "CiciTrade is a newly launched digital asset spot exchange founded in 2026, offering simple and secure crypto trading with cold storage and 2FA-protected withdrawals.",
 	"link": "https://cicitrade.com",
 	"logo": "https://kaspahub.org/assets/logos/cicitrade.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -873,13 +1028,15 @@ const items = [
 	"description": "LBank is a Hong Kong-based trading platform established in 2015, offering crypto trading and token listing services.",
 	"link": "https://www.lbank.com",
 	"logo": "https://kaspahub.org/assets/logos/lbank.webp",
-	"features": ["cex", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "Tapbit",
 	"description": "Tapbit is a US-based trading platform founded in 2019, offering crypto spot and futures trading services.",
 	"link": "https://www.tapbit.com",
 	"logo": "https://kaspahub.org/assets/logos/tapbit.webp",
+	"category": ["CEX"],
 	"features": ["cex", "noKyc"]
 },
 {
@@ -887,13 +1044,15 @@ const items = [
 	"description": "Weex is a Singapore-based trading platform founded in 2018, offering crypto spot and derivatives trading.",
 	"link": "https://www.weex.com",
 	"logo": "https://kaspahub.org/assets/logos/weex.webp",
-	"features": ["cex", "futuresTrading"]
+	"category": ["CEX"],
+	"features": ["cex", "leverageTrading"]
 },
 {
 	"name": "GroveX",
 	"description": "GroveX is an Australia-based cryptocurrency exchange founded in 2023, offering spot, margin, and futures trading with low fees.",
 	"link": "https://www.grovex.io",
 	"logo": "https://kaspahub.org/assets/logos/grovex.webp",
+	"category": ["CEX"],
 	"features": ["cex"]
 },
 {
@@ -901,49 +1060,8 @@ const items = [
 	"description": "Wirex, based in the United Kingdom, launched 2016 and offers crypto trading, a multi-currency debit card, and wallet services.",
 	"link": "https://wirexapp.com",
 	"logo": "https://kaspahub.org/assets/logos/wirex.webp",
+	"category": ["Crypto Cards"],
 	"features": ["cex", "cryptoCard"]
-},
-{
-	"name": "Braid",
-	"description": "DEX aggregator and exchange for Kaspa that finds the best swap prices across exchanges, shares arbitrage profits with users, and keeps full self-custody.",
-	"link": "https://www.braidswap.com",
-	"logo": "https://kaspahub.org/assets/logos/braidswap.webp",
-	"features": ["dex", "swap", "withdrawals"]
-},
-{
-	"name": "KRON",
-	"description": "A native Kaspa Layer 1 launchpad and decentralized exchange, offering bonding-curve token launches and permanently locked automated market maker (AMM) trading.",
-	"link": "https://kron.technology",
-	"logo": "https://kaspahub.org/assets/logos/kron.webp",
-	"features": ["launchpad", "dex", "swap", "withdrawals"]
-},
-{
-	"name": "KaspaRocket",
-	"description": "Memecoin launchpad on Kaspa L1. Create, discover, and trade KCC20 tokens with bonding curve and AMM mechanics powered by covenants.",
-	"link": "https://kasparocket.fun",
-	"logo": "https://kaspahub.org/assets/logos/kasparocket.webp",
-	"features": ["launchpad", "dex", "swap", "withdrawals"]
-},
-{
-	"name": "Kasseal",
-	"description": "Native Kaspa L1 token launchpad using KCC-20 covenants. Launch tokens with sealed supply, trade on a fair bonding curve, and graduate to a locked liquidity pool.",
-	"link": "https://app.kasseal.com",
-	"logo": "https://kaspahub.org/assets/logos/kasseal.webp",
-	"features": ["launchpad", "dex", "swap", "withdrawals"]
-},
-{
-	"name": "KForge",
-	"description": "A permissionless fair-launch launchpad and DEX on Kaspa L1 built entirely from Kaspa covenants. Tokens climb a bonding curve and graduate into an ownerless pool.",
-	"link": "https://www.kforge.xyz",
-	"logo": "https://kaspahub.org/assets/logos/kforge.webp",
-	"features": ["launchpad", "dex", "swap", "withdrawals"]
-},
-{
-	"name": "PumpForge",
-	"description": "Non-custodial launchpad for Solana, Base, BNB Chain, Robinhood Chain and Kaspa, with native Kaspa L1 support via KasForge for bonding-curve token launches and trading.",
-	"link": "https://kaspa.pumpforge.tech",
-	"logo": "https://kaspahub.org/assets/logos/pumpforge.webp",
-	"features": ["launchpad", "dex", "swap", "withdrawals"]
 }
 ];
 
@@ -975,7 +1093,7 @@ function renderItems(reset = false) {
 			badgeHtml = '<span class="feature-tag reviewed"></span>';
 		}
 
-		htmlParts.push(`<a href="${item.link}" target="_blank" class="filter-card theme-1"><div class="item-header"><div class="filter-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-top-actions"></div></div><h3>${item.name} ${badgeHtml}</h3><p class="filter-description">${item.description}</p></a>`);
+		htmlParts.push(`<a href="${item.link}" target="_blank" rel="noopener" class="item-card theme-1"><div class="item-wrapper"><div class="item-logo"><img src="${item.logo}" alt="${item.name} Logo" onerror="this.onerror=null;this.src='https://kaspahub.org/assets/logos/logo.webp';"></div><div class="item-head"><span class="item-title">${item.name}&nbsp;${badgeHtml ?? ''}</span><span class="item-category">${item.category ?? ''}</span></div></div><p class="item-description">${item.description ?? ''}</p></a>`);
 	});
 
 	itemGrid.insertAdjacentHTML('beforeend', htmlParts.join(''));

@@ -31,7 +31,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <meta property="og:image" content="https://kaspahub.org/assets/logo.jpg" />
 
 <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-<link rel="stylesheet" type="text/css" href="/assets/styles/main.css" />
+<link rel="stylesheet" type="text/css" href="/assets/styles/main.css?v=2.9" />
 <script defer src="/assets/scripts/main.js"></script>
 
 <link rel="manifest" href="/assets/manifest.json" />
@@ -106,6 +106,34 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <section class="sidebar theme-1">
 	
 	<input type="search" id="searchInput" placeholder="Search..."/>
+
+	<h2>Categories</h2>
+	<div class="filter-category">
+		<div class="filter-group">
+			<input type="radio" name="category" id="category-all" data-feature="all" checked>
+			<label for="category-all">All</label>
+		</div>
+		<div class="filter-group">
+			<input type="radio" name="category" id="category-apis" data-feature="api">
+			<label for="category-apis">APIs</label>
+		</div>
+		<div class="filter-group">
+			<input type="radio" name="category" id="category-auth" data-feature="authentication">
+			<label for="category-auth">Authentication</label>
+		</div>
+		<div class="filter-group">
+			<input type="radio" name="category" id="category-games" data-feature="games">
+			<label for="category-games">Games</label>
+		</div>
+		<div class="filter-group">
+			<input type="radio" name="category" id="category-payments" data-feature="payments">
+			<label for="category-payments">Payments</label>
+		</div>
+		<div class="filter-group">
+			<input type="radio" name="category" id="category-wallets" data-feature="wallet">
+			<label for="category-wallets">Wallets</label>
+		</div>
+	</div>
 
 	<h2>Languages</h2>
 	<div class="filter-category">
@@ -193,377 +221,628 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 
 const items = [
 {
-	"name": "Rusty Kaspa",
-	"description": "The official Rust implementation of the Kaspa full-node and related libraries, designed for high-performance and scalability. It supports the BlockDAG protocol, enabling rapid transaction confirmations and high throughput.",
-	"link": "https://github.com/kaspanet/rusty-kaspa",
-	"features": ["reviewed", "rust"]
-},
-{
 	"name": "SilverScript Studio",
 	"description": "Browser-based IDE for writing, compiling, and deploying SilverScript smart contracts on Kaspa.",
 	"link": "https://silverscriptstudio.com",
 	"logo": "https://kaspahub.org/assets/logos/silverscriptstudio.webp",
+	"category": "IDEs",
 	"features": ["reviewed", "development"]
 },
 {
 	"name": "HardKAS",
-	"description": "Local-first development framework, transaction simulator, and visual IDE for Kaspa L1. Build, simulate, and test native Kaspa transactions, SilverScript smart contracts, and covenants with reproducible artifacts.",
-	"link": "https://github.com/KasLabDevs/HardKas",
-	"features": ["reviewed", "typescript"],
+	"description": "Local-first Kaspa L1 development framework, transaction simulator, and visual IDE for building and testing native transactions, SilverScript smart contracts, and covenants with reproducible artifacts.",
+	"link": "https://hardkas.dev",
+	"category": "IDEs",
+	"features": ["reviewed", "typescript", "development"]
+},
+{
+	"name": "Argent Studio",
+	"description": "Desktop IDE for Argent smart contracts on Kaspa, with contract visualization, syntax highlighting, code completion, semantic checks, compilation, local simulation, and optional AI. Windows and macOS.",
+	"link": "https://github.com/KaspaHUB21/Argent-Studio",
+	"category": "IDEs",
+	"features": ["reviewed", "rust", "javascript", "development"]
+},
+{
+	"name": "Covex Studio",
+	"description": "Browser IDE for Kaspa covenants with SilverScript, Argent and raw script editing, compilation, simulation, on-chain funding, visual UI design, publishing, wallet integration, and offline recovery.",
+	"link": "https://github.com/CovexStudio/Covex",
+	"category": "IDEs",
+	"features": ["rust", "javascript", "wallet", "development"]
+},
+{
+	"name": "WASM32 SDK",
+	"description": "WASM bindings for Rusty Kaspa, enabling Rust code integration in JavaScript and TypeScript environments. Ideal for developers building Kaspa applications with web compatibility and high performance.",
+	"link": "https://kaspa.aspectron.org/docs/index.html",
+	"category": "SDKs",
+	"features": ["reviewed", "rust", "javascript", "typescript", "sdk"]
+},
+{
+	"name": "Simply Kaspa Indexer",
+	"description": "A Rust-based PostgreSQL indexer for Kaspa, optimized for concurrency and compatibility with kaspa-rest-server. Ideal for developers needing efficient blockchain data indexing.",
+	"link": "https://hub.docker.com/r/supertypo/simply-kaspa-indexer",
+	"category": "Indexers",
+	"features": ["reviewed", "rust"]
+},
+{
+	"name": "Simply Kaspa UTXO Exporter",
+	"description": "Tool that exports Kaspa UTXO set data (top scripts/rich list and address distribution) by reading Rusty-Kaspad directory in read-only mode.",
+	"link": "https://github.com/supertypo/simply-kaspa-utxo-exporter",
+	"category": "Utilities",
+	"features": ["reviewed", "rust"]
+},
+{
+	"name": "Kaspa REST API",
+	"description": "REST API server for Kaspa, enabling developers to interact with Kaspa nodes and build blockchain applications using standard HTTP methods.",
+	"link": "https://api.kaspa.org/docs",
+	"category": "APIs",
+	"features": ["reviewed", "api"]
+},
+{
+	"name": "Kaspa.com API",
+	"description": "KaspaCom API providing real-time KRC20 token, KRC721 NFT, and KNS domain data, including trade statistics, floor prices, orders, recent and hot mints, collection details, and token filtering.",
+	"link": "https://api.kaspa.com/api-docs",
+	"category": "APIs",
+	"features": ["reviewed", "api"]
+},
+{
+	"name": "KNS API",
+	"description": "Kaspa Name Service (KNS) API for asset queries, domain resolution and availability, profile data, and primary name management. Supports mainnet and testnet-10 with URL-encoded domains.",
+	"link": "https://apidoc.knsdomains.org/mainnet/",
+	"category": "APIs",
+	"features": ["reviewed", "api"]
+},
+{
+	"name": "Crypto APIs",
+	"description": "Multi-chain infrastructure with Kaspa mainnet APIs for balances, transaction history, block data, fee estimation, non-custodial transaction preparation, payment webhooks, and AML risk screening.",
+	"link": "https://cryptoapis.io/chains/kaspa",
+	"category": "APIs",
+	"features": ["api"]
+},
+{
+	"name": "NOWNodes",
+	"description": "Blockchain developer APIs offering access to over 100 blockchain RPC nodes and explorers, including Kaspa, Bitcoin, and Ethereum, with shared and dedicated nodes, WebSockets, and testnet access.",
+	"link": "https://nownodes.io",
+	"category": "APIs",
+	"features": ["reviewed", "api"]
+},
+{
+	"name": "Kaspa REST Proxy",
+	"description": "REST proxy for Kaspad that exposes most Rusty Kaspa wRPC operations via HTTP endpoints, enabling developers to interact with nodes without using WebSocket RPC.",
+	"link": "https://github.com/supertypo/kaspa-rest-proxy",
+	"category": "APIs",
+	"features": ["reviewed", "python"]
+},
+{
+	"name": "Threshold",
+	"description": "Kaspa prediction market platform with a real-time cryptocurrency price oracle, aggregated market data, on-chain price proofs, KRC20 outcome tokens, LMSR automated market making, and REST APIs. Supports testnet-10.",
+	"link": "https://github.com/edenbd1/oracle-kaspa",
+	"category": "dApps",
+	"features": ["typescript"]
 },
 {
 	"name": "Ghostlink",
 	"description": "A Kaspa wallet authentication SDK for integrating wallet-based login into dApps, featuring TypeScript packages, Vue and React components, and backend session verification with SQLite or PostgreSQL.",
 	"link": "https://www.ghostlinksdk.com",
-	"features": ["typescript"]
+	"category": "SDKs",
+	"features": ["typescript", "authentication", "sdk"]
 },
 {
 	"name": "GhostID",
-	"description": "An open-source identity SDK for browser-based applications, featuring encrypted local identity storage, Kaspa address management, cryptographic message signing, and customizable authentication interfaces.",
+	"description": "Open-source identity SDK for browser apps with encrypted local identity storage, Kaspa address management, cryptographic message signing, and customizable authentication interfaces.",
 	"link": "https://www.ghostid.dev",
+	"category": "SDKs",
+	"features": ["typescript", "authentication", "sdk"]
+},
+{
+	"name": "Kaspeak SDK",
+	"description": "SDK for building decentralized applications on Kaspa, simplifying message handling, cryptography, and transaction management so developers can focus on application logic.",
+	"link": "https://github.com/kaspeak/kaspeak-sdk",
+	"category": "SDKs",
+	"features": ["reviewed", "javascript", "typescript", "sdk"]
+},
+{
+	"name": "SwiftyKaspa",
+	"description": "Pure-Swift Kaspa SDK for iOS 16+ and macOS 13+, with wallet core, v0/v1 transactions, full script engine, Toccata covenants, and HD wallets. No Rust, WASM, or C FFI required.",
+	"link": "https://github.com/pichukov/swifty-kaspa",
+	"category": "SDKs",
+	"features": ["reviewed", "swift", "sdk"]
+},
+{
+	"name": "Cadenza SDK",
+	"description": "Kaspa L1 AI-agent payment SDK with AP2 mandates, signature verification, on-chain authorization proofs, streaming micropayments, and modular protocol adapters. Native KAS settlement on testnet-10.",
+	"link": "https://github.com/CadenzaLabs-io/cadenza-poc",
+	"category": "SDKs",
+	"features": ["typescript", "sdk"]
+},
+{
+	"name": "Kaspa Simple Wallet",
+	"description": "A secure, production-safe JavaScript SDK for generating watch-only Kaspa addresses from extended public keys (KPUB/XPUB/TPUB). Supports major wallet formats, and Legacy KDX.",
+	"link": "https://www.npmjs.com/package/kaspa-simple-wallet",
+	"category": "SDKs",
+	"features": ["reviewed", "javascript", "wallet", "sdk"]
+},
+{
+	"name": "Kaspa Covenant Game Kit",
+	"description": "SDK modules for building 1v1 games on Kaspa using SilverScript covenants, with player-funded non-custodial escrow, wallet signing, on-chain settlement, pluggable adapters, and proof generation.",
+	"link": "https://github.com/w00c00/kaspa-covenant-game-kit",
+	"category": "SDKs",
+	"features": ["reviewed", "javascript", "games", "sdk"]
+},
+{
+	"name": "Kaspa WASM JS Wrapper",
+	"description": "Browser based JavaScript Wrapper with interactive demos showcasing the Kaspa WASM SDK.",
+	"link": "https://github.com/peavey2787/minKasWasm",
+	"category": "SDKs",
+	"features": ["reviewed", "rust", "sdk"]
+},
+{
+	"name": "KBeam Auth Gateway",
+	"description": "Self-hosted KBeam wallet authentication server with QR and same-device login, Schnorr signature verification, session management, and nginx reverse-proxy support for passwordless Kaspa login.",
+	"link": "https://github.com/philipposz/kbeam-auth-gateway",
+	"category": "Authentication",
+	"features": ["python", "authentication"]
+},
+{
+	"name": "KasMail",
+	"description": "Kaspa wallet-based email and messaging platform with real-time inbox synchronization, external email integration, attachments, custom domains, optional on-chain delivery proofs, and KAS rewards for miners.",
+	"link": "https://github.com/KaspaSphereDAO/Kasmail",
+	"category": "dApps",
 	"features": ["typescript"]
 },
 {
 	"name": "Kasway",
 	"description": "The world’s first decentralized, open-source point-of-sale solution built on Kaspa, enabling instant, secure, non-custodial payments for merchants and users.",
 	"link": "https://github.com/Kasway-Tech/pos",
-	"features": ["reviewed", "dart", "development", "solutions"]
+	"category": "Payments",
+	"features": ["reviewed", "dart", "payments"]
 },
 {
-	"name": "Kaspa REST API",
-	"description": "The REST-API server for the Kaspa network, providing an HTTP interface to interact with Kaspa nodes. It allows developers to build applications that communicate with the Kaspa blockchain using standard HTTP methods.",
-	"link": "https://api.kaspa.org/docs",
-	"features": ["reviewed"]
-},
-{
-	"name": "Kaspa.com API",
-	"description": "API for the KaspaCom platform, providing real-time data on KRC20 tokens, KRC721 NFTs, and KNS domains. Includes endpoints for trade statistics, floor prices, fulfilled orders, hot mints, open orders, recent mints, collection details, token filtering, and more.",
-	"link": "https://api.kaspa.com/api-docs",
-	"features": ["reviewed"]
-},
-{
-	"name": "KNS API",
-	"description": "API documentation for Kaspa Name Service (KNS), providing endpoints for querying assets by owner, asset details, domain resolution to addresses (case-insensitive), domain availability checks, profile data (website, avatar, bio, socials), and primary name management by owner address or setting for users. Supports mainnet and testnet (TN10) with URL-encoded domains required for accurate queries.",
-	"link": "https://apidoc.knsdomains.org/mainnet/",
-	"features": ["reviewed"]
-},
-{
-	"name": "Crypto APIs",
-	"description": "A multi-chain blockchain infrastructure platform offering Kaspa mainnet APIs for address balances, transaction history, block data, fee estimation, non-custodial transaction preparation, payment confirmation webhooks, and AML risk screening.",
-	"link": "https://cryptoapis.io/chains/kaspa",
-	"features": ["development"]
-},
-{
-	"name": "WASM32 SDK",
-	"description": "WASM bindings for Rusty Kaspa, enabling Rust code integration in JavaScript and TypeScript environments. Ideal for developers building Kaspa applications with web compatibility and high performance.",
-	"link": "https://kaspa.aspectron.org/docs/index.html",
-	"features": ["reviewed", "rust", "javascript", "typescript"]
-},
-{
-	"name": "Simply Kaspa Indexer",
-	"description": "A Rust-based PostgreSQL indexer for Kaspa, optimized for concurrency and compatibility with kaspa-rest-server. Ideal for developers needing efficient blockchain data indexing.",
-	"link": "https://hub.docker.com/r/supertypo/simply-kaspa-indexer",
-	"features": ["reviewed", "rust"]
-},
-{
-	"name": "x4kas",
-	"description": "A Bloomberg Terminal-inspired all-in-one Kaspa desktop app (GUI + CLI) for local monitoring and analysis of the network. Features live BlockDAG visualizer, dashboard analytics (supply, mining, markets, mempool), explorer, address indexing with history and clustering, query builder, watchlists with alerts, RPC console, and data export.",
-	"link": "https://github.com/smartgoo/x4kas",
-	"features": ["reviewed", "rust"]
-},
-{
-	"name": "SwiftyKaspa",
-	"description": "Pure-Swift Kaspa SDK for iOS 16+ and macOS 13+. Native implementation of wallet core, transactions (v0/v1), full script engine with Toccata covenants, HD wallets, and more - no Rust, WASM, or C FFI required.",
-	"link": "https://github.com/pichukov/swifty-kaspa",
-	"features": ["reviewed", "swift"]
-},
-{
-	"name": "KBeam Auth Gateway",
-	"description": "Standalone, self-hostable server for KBeam wallet-based authentication. Provides QR code and same-device login flows, Schnorr signature verification, session management, and nginx reverse-proxy support for passwordless website authentication on Kaspa.",
-	"link": "https://github.com/philipposz/kbeam-auth-gateway",
-	"features": ["reviewed", "python"]
-},
-{
-	"name": "Kaspa Covenant Game Kit",
-	"description": "SDK-style modules for building 1v1 games on Kaspa using SilverScript covenants. Features player-funded non-custodial escrow, wallet signing, on-chain settlement, pluggable adapters, and proof generation.",
-	"link": "https://github.com/w00c00/kaspa-covenant-game-kit",
-	"features": ["reviewed", "javascript"]
-},
-{
-	"name": "Kaspium",
-	"description": "Lightweight and fast mobile wallet for Kaspa, supporting 12/24-word seed phrases, ideal for daily users making payments.",
-	"link": "https://kaspium.io",
-	"features": ["reviewed", "dart"]
-},
-{
-	"name": "Atomik Wallet",
-	"description": "A cross-platform wallet from Kasway designed for easy and secure payments on the Kaspa network, focused on simplicity for all users.",
-	"link": "https://github.com/Atomik-Global/atomik-wallet",
-	"features": ["reviewed", "javascript", "vue"]
-},
-{
-	"name": "Kaspa Simple Wallet",
-	"description": "A secure, production-safe JavaScript SDK for generating watch-only Kaspa addresses from extended public keys (KPUB/XPUB/TPUB). Supports major wallet formats, and Legacy KDX.",
-	"link": "https://www.npmjs.com/package/kaspa-simple-wallet",
-	"features": ["reviewed", "javascript"]
-},
-{
-	"name": "KasPaper",
-	"description": "A lightweight Go-based tool for generating secure Kaspa paper wallets. It provides a simple way to create offline storage for Kaspa assets by generating seed phrases and printable wallet files. Users can customize the wallet's appearance by editing the template.html file before compilation.",
-	"link": "https://github.com/svarogg/kaspaper",
-	"features": ["reviewed", "go"]
-},
-{
-	"name": "Kaspa-ng",
-	"description": "A desktop application for running a Kaspa p2p node, wallet, and BlockDAG visualizer. Written in Rust, it offers a high-performance interface for managing transactions and exploring the Kaspa network. Suited for developers and enthusiasts seeking a comprehensive tool for decentralized operations, with support for solo mining via a stratum bridge.",
-	"link": "https://github.com/aspectron/kaspa-ng",
-	"features": ["reviewed", "rust"]
-},
-{
-	"name": "Kdapp",
-	"description": "A Rust-based framework for building high-frequency, interactive decentralized applications (k-dApps) on Kaspa's BlockDAG. It supports time-sensitive 'Episodes' like tic-tac-toe, leveraging Kaspa's 10 blocks-per-second capability. Designed for rapid development, it avoids state persistence for simplicity and includes rollback handling for reorgs.",
-	"link": "https://github.com/michaelsutton/kdapp",
-	"features": ["reviewed", "rust"]
-},
-{
-	"name": "NOWNodes",
-	"description": "NOWNodes provides affordable blockchain developer APIs, offering access to over 100 blockchain RPC nodes and block explorers, including Kaspa, Ethereum, Bitcoin, and more. It supports shared and dedicated nodes, WebSocket connections, and testnet access, making it ideal for developers building on multiple blockchain networks, including Kaspa.",
-	"link": "https://nownodes.io",
-	"features": ["reviewed"]
+	"name": "KasPay",
+	"description": "Non-custodial Kaspa payment gateway with QR payment links, real-time UTXO verification, embeddable buttons, merchant analytics, CSV export, receipts, signed webhooks, and a REST API.",
+	"link": "https://github.com/PugarHuda/kaspay",
+	"category": "Payments",
+	"features": ["typescript", "payments"]
 },
 {
 	"name": "KaspaWoo",
-	"description": "A WordPress plugin that integrates Kaspa (KAS) cryptocurrency payments into WooCommerce stores. Non-custodial using KPUB watch-only wallets, generates unique addresses per order, automatic real-time payment detection via Kaspa API, live exchange rates from CoinGecko, QR code support, and automatic order completion.",
+	"description": "Non-custodial Kaspa plugin for WooCommerce with KPUB watch-only wallets, unique order addresses, real-time payment detection, CoinGecko exchange rates, QR codes, and automatic order completion.",
 	"link": "https://kaspawoo.com",
-	"features": ["reviewed", "php"]
+	"category": "E-Commerce",
+	"features": ["reviewed", "php", "payments"]
 },
 {
 	"name": "KaspaPay",
-	"description": "WooCommerce Kaspa Gateway plugin enabling direct, zero-fee KAS payments in WordPress stores. Non-custodial using kpub only, unique per-order addresses via BIP-44, and UTXO verification via public Kaspa REST API.",
+	"description": "WooCommerce gateway for direct, zero-fee KAS payments using non-custodial KPUB wallets, unique BIP-44 order addresses, and UTXO verification via the public Kaspa REST API.",
 	"link": "https://github.com/hapince-code/kaspa-woocommerce-gateway",
-	"features": ["reviewed", "php"]
-},
-{
-	"name": "KasPush",
-	"description": "A simple HTML and JavaScript tool for tracking Kaspa wallet balances with real-time push notifications via Pushcut on iOS. Features multiple wallet support, USD value tooltips, and a clean, offline-capable design. Open-source and plug-and-play for easy setup.",
-	"link": "https://github.com/kas-builder/KasPush_",
-	"features": ["reviewed", "javascript"]
+	"category": "E-Commerce",
+	"features": ["reviewed", "php", "payments"]
 },
 {
 	"name": "Kaspa Register",
-	"description": "An NFC Point of Sale web app built with Flask, enabling Kaspa payment request URIs to be written to NTAG21x NFC tags using PN532 (Raspberry Pi) or ACR1252 readers. Features a Bootstrap UI for entering AUD amounts, converting to KAS via Coingecko rates, and writing URIs to tags with optional verification.",
+	"description": "Flask NFC point-of-sale app for writing Kaspa payment request URIs to NTAG21x tags via PN532 or ACR1252 readers, with AUD-to-KAS conversion using CoinGecko rates and optional verification.",
 	"link": "https://github.com/laudena/kaspa_register",
-	"features": ["reviewed", "python"]
-},
-{
-  "name": "NFC Mobile Demo Reader",
-  "description": "Flutter NFC demo application that reads NFC cards and NDEF-compatible tags, automatically launches via a custom URL scheme, and displays scanned URL data directly on screen.",
-  "link": "https://github.com/laudena/nfc-mobile-demo-reader",
-  "features": ["reviewed", "dart"]
-},
-{
-	"name": "Kaspeak SDK",
-	"description": "An SDK for developing decentralized applications on the Kaspa network. It simplifies low-level tasks like message handling, cryptography, and transaction management, allowing developers to focus on application logic.",
-	"link": "https://github.com/kaspeak/kaspeak-sdk",
-	"features": ["reviewed", "javascript", "typescript"]
-},
-{
-	"name": "Kaspian",
-	"description": "A self-custodial Kaspa wallet with integrated merchant tools, built using JavaScript (Bun) and Rust (via WebAssembly). It supports wallet creation, transaction management, and merchant payment integrations, making it ideal for developers building user-facing applications or e-commerce solutions on the Kaspa network.",
-	"link": "https://github.com/KaffinPX/Kaspian",
-	"features": ["reviewed", "typescript"]
-},
-{
-	"name": "Graph Inspector",
-	"description": "A real-time visualization tool for the Kaspa BlockDAG, built with Go and JavaScript (Node.js). It includes database and API components for analyzing the network's block structure, making it valuable for developers studying Kaspa's DAG-based architecture or building analytical tools for network insights.",
-	"link": "https://github.com/kaspa-live/kaspa-graph-inspector",
-	"features": ["reviewed", "typescript", "go"]
-},
-{
-	"name": "BLanim",
-	"description": "BLanim is a Python library that extends the Manim package to provide tools for creating animations of blockchain and blockDAG concepts. It is being utilized in creating educational content related to Kaspa, helping to visualize its BlockDAG architecture.",
-	"link": "https://github.com/ShaiW/blanim",
-	"features": ["reviewed", "python"]
-},
-{
-	"name": "KaspaCom Wallet",
-	"description": "An open-source web wallet for the Kaspa network, built with JavaScript and TypeScript, supporting both Layer 1 and Layer 2 transactions. It offers a secure and user-friendly interface for managing KAS assets, sending and receiving funds, and integrating with decentralized applications (dApps).",
-	"link": "https://github.com/KASPACOM/kaspacom-web-wallet",
-	"features": ["reviewed", "javascript"]
-},
-{
-	"name": "KasOS",
-	"description": "Web3-enabled desktop operating system that runs entirely in your browser. Features a modern desktop interface, Kaspa integration via built-in wallet, file explorer, app store, and tools for building custom dApps.",
-	"link": "https://github.com/deokman420/KasOS",
-	"features": ["reviewed", "javascript"]
-},
-{
-	"name": "Kasmage",
-	"description": "A whimsical, lightweight frog-wizard themed CLI for monitoring Kaspa ($KAS) transactions with live alerts, history, and receipts. Supports real-time transaction streaming, threshold alerts, direction filtering, and TXT/JSON receipt generation.",
-	"link": "https://github.com/ethanvillalobos8/kasmage",
-	"features": ["reviewed", "python"]
-},
-{
-	"name": "Kaspa REST Proxy",
-	"description": "A REST to Kaspad wRPC Proxy that mirrors most Rusty Kaspa wRPC operations via HTTP REST endpoints. Simplifies developer integration with Kaspad nodes by allowing standard REST calls instead of WebSocket RPC.",
-	"link": "https://github.com/supertypo/kaspa-rest-proxy",
-	"features": ["reviewed", "python"]
-},
-{
-	"name": "Simply Kaspa UTXO Exporter",
-	"description": "Tool that exports Kaspa UTXO set data (top scripts/rich list and address distribution) by reading Rusty-Kaspad directory in read-only mode.",
-	"link": "https://github.com/supertypo/simply-kaspa-utxo-exporter",
-	"features": ["reviewed", "rust"]
-},
-{
-	"name": "Kaspa Kinesis",
-	"description": "A serverless multiplayer engine using the Kaspa for verifiable randomness and as a global relay, enabling real-time CGNAT-to-CGNAT connectivity, fair gameplay, full auditability, and zero infrastructure or centralized servers.",
-	"link": "https://github.com/peavey2787/KaspaKinesis",
-	"features": ["reviewed", "javascript", "typescript"]
-},
-{
-	"name": "KANet",
-	"description": "Kaspa Agent Network (KANet) - a local, self-hosted system for running autonomous AI agents as on-chain participants on Kaspa.",
-	"link": "https://github.com/Unio996/KANet",
-	"features": ["reviewed", "javascript"]
-},
-{
-	"name": "ChainVsDag",
-	"description": "An embeddable 3D visualization comparing Kaspa’s BlockDAG with traditional blockchains, featuring real-time animations, glass-morphism design, and customizable themes to illustrate Kaspa’s performance and scalability.",
-	"link": "https://chainvsdag.com",
-	"features": ["reviewed"]
-},
-{
-	"name": "Kaspa WASM JS Wrapper",
-	"description": "Browser based JavaScript Wrapper with interactive demos showcasing the Kaspa WASM SDK.",
-	"link": "https://github.com/peavey2787/minKasWasm",
-	"features": ["reviewed", "rust"]
-},
-{
-	"name": "OpenSilver",
-	"description": "Standard library of covenant patterns for Kaspa SilverScript. 22 patterns across core / KRC-20 / ZK-aware, runtime-verified through kaspa-txscript.",
-	"link": "https://github.com/trillskillz/OpenSilver",
-	"features": ["reviewed", "rust", "typescript"]
-},
-{
-	"name": "KasGraph",
-	"description": "A subgraph-style indexing protocol with GraphQL, MCP, and streaming, redesigned around Kaspa's UTXO model, KIP-20 Covenant IDs, native KRC-20 / KRC-721, and the agent era.",
-	"link": "https://github.com/trillskillz/KasGraph",
-	"features": ["reviewed", "rust", "typescript"]
+	"category": "Payments",
+	"features": ["reviewed", "python", "payments"]
 },
 {
 	"name": "KasFlow",
 	"description": "Open-source payment toolkit that makes accepting and sending Kaspa payments as easy as scanning a QR code. No seed phrases, no complicated wallet files.",
 	"link": "https://github.com/Kas-Flow/kasflow",
-	"features": ["reviewed", "typescript"]
+	"category": "Payments",
+	"features": ["typescript", "payments"]
 },
 {
-	"name": "KasGate",
-	"description": "Payment infrastructure for Web3 merchants. One API, non-custodial, signed webhooks, full dashboard. Stripe of Kaspa.",
-	"link": "https://github.com/dmustapha/kasgate",
-	"features": ["reviewed", "typescript"]
+	"name": "Kaspa Donations",
+	"description": "Open-source Chromium browser extension for direct KAS donations, featuring automatic detection of wallet addresses from website metadata, QR code generation, and custom donation messages.",
+	"link": "https://github.com/classicxbt/kaspa-donations-extension-chrome",
+	"category": "Payments",
+	"features": ["javascript", "payments"]
 },
 {
 	"name": "KAS-FLASH",
 	"description": "World's first true micropayment streaming platform that enables real-time, per-second payments for content consumption.",
 	"link": "https://github.com/Shreyas578/KasFlash",
-	"features": ["reviewed", "typescript"]
+	"category": "Payments",
+	"features": ["typescript", "payments"]
 },
 {
 	"name": "StreamKAS",
-	"description": "A real-time payment streaming platform built on Kaspa. It replaces traditional lump-sum transfers with continuous, per-second money flows - unlocking use cases that existing payment infrastructure cannot support.",
+	"description": "Real-time payment streaming platform on Kaspa, replacing traditional lump-sum transfers with continuous, per-second money flows.",
 	"link": "https://github.com/himanshu-sugha/StreamKAS",
-	"features": ["reviewed", "typescript"]
-},
-{
-	"name": "KaspaSwarm",
-	"description": "Real-time coordination of autonomous AI agents. Each agent decision, bid, and coordination signal is an on-chain transaction, showcasing Kaspa's millisecond block times that enable multi-agent systems impossible on traditional blockchains.",
-	"link": "https://github.com/Nihal-Pandey-2302/kaspaswarm",
-	"features": ["reviewed", "python", "javascript"]
-},
-{
-	"name": "Kaspino Lotto",
-	"description": "A rapid-draw lottery system built natively on the Kaspa blockchain. Lottery rounds complete in under two minutes and winners are selected instantly using verifiable on-chain randomness derived from Kaspa block hashes.",
-	"link": "https://github.com/theyuvan/Kaspa",
-	"features": ["reviewed", "typescript"]
-},
-{
-	"name": "Kaspa Ride-hailing",
-	"description": "An open-source alternative for transportation apps such as UBER, BOLT, etc. Uses the Kaspa network for payments, and several other features.",
-	"link": "https://github.com/ckontz01/Kaspa-transportations-kaspathon",
-	"features": ["reviewed", "php"]
-},
-{
-	"name": "Sifra",
-	"description": "The Encrypted Ledger of Human Thought. A decentralized 'Pay-Per-Insight' publishing protocol powered by Kaspa.",
-	"link": "https://github.com/SifraDev/Sifra",
-	"features": ["reviewed", "typescript"]
-},
-{
-	"name": "KasTime",
-	"description": "A trustless timestamping protocol for Kaspa. Drop a file, get a compact proof (.kts) anchoring your document's hash to a specific Kaspa block, confirmed in under a second.",
-	"link": "https://github.com/3lemenoP/kasTime",
-	"features": ["reviewed", "rust"]
-},
-{
-	"name": "K-SYNCHRONY",
-	"description": "A revolutionary IoT security platform that uses Kaspa's ultra-fast blockchain to create immutable, tamper-proof records of IoT device events.",
-	"link": "https://github.com/Aaditya1273/K-SYNCHRONY",
-	"features": ["reviewed", "typescript"]
-},
-{
-	"name": "Kaspa Live Auction Engine",
-	"description": "Real-time auctions powered by the Kaspa blockchain. Lightning-fast bids that confirm in milliseconds.",
-	"link": "https://github.com/muhmingreat/kaspa_auction",
-	"features": ["reviewed", "typescript"]
-},
-{
-	"name": "KasSplit",
-	"description": "Instant social payment splitting on Kaspa. Create groups, add shared expenses, and settle debts in under one second with real on-chain transactions.",
-	"link": "https://github.com/Ganesh0690/kasSplit",
-	"features": ["reviewed", "javascript"]
-},
-{
-	"name": "IncomeRail",
-	"description": "Trustless income streaming with tradeable positions on Kaspa.",
-	"link": "https://github.com/Leihyn/Income-Rail",
-	"features": ["reviewed", "typescript"]
+	"category": "Payments",
+	"features": ["typescript", "payments"]
 },
 {
 	"name": "KasPay",
 	"description": "A complete payment gateway that lets merchants accept Kaspa (KAS) payments. Merchants create payment links, share them with customers, and receive KAS directly to their wallet.",
 	"link": "https://github.com/PugarHuda/kaspay",
-	"features": ["reviewed", "typescript"]
+	"category": "Payments",
+	"features": ["typescript", "payments"]
+},
+{
+	"name": "CadPay",
+	"description": "Kaspa payment and subscription management platform with savings pots, biometric authentication, KasWare integration, merchant dashboards, revenue analytics, transaction receipts, and developer API keys. Supports testnet-10.",
+	"link": "https://github.com/SamuelOluwayomi/CadPay-Kaspathon",
+	"category": "Payments",
+	"features": ["typescript", "payments"]
+},
+{
+	"name": "KaspaPay",
+	"description": "Kaspa payment platform with individual and batch transfers, shareable payment links, transaction history, automatic payment verification, Firebase authentication, and KasWare wallet integration on testnet.",
+	"link": "https://github.com/Spydiecy/KaspaPay",
+	"category": "Payments",
+	"features": ["typescript", "payments"]
+},
+{
+	"name": "KaspaConcert",
+	"description": "Non-custodial live-stream tipping platform enabling direct KAS micropayments from viewers to creators, with KasWare integration, real-time WebSocket notifications, live tipping feeds, and transaction confirmation tracking.",
+	"link": "https://github.com/adamstosho/KaspaConcert",
+	"category": "Payments",
+	"features": ["typescript", "javascript", "payments"]
+},
+{
+	"name": "Kaspa E-Commerce",
+	"description": "Experimental e-commerce dApp demonstrating Kaspa payments through KasWare, with testnet checkout, real-time wallet interaction, simulated refund workflows, and millisecond-level wallet response measurements.",
+	"link": "https://github.com/Outlier1217/kaspa-hackathon-ecommerce-dapp",
+	"category": "E-Commerce",
+	"features": ["javascript", "payments"]
+},
+{
+	"name": "Kaspa Kinesis",
+	"description": "Serverless multiplayer engine using Kaspa for verifiable randomness and global relay, enabling real-time CGNAT-to-CGNAT connectivity, fair gameplay, and auditability without centralized servers.",
+	"link": "https://github.com/peavey2787/KaspaKinesis",
+	"category": "Gaming",
+	"features": ["reviewed", "javascript", "typescript", "games"]
 },
 {
 	"name": "KaspaClash",
 	"description": "A real-time blockchain-powered fighting game showcasing Kaspa's lightning-fast block times through competitive PvP combat, live betting, and on-chain matchmaking.",
 	"link": "https://github.com/zaikaman/KaspaClash",
-	"features": ["reviewed", "typescript"]
+	"category": "Gaming",
+	"features": ["typescript", "games"]
+},
+{
+	"name": "Kaspa Pong",
+	"description": "Kaspa-themed browser arcade game built with JavaScript and HTML5 Canvas, featuring Pong-style gameplay, configurable levels, and lightweight static deployment without a dedicated backend.",
+	"link": "https://github.com/12stringcara/KaspaPong",
+	"category": "Gaming",
+	"features": ["javascript", "games"]
+},
+{
+	"name": "KaspaVault",
+	"description": "Self-custodial Android wallet using Rust and SilverScript covenants, with spending limits, delayed withdrawals, emergency multisig transfers, guardians, inheritance, biometrics, and live monitoring.",
+	"link": "https://github.com/kaspahttp402/kaspa-vault",
+	"category": "Wallets",
+	"features": ["rust", "java", "javascript", "wallet"]
+},
+{
+	"name": "Kaspium",
+	"description": "Lightweight and fast mobile wallet for Kaspa, supporting 12/24-word seed phrases, ideal for daily users making payments.",
+	"link": "https://kaspium.io",
+	"category": "Wallets",
+	"features": ["reviewed", "dart", "wallet"]
+},
+{
+	"name": "Atomik Wallet",
+	"description": "A cross-platform wallet from Kasway designed for easy and secure payments on the Kaspa network, focused on simplicity for all users.",
+	"link": "https://github.com/Atomik-Global/atomik-wallet",
+	"category": "Wallets",
+	"features": ["reviewed", "javascript", "vue", "wallet"]
+},
+{
+	"name": "KasPaper",
+	"description": "Lightweight Go tool for generating Kaspa paper wallets with offline seed phrase generation, printable wallet files, and customizable HTML templates.",
+	"link": "https://github.com/svarogg/kaspaper",
+	"category": "Wallets",
+	"features": ["reviewed", "go", "wallet"]
+},
+{
+	"name": "Kaspa-ng",
+	"description": "Rust-based desktop app combining a Kaspa P2P node, wallet, and BlockDAG visualizer, with transaction management, network exploration, and solo mining via a stratum bridge.",
+	"link": "https://github.com/aspectron/kaspa-ng",
+	"category": "Wallets",
+	"features": ["reviewed", "rust", "wallet"]
+},
+{
+	"name": "Kaspian",
+	"description": "Self-custodial Kaspa wallet with integrated merchant tools, built with Bun and Rust via WebAssembly. Supports wallet creation, transaction management, and merchant payment integrations.",
+	"link": "https://github.com/KaffinPX/Kaspian",
+	"category": "Wallets",
+	"features": ["reviewed", "typescript", "wallet"]
+},
+{
+	"name": "KaspaCom Wallet",
+	"description": "Open-source Kaspa web wallet built with JavaScript and TypeScript, supporting Layer 1 and Layer 2 transactions, KAS asset management, fund transfers, and dApp integration.",
+	"link": "https://github.com/KASPACOM/kaspacom-web-wallet",
+	"category": "Wallets",
+	"features": ["reviewed", "javascript", "wallet"]
+},
+{
+	"name": "Ko-sign",
+	"description": "Non-custodial multisig wallet using Kaspa L1 SilverScript covenants, with shared treasuries, M-of-N approvals, on-chain proposals, browser signing, and direct node access. Supports testnet-10.",
+	"link": "https://github.com/ko-sign/kosign",
+	"category": "Wallets",
+	"features": ["typescript", "rust", "wallet"]
+},
+{
+	"name": "Kas Will",
+	"description": "Local-first desktop wallet for KAS and KCC20 inheritance via SilverScript covenants, with inactivity periods, percentage-based distributions, check-ins, recovery, encrypted wallets, and plan imports.",
+	"link": "https://github.com/w00c00/kas-will",
+	"category": "Wallets",
+	"features": ["rust", "javascript", "wallet"]
 },
 {
 	"name": "NoXu Wallet",
 	"description": "A non-custodial crypto wallet for the Kaspa blockchain. Browser extension (Chrome + Firefox) and mobile app (iOS + Android) from a single TypeScript monorepo.",
 	"link": "https://github.com/CkodSa/NoXu-Wallet",
-	"features": ["reviewed", "typescript"]
+	"category": "Wallets",
+	"features": ["typescript", "wallet"]
+},
+{
+	"name": "KasSigner",
+	"description": "Air-gapped Kaspa hardware signer and seed manager for ESP32 devices, written entirely in Rust, with offline transaction signing, multisig, BIP39 passphrases, SeedQR, encrypted backups, and steganographic seed storage.",
+	"link": "https://github.com/InKasWeRust/KasSigner",
+	"category": "Wallets",
+	"features": ["rust", "wallet"]
+},
+{
+	"name": "Kaspium",
+	"description": "Open-source, non-custodial mobile wallet for Kaspa, built with Dart and Flutter for Android and iOS, supporting seed phrase recovery, balance monitoring, and KAS transactions.",
+	"link": "https://github.com/azbuky/kaspium_wallet",
+	"category": "Wallets",
+	"features": ["dart", "wallet"]
+},
+{
+	"name": "KasWare Wallet",
+	"description": "Open-source Kaspa browser extension wallet for Chrome and Firefox, powered by the Kaspa WASM SDK, with hierarchical deterministic wallets, transaction signing, asset management, and dApp integration.",
+	"link": "https://github.com/kasware-wallet/extension",
+	"category": "Wallets",
+	"features": ["typescript", "wallet"]
+},
+{
+	"name": "Kaspire",
+	"description": "Self-custodial Kaspa wallet for Android, Windows, and browsers, with KAS, KRC20, KRC721, KNS and KCC20 asset support, BIP39 passphrases, WalletConnect v2, encrypted backups, and hardware-backed key protection on Android.",
+	"link": "https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet",
+	"category": "Wallets",
+	"features": ["rust", "dart", "kotlin", "wallet"]
+},
+{
+	"name": "kUSDT Wallet",
+	"description": "Open-source browser extension wallet for managing KAS and kUSDT, a Kaspa L1 covenant-based stablecoin bridged from Ethereum and BNB Chain, with Rust-powered transaction builders and KasPool integration.",
+	"link": "https://github.com/kaspador/kusdt-open/tree/main/wallet/extension",
+	"category": "Wallets",
+	"features": ["typescript", "rust", "wallet"]
+},
+{
+	"name": "Kaspa Kinetic",
+	"description": "Native self-custodial Android wallet for Kaspa with graphical L1 covenant tools, HD wallets, watch-only cold storage, biometric authentication, UTXO management, a block explorer, live BlockDAG visualization, and portfolio analytics.",
+	"link": "https://github.com/KaspaKinetic/Kaspa-Kinetic",
+	"category": "Wallets",
+	"features": ["kotlin", "wallet"]
+},
+{
+	"name": "Kasperia",
+	"description": "Open-source Kaspa browser extension wallet with local key storage, multiple accounts, KRC20 asset management, Kaspa Layer 2 and Igra integration, ERC20 interactions, and a provider API for dApps.",
+	"link": "https://github.com/jeanku/kasperia-extension",
+	"category": "Wallets",
+	"features": ["typescript", "wallet"]
+},
+{
+	"name": "Rusty Kaspa Core Wallet",
+	"description": "Official cross-platform Rust wallet framework for Kaspa with native and WebAssembly support, HD key derivation, encrypted wallet storage, multi-account management, UTXO processing, transaction generation, and real-time notifications.",
+	"link": "https://github.com/kaspanet/rusty-kaspa/tree/master/wallet",
+	"category": "Wallets",
+	"features": ["rust", "wallet"]
+},
+{
+	"name": "Rusty Kaspa",
+	"description": "The official Rust implementation of the Kaspa full node and related libraries, supporting the BlockDAG protocol for high throughput, scalability, and rapid transaction confirmations.",
+	"link": "https://github.com/kaspanet/rusty-kaspa",
+	"category": "Nodes",
+	"features": ["reviewed", "rust"]
+},
+{
+	"name": "SatKas",
+	"description": "Non-custodial, bidirectional atomic swaps between Bitcoin (on-chain and Lightning) and Kaspa, with a graphical interface, Tor connectivity, external wallets, and automated refunds.",
+	"link": "https://github.com/LordStapy/satkas",
+	"category": "Trading",
+	"features": ["python"]
+},
+{
+	"name": "x4kas",
+	"description": "Kaspa desktop GUI and CLI with live BlockDAG visualization, network and market analytics, explorer, address history and clustering, query builder, watchlist alerts, RPC console, and data export.",
+	"link": "https://github.com/smartgoo/x4kas",
+	"category": "Analytics",
+	"features": ["reviewed", "rust"]
+},
+{
+	"name": "Kdapp",
+	"description": "Rust framework for high-frequency, interactive k-dApps on Kaspa's BlockDAG, supporting time-sensitive Episodes, 10 blocks per second, stateless development, and reorg rollback handling.",
+	"link": "https://github.com/michaelsutton/kdapp",
+	"category": "Frameworks",
+	"features": ["reviewed", "rust"]
+},
+{
+	"name": "KasPush",
+	"description": "Open-source HTML and JavaScript tool for tracking multiple Kaspa wallet balances, with real-time iOS Pushcut notifications, USD value tooltips, and an offline-capable design.",
+	"link": "https://github.com/kas-builder/KasPush_",
+	"category": "Analytics",
+	"features": ["reviewed", "javascript"]
+},
+{
+  "name": "NFC Mobile Demo Reader",
+  "description": "Flutter NFC demo application that reads NFC cards and NDEF-compatible tags, automatically launches via a custom URL scheme, and displays scanned URL data directly on screen.",
+  "link": "https://github.com/laudena/nfc-mobile-demo-reader",
+  "category": "Utilities",
+  "features": ["reviewed", "dart"]
+},
+{
+	"name": "Graph Inspector",
+	"description": "Real-time Kaspa BlockDAG visualization tool built with Go and Node.js, featuring database and API components for analyzing block structure and exploring Kaspa's DAG-based architecture.",
+	"link": "https://github.com/kaspa-live/kaspa-graph-inspector",
+	"category": "Visualization",
+	"features": ["reviewed", "typescript", "go"]
+},
+{
+	"name": "BLanim",
+	"description": "Python library extending Manim to create animations of blockchain and BlockDAG concepts, supporting educational content and visualizations of Kaspa's architecture.",
+	"link": "https://github.com/ShaiW/blanim",
+	"category": "Libraries",
+	"features": ["reviewed", "python"]
+},
+{
+	"name": "KasOS",
+	"description": "Web3-enabled desktop operating system running in the browser, with a modern desktop interface, built-in Kaspa wallet, file explorer, app store, and custom dApp development tools.",
+	"link": "https://github.com/deokman420/KasOS",
+	"category": "Utilities",
+	"features": ["reviewed", "javascript"]
+},
+{
+	"name": "Kasmage",
+	"description": "Lightweight frog-wizard-themed CLI for monitoring Kaspa transactions, with live transaction streaming, threshold alerts, history, direction filtering, and TXT/JSON receipt generation.",
+	"link": "https://github.com/ethanvillalobos8/kasmage",
+	"category": "Analytics",
+	"features": ["python"]
+},
+{
+	"name": "ChainVsDag",
+	"description": "Embeddable 3D visualization comparing Kaspa's BlockDAG with traditional blockchains, featuring real-time animations, glassmorphism, and customizable themes.",
+	"link": "https://chainvsdag.com",
+	"category": "Visualization",
+	"features": ["reviewed"]
+},
+{
+	"name": "KANet",
+	"description": "Kaspa Agent Network (KANet) - a local, self-hosted system for running autonomous AI agents as on-chain participants on Kaspa.",
+	"link": "https://github.com/Unio996/KANet",
+	"category": "AI Agents",
+	"features": ["javascript"]
+},
+{
+	"name": "OpenSilver",
+	"description": "Standard library of covenant patterns for Kaspa SilverScript. 22 patterns across core / KRC-20 / ZK-aware, runtime-verified through kaspa-txscript.",
+	"link": "https://github.com/trillskillz/OpenSilver",
+	"category": "Libraries",
+	"features": ["rust", "typescript"]
+},
+{
+	"name": "KasGraph",
+	"description": "A subgraph-style indexing protocol with GraphQL, MCP, and streaming, redesigned around Kaspa's UTXO model, KIP-20 Covenant IDs, native KRC-20 / KRC-721, and the agent era.",
+	"link": "https://github.com/trillskillz/KasGraph",
+	"category": "Indexers",
+	"features": ["rust", "typescript"]
+},
+{
+	"name": "KaspaSwarm",
+	"description": "Real-time coordination platform for autonomous AI agents, recording decisions, bids, and coordination signals as on-chain Kaspa transactions to enable fast multi-agent systems.",
+	"link": "https://github.com/Nihal-Pandey-2302/kaspaswarm",
+	"category": "AI Agents",
+	"features": ["python", "javascript"]
+},
+{
+	"name": "Kaspino Lotto",
+	"description": "Rapid-draw lottery system on Kaspa, with rounds under two minutes and instant winner selection using verifiable on-chain randomness derived from Kaspa block hashes.",
+	"link": "https://github.com/theyuvan/Kaspa",
+	"category": "Gaming",
+	"features": ["typescript"]
+},
+{
+	"name": "Kaspa Ride-hailing",
+	"description": "An open-source alternative for transportation apps such as UBER, BOLT, etc. Uses the Kaspa network for payments, and several other features.",
+	"link": "https://github.com/ckontz01/Kaspa-transportations-kaspathon",
+	"category": "Marketplaces",
+	"features": ["php"]
+},
+{
+	"name": "Sifra",
+	"description": "The Encrypted Ledger of Human Thought. A decentralized 'Pay-Per-Insight' publishing protocol powered by Kaspa.",
+	"link": "https://github.com/SifraDev/Sifra",
+	"category": "Publishing",
+	"features": ["typescript"]
+},
+{
+	"name": "KasTime",
+	"description": "A trustless timestamping protocol for Kaspa. Drop a file, get a compact proof (.kts) anchoring your document's hash to a specific Kaspa block, confirmed in under a second.",
+	"link": "https://github.com/3lemenoP/kasTime",
+	"category": "Utilities",
+	"features": ["rust"]
+},
+{
+	"name": "K-SYNCHRONY",
+	"description": "A revolutionary IoT security platform that uses Kaspa's ultra-fast blockchain to create immutable, tamper-proof records of IoT device events.",
+	"link": "https://github.com/Aaditya1273/K-SYNCHRONY",
+	"category": "Security",
+	"features": ["typescript"]
+},
+{
+	"name": "Kaspa Live Auction Engine",
+	"description": "Real-time auctions powered by the Kaspa blockchain. Lightning-fast bids that confirm in milliseconds.",
+	"link": "https://github.com/muhmingreat/kaspa_auction",
+	"category": "Marketplaces",
+	"features": ["typescript"]
+},
+{
+	"name": "IncomeRail",
+	"description": "Trustless income streaming with tradeable positions on Kaspa.",
+	"link": "https://github.com/Leihyn/Income-Rail",
+	"category": "DeFi",
+	"features": ["typescript"]
 },
 {
 	"name": "Kaspa402",
 	"description": "Pay-Per-Request APIs Powered by Kaspa - A starter kit that lets developers monetize APIs instantly with Kaspa using HTTP 402 Payment Required.",
 	"link": "https://github.com/cosmasken/kaspa402",
-	"features": ["reviewed", "typescript"]
-},
-{
-	"name": "SolCipher_Kaspa",
-	"description": "A web-based privacy layer that enables confidential transactions on Kaspa in 5-15 seconds-unlocking enterprise adoption without compromising Kaspa's legendary speed.",
-	"link": "https://github.com/mja2001/SolCipher_KASPA",
-	"features": ["reviewed"]
+	"category": "Payments",
+	"features": ["typescript"]
 },
 {
 	"name": "KaspaStream",
 	"description": "A real-time micro-task marketplace that lets anyone create small jobs instantly and broadcast them to workers - powered by AI parsing and Kaspa-based payments.",
 	"link": "https://github.com/Ashish-Patnaik/KaspaStream",
-	"features": ["reviewed", "typescript"]
+	"category": "Marketplaces",
+	"features": ["typescript"]
+},
+{
+	"name": "Kasnomo",
+	"description": "Kaspa binary options trading dApp with real-time Pyth price feeds, directional and price-target trading modes, KasWare integration, off-chain balance management, and KAS deposits and withdrawals.",
+	"link": "https://github.com/AmaanSayyad/Kasnomo",
+	"category": "Trading",
+	"features": ["typescript"]
+},
+{
+	"name": "SolCipher",
+	"description": "Experimental privacy solution for Kaspa's BlockDAG, exploring stealth addresses, transaction mixing, cryptographic amount obfuscation, client-side encryption, and transaction privacy analytics.",
+	"link": "https://github.com/mja2001/SolCipher_KASPA",
+	"category": "Privacy",
+	"features": ["javascript"]
+},
+{
+	"name": "Kaspa Gravity",
+	"description": "Real-time 3D Kaspa BlockDAG visualizer built with Three.js and Node.js, featuring interactive block exploration, multiple camera modes, address monitoring, transaction alerts, and direct wRPC node connectivity.",
+	"link": "https://github.com/kasperolabs/kaspagravity.com",
+	"category": "Visualization",
+	"features": ["javascript"]
+},
+{
+	"name": "DAGknight PV",
+	"description": "Interactive visualization of Kaspa's DAGKNIGHT consensus protocol, featuring live mainnet blocks, parallel and linear DAG views, conflict zones, block inspection, educational tutorials, and a 30 BPS simulation mode.",
+	"link": "https://github.com/RossKU/dagknight-pv",
+	"category": "Visualization",
+	"features": ["javascript"]
+},
+{
+	"name": "Kaspa P2P File Storage",
+	"description": "Experimental decentralized file storage system using Kaspa transaction payloads, with file chunking, AES-256-GCM encryption, metadata-based retrieval, resumable transfers, directory management, and mainnet and testnet support.",
+	"link": "https://github.com/RossKU/kaspa-file-storage",
+	"category": "Storage",
+	"features": ["javascript"]
+},
+{
+	"name": "Kaspa Transaction Viewer",
+	"description": "Python and Streamlit application for monitoring Kaspa wallet transaction history through the Kaspa REST API, with incoming and outgoing transaction filters, color-coded amounts, and human-readable timestamps.",
+	"link": "https://github.com/JustifylYT/kaspa-transaction-viewer",
+	"category": "Analytics",
+	"features": ["python"]
 }
 ];
 
@@ -576,7 +855,8 @@ const itemsPerPage = 42;
 let currentIndex = 0;
 let filteredItems = [...items];
 
-const filterRadios = document.querySelectorAll('input[type="radio"][data-feature]');
+const filterRadios = document.querySelectorAll('input[type="radio"][name="language"][data-feature]');
+const categoryRadios = document.querySelectorAll('input[type="radio"][name="category"][data-feature]');
 let lastCheckedRadio = null;
 
 function getRandomColor() {
@@ -605,7 +885,13 @@ function renderItems(reset = false) {
 			badgeHtml = '<span class="feature-tag reviewed"></span>';
 		}
 
-		htmlParts.push(`<a href="${item.link}" target="_blank" class="filter-card theme-1"><div class="item-header"><div class="filter-logo random-logo" style="background-color: ${getRandomColor()};"><h2 style="font-size: 35px; color: #F1F1F1; margin: 0;">${item.name.charAt(0)}</h2></div><div class="item-top-actions"></div></div><h3>${item.name} ${badgeHtml}</h3><p class="filter-description">${item.description}</p></a>`);
+		const titleHtml = badgeHtml
+			? item.name.trimEnd().replace(/\S+$/, word =>
+				`<span class="title-tail">${word}&nbsp;${badgeHtml}</span>`
+			)
+			: item.name;
+
+		htmlParts.push(`<a href="${item.link}" target="_blank" rel="noopener" class="item-card theme-1"><div class="item-wrapper"><div class="item-logo random-logo" style="background-color: ${getRandomColor()};"><h2>${item.name.charAt(0)}</h2></div><div class="item-head"><span class="item-title">${titleHtml}</span><span class="item-category">${item.category ?? ''}</span></div></div><p class="item-description">${item.description ?? ''}</p></a>`);
 	});
 
 	itemGrid.insertAdjacentHTML('beforeend', htmlParts.join(''));
@@ -617,11 +903,13 @@ function renderItems(reset = false) {
 
 function filterItems() {
 	const selectedFeature = Array.from(filterRadios).find(radio => radio.checked)?.dataset.feature;
+	const selectedCategory = Array.from(categoryRadios).find(radio => radio.checked)?.dataset.feature;
 	const searchTerm = searchInput.value.trim().toLowerCase();
 	const defaultOrder = [...items];
 
 	filteredItems = defaultOrder.filter(item => {
 		if (selectedFeature && !item.features.includes(selectedFeature)) return false;
+		if (selectedCategory && selectedCategory !== "all" && !item.features.includes(selectedCategory)) return false;
 		return searchTerm === "" || item.name.toLowerCase().includes(searchTerm) || item.description.toLowerCase().includes(searchTerm);
 	});
 
@@ -652,6 +940,10 @@ filterRadios.forEach(radio => {
 	}
 	filterItems();
 	});
+});
+
+categoryRadios.forEach(radio => {
+	radio.addEventListener('change', filterItems);
 });
 
 loadMoreBtn.addEventListener('click', () => renderItems());
