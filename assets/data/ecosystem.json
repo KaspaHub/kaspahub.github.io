@@ -2127,7 +2127,7 @@
 	"link": "https://tangem.com",
 	"logo": "https://kaspahub.org/assets/logos/tangemwallet.webp",
 	"category": "Hardware Wallet",
-	"features": ["reviewed", "wallet", "multiChain", "selfCustodial", "hardware", "mobile"]
+	"features": ["reviewed", "popular", "wallet", "multiChain", "selfCustodial", "hardware", "mobile"]
 },
 {
 	"name": "OneKey",
