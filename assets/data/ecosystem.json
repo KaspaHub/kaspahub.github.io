@@ -2374,7 +2374,7 @@
 	"link": "https://www.kraken.com",
 	"logo": "https://kaspahub.org/assets/logos/kraken.webp",
 	"category": ["CEX"],
-	"features": ["reviewed", "mica", "cex", "googleApplePay", "leverageTrading", "withdrawals"]
+	"features": ["reviewed", "popular", "mica", "cex", "googleApplePay", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "Uphold",
