@@ -126,7 +126,7 @@
 	"description": "A news site publishing the latest Kaspa updates and research articles on protocol development, covenants, wallets, tokens, and ecosystem tools, with short explainers and videos.",
 	"link": "https://kaspa.news",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.news.webp",
-	"category": "Education",
+	"category": "News & Media",
 	"features": ["reviewed", "education"]
 },
 {
@@ -256,6 +256,15 @@
 	"features": ["reviewed", "analytics"]
 },
 {
+	"name": "KaspaKaha",
+	"description": "Kaspa Covenant & DeFi Explorer with real-time on-chain data, TVL, DEX volumes, covenant decoding, MEV tracking and analytics for Kaspa L1 and L2.",
+	"link": "https://www.kaspakaha.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspakaha.webp",
+	"category": "Analytics",
+	"features": ["reviewed", "analytics"],
+	"added": 1785110400
+},
+{
 	"name": "KaspHub",
 	"description": "An independent real-time dashboard for Kaspa providing live price, market cap, supply metrics, mining data, hashrate, block rewards, stock-to-flow, currency conversions, and comparative insights.",
 	"link": "https://kasphub.com",
@@ -307,15 +316,6 @@
 	"features": ["reviewed", "analytics"]
 },
 {
-	"name": "Kaspa Vision",
-	"description": "A read-only Kaspa portfolio tracker that aggregates KAS, KCC-20 tokens, NFTs, and domain names across multiple wallets, featuring profit and loss analytics, cost basis tracking, customizable NFT galleries, and tax reports.",
-	"link": "https://kaspa.vision",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.vision.webp",
-	"category": "Analytics",
-	"features": ["analytics"],
-	"added": 1798640297
-},
-{
 	"name": "Kaspa2",
 	"description": "Tax files for Koinly & CoinTracker from Kaspa L1, Igra & Kasplex wallets. Covenant token data from our own node, token ID check, wallet lookup with NFTs, stablecoins and the Kaspa Directory.",
 	"link": "https://kaspa2.com",
@@ -325,13 +325,13 @@
 	"added": 1796762885
 },
 {
-	"name": "KaspaKaha",
-	"description": "Kaspa Covenant & DeFi Explorer with real-time on-chain data, TVL, DEX volumes, covenant decoding, MEV tracking and analytics for Kaspa L1 and L2.",
-	"link": "https://www.kaspakaha.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspakaha.webp",
+	"name": "Kaspa Vision",
+	"description": "A read-only Kaspa portfolio tracker that aggregates KAS, KCC-20 tokens, NFTs, and domain names across multiple wallets, featuring profit and loss analytics, cost basis tracking, customizable NFT galleries, and tax reports.",
+	"link": "https://kaspa.vision",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.vision.webp",
 	"category": "Analytics",
-	"features": ["reviewed", "analytics"],
-	"added": 1785110400
+	"features": ["analytics"],
+	"added": 1798640297
 },
 {
 	"name": "Kaspa Daily",
@@ -802,7 +802,7 @@
 	"link": "https://trestly.io",
 	"logo": "https://kaspahub.org/assets/logos/trestly.webp",
 	"category": "Stablecoins",
-	"features": ["reviewed", "stablecoin", "bridge", "dex", "noKyc", "swap"],
+	"features": ["reviewed", "stablecoin", "bridge"],
 	"added": 1794310006
 },
 {
@@ -988,6 +988,32 @@
 	"added": 1777939200
 },
 {
+	"name": "Arkiv File Storage",
+	"description": "A decentralized P2P file storage system built on the Kaspa BlockDAG, enabling encrypted, permanent file uploads to transaction payloads with free downloads and low miner fees.",
+	"link": "https://arkiv.fyi",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": "Storage",
+	"features": ["reviewed", "dapp"]
+},
+{
+	"name": "DAGmate",
+	"description": "P2P wagered chess on Kaspa with non-custodial 2-of-3 escrow, zero platform fees, and winner-takes-the-pot payouts. Optional on-chain move anchoring.",
+	"link": "https://dagmate.org",
+	"logo": "https://kaspahub.org/assets/logos/dagmate.webp",
+	"category": "Gaming",
+	"features": ["dapp", "gaming"],
+	"added": 1789516800
+},
+{
+	"name": "Kaspadrome",
+	"description": "Real-time visualization of Kaspa's BlockDAG and transaction flow where users can boost network throughput to thousands of TPS by sending KAS to the fuel wallet and watch live high-performance activity.",
+	"link": "https://kaspadrome.xyz",
+	"logo": "https://kaspahub.org/assets/logos/kaspadrome.webp",
+	"category": "Visualizers",
+	"features": ["reviewed", "dapp", "visualizer"],
+	"added": 1776211200
+},
+{
 	"name": "KasDistro",
 	"description": "A utility platform for mass KAS distributions on the Kaspa network, allowing projects, creators, communities, and teams to send rewards to multiple wallet addresses in one transaction flow.",
 	"link": "https://kasdistro.com",
@@ -1078,15 +1104,6 @@
 	"added": 1790121600
 },
 {
-	"name": "DAGmate",
-	"description": "P2P wagered chess on Kaspa with non-custodial 2-of-3 escrow, zero platform fees, and winner-takes-the-pot payouts. Optional on-chain move anchoring.",
-	"link": "https://dagmate.org",
-	"logo": "https://kaspahub.org/assets/logos/dagmate.webp",
-	"category": "Gaming",
-	"features": ["dapp", "gaming"],
-	"added": 1789516800
-},
-{
 	"name": "KasPong",
 	"description": "An interactive live mainnet visualizer and community game on Kaspa where users contribute $KAS to bounce a virtual ball across a world map by country, generating high volumes of transactions that pay miners.",
 	"link": "https://kaspong.live",
@@ -1094,23 +1111,6 @@
 	"category": "Visualizers",
 	"features": ["reviewed", "dapp", "visualizer"],
 	"added": 1798315441
-},
-{
-	"name": "Kaspadrome",
-	"description": "Real-time visualization of Kaspa's BlockDAG and transaction flow where users can boost network throughput to thousands of TPS by sending KAS to the fuel wallet and watch live high-performance activity.",
-	"link": "https://kaspadrome.xyz",
-	"logo": "https://kaspahub.org/assets/logos/kaspadrome.webp",
-	"category": "Visualizers",
-	"features": ["reviewed", "dapp", "visualizer"],
-	"added": 1776211200
-},
-{
-	"name": "Arkiv File Storage",
-	"description": "A decentralized P2P file storage system built on the Kaspa BlockDAG, enabling encrypted, permanent file uploads to transaction payloads with free downloads and low miner fees.",
-	"link": "https://arkiv.fyi",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": "Storage",
-	"features": ["reviewed", "dapp"]
 },
 {
 	"name": "KasMail",
@@ -1645,6 +1645,32 @@
 	"added": 1796752322
 },
 {
+	"name": "Kaspero Pay",
+	"description": "Payment processing for any website. A no-code solution to add a 'Pay with Kaspa' button to your website in minutes. Embed one line of code for direct, non-custodial payments to your wallet.",
+	"link": "https://kasperopay.com",
+	"logo": "https://kaspahub.org/assets/logos/kasperopay.webp",
+	"category": "Payment Gateway",
+	"features": ["reviewed", "payments", "onlinePayments"]
+},
+{
+	"name": "Kaspa Pay",
+	"description": "R&D company developing next-generation value transfer infrastructure that integrates settlement, exchange, and records across fiat, crypto, stablecoins, points, and other assets, with IP licensing for real-world implementation.",
+	"link": "https://kaspapay.co.jp",
+	"logo": "https://kaspahub.org/assets/logos/kaspapay.webp",
+	"category": "Payment Infrastructure",
+	"features": ["payments", "onlinePayments"],
+	"added": 1798313248
+},
+{
+	"name": "KaspaWoo",
+	"description": "A WordPress plugin that integrates Kaspa cryptocurrency payments into WooCommerce stores.",
+	"link": "https://kaspawoo.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspa-2.webp",
+	"category": "WooCommerce Plugin",
+	"features": ["reviewed", "payments", "openSource", "onlinePayments"],
+	"added": 1784678400
+},
+{
 	"name": "kas.coffee",
 	"description": "A platform for creating personalized donation pages to accept Kaspa cryptocurrency instantly, with custom handles, themes, QR code payments, and social media integration.",
 	"link": "https://kas.coffee",
@@ -1671,15 +1697,6 @@
 	"added": 1795085674
 },
 {
-	"name": "KasTip",
-	"description": "Browser extension that adds a tip button on every X profile. Send KAS directly to creators - non-custodial, peer-to-peer, no fees.",
-	"link": "https://kastip.app",
-	"logo": "https://kaspahub.org/assets/logos/kastip.webp",
-	"category": "Payments",
-	"features": ["reviewed", "payments"],
-	"added": 1779235200
-},
-{
 	"name": "KasPass",
 	"description": "A Kaspa-native subscription and membership payment solution using Layer 1 covenants, enabling users to purchase and renew memberships with $KAS while retaining ownership of access passes in their wallets.",
 	"link": "https://kaspass.app",
@@ -1703,32 +1720,6 @@
 	"logo": "https://kaspahub.org/assets/logos/onchainpos.webp",
 	"category": "Payments",
 	"features": ["reviewed", "payments", "development", "pointOfSale"]
-},
-{
-	"name": "Kaspero Pay",
-	"description": "Payment processing for any website. A no-code solution to add a 'Pay with Kaspa' button to your website in minutes. Embed one line of code for direct, non-custodial payments to your wallet.",
-	"link": "https://kasperopay.com",
-	"logo": "https://kaspahub.org/assets/logos/kasperopay.webp",
-	"category": "Payment Gateway",
-	"features": ["reviewed", "payments", "onlinePayments"]
-},
-{
-	"name": "Kaspa Pay",
-	"description": "R&D company developing next-generation value transfer infrastructure that integrates settlement, exchange, and records across fiat, crypto, stablecoins, points, and other assets, with IP licensing for real-world implementation.",
-	"link": "https://kaspapay.co.jp",
-	"logo": "https://kaspahub.org/assets/logos/kaspapay.webp",
-	"category": "Payment Infrastructure",
-	"features": ["payments", "onlinePayments"],
-	"added": 1798313248
-},
-{
-	"name": "KaspaWoo",
-	"description": "A WordPress plugin that integrates Kaspa cryptocurrency payments into WooCommerce stores.",
-	"link": "https://kaspawoo.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspa-2.webp",
-	"category": "WooCommerce Plugin",
-	"features": ["reviewed", "payments", "openSource", "onlinePayments"],
-	"added": 1784678400
 },
 {
 	"name": "KaspaTips",
@@ -1830,6 +1821,15 @@
 	"category": "Utilities",
 	"features": ["verified", "utilities"],
 	"added": 1778716800
+},
+{
+	"name": "KasTip",
+	"description": "Browser extension that adds a tip button on every X profile. Send KAS directly to creators - non-custodial, peer-to-peer, no fees.",
+	"link": "https://kastip.app",
+	"logo": "https://kaspahub.org/assets/logos/kastip.webp",
+	"category": "Utilities",
+	"features": ["reviewed", "utilities"],
+	"added": 1779235200
 },
 {
 	"name": "Kaspa CellCloud",
@@ -1966,23 +1966,6 @@
 	"features": ["jobs", "utilities"]
 },
 {
-	"name": "CLI Wallet",
-	"description": "Command-line wallet for users who prefer managing keys and transactions directly from the terminal. Supports both native Rust and WASM web interfaces.",
-	"link": "https://github.com/kaspanet/rusty-kaspa/tree/master/wallet",
-	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": "Terminal Wallet",
-	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "desktop"]
-},
-{
-	"name": "KasSigner",
-	"description": "DIY air-gapped open-source offline signing device for Kaspa, built on ESP32 hardware with no_std Rust firmware, steganographic backups, and multisig support.",
-	"link": "https://kassigner.org",
-	"logo": "https://kaspahub.org/assets/logos/kassigner.webp",
-	"category": "Hardware Wallet",
-	"features": ["wallet", "openSource", "selfCustodial", "hardware"],
-	"added": 1777334400
-},
-{
 	"name": "Tangem",
 	"description": "Popular hardware wallet with EAL6+ certified chip, audited by Kudelski Security and Riscure, offering multi-chain asset management with an open-source app.",
 	"link": "https://tangem.com",
@@ -2065,29 +2048,13 @@
 	"features": ["reviewed", "wallet", "selfCustodial", "kasDomains", "mobile"]
 },
 {
-	"name": "Kasten",
-	"description": "Self-custodial Kaspa browser extension wallet for native KAS, with encrypted local keys, multiple wallets and accounts, QR payment requests, and website sign-in support.",
-	"link": "https://chromewebstore.google.com/detail/kasten-%E2%80%94-kaspa-wallet/lahpnjkpkmpnoiamcciajffkgpjgjfoi",
-	"logo": "https://kaspahub.org/assets/logos/getkasten.webp",
-	"category": "Software Wallet",
-	"features": ["wallet", "selfCustodial", "browserExtension"],
-	"added": 1798680146
-},
-{
-	"name": "KasKeeper",
-	"description": "Web3 wallet for Kaspa, backed by KEF and designed for secure self-custodial asset management and everyday transactions.",
-	"link": "https://kaskeeper.vercel.app",
-	"logo": "https://kaspahub.org/assets/logos/kaskeeperwallet.webp",
-	"category": "DeFi Wallet",
-	"features": ["reviewed", "wallet", "selfCustodial", "mobile", "browserExtension"]
-},
-{
-	"name": "Kaspacom Wallet",
-	"description": "An open-source KaspaCom web wallet, formerly known as Kaspiano, fully integrated with both Layer 1 and Layer 2 of the Kaspa network.",
-	"link": "https://wallet.kaspa.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspacom.webp",
-	"category": "Web Wallet",
-	"features": ["reviewed", "wallet", "kasDomains", "openSource", "selfCustodial", "web"]
+	"name": "KasSigner",
+	"description": "DIY air-gapped open-source offline signing device for Kaspa, built on ESP32 hardware with no_std Rust firmware, steganographic backups, and multisig support.",
+	"link": "https://kassigner.org",
+	"logo": "https://kaspahub.org/assets/logos/kassigner.webp",
+	"category": "Hardware Wallet",
+	"features": ["wallet", "openSource", "selfCustodial", "hardware"],
+	"added": 1777334400
 },
 {
 	"name": "Kaspa NG",
@@ -2098,12 +2065,45 @@
 	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "desktop", "web"]
 },
 {
+	"name": "Kaspacom Wallet",
+	"description": "An open-source KaspaCom web wallet, formerly known as Kaspiano, fully integrated with both Layer 1 and Layer 2 of the Kaspa network.",
+	"link": "https://wallet.kaspa.com",
+	"logo": "https://kaspahub.org/assets/logos/kaspacom.webp",
+	"category": "Web Wallet",
+	"features": ["reviewed", "wallet", "kasDomains", "openSource", "selfCustodial", "web"]
+},
+{
+	"name": "KasKeeper",
+	"description": "Web3 wallet for Kaspa, backed by KEF and designed for secure self-custodial asset management and everyday transactions.",
+	"link": "https://kaskeeper.vercel.app",
+	"logo": "https://kaspahub.org/assets/logos/kaskeeperwallet.webp",
+	"category": "DeFi Wallet",
+	"features": ["reviewed", "wallet", "selfCustodial", "mobile", "browserExtension"]
+},
+{
+	"name": "CLI Wallet",
+	"description": "Command-line wallet for users who prefer managing keys and transactions directly from the terminal. Supports both native Rust and WASM web interfaces.",
+	"link": "https://github.com/kaspanet/rusty-kaspa/tree/master/wallet",
+	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
+	"category": "Terminal Wallet",
+	"features": ["reviewed", "wallet", "openSource", "selfCustodial", "desktop"]
+},
+{
 	"name": "Kaspanet",
 	"description": "Open-source web wallet for Kaspa, designed for ease of use and accessibility.",
 	"link": "https://wallet.kaspanet.io",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
 	"category": "Web Wallet",
 	"features": ["wallet", "openSource", "selfCustodial", "web"]
+},
+{
+	"name": "Kasten",
+	"description": "Self-custodial Kaspa browser extension wallet for native KAS, with encrypted local keys, multiple wallets and accounts, QR payment requests, and website sign-in support.",
+	"link": "https://chromewebstore.google.com/detail/kasten-%E2%80%94-kaspa-wallet/lahpnjkpkmpnoiamcciajffkgpjgjfoi",
+	"logo": "https://kaspahub.org/assets/logos/getkasten.webp",
+	"category": "Software Wallet",
+	"features": ["wallet", "selfCustodial", "browserExtension"],
+	"added": 1798680146
 },
 {
 	"name": "Covex Wallet",
@@ -2400,14 +2400,6 @@
 	"features": ["reviewed", "cex", "cryptoCard", "googleApplePay", "leverageTrading", "withdrawals"]
 },
 {
-	"name": "KuCoin",
-	"description": "KuCoin is a Seychelles-based trading platform founded in 2017, providing diverse crypto services.",
-	"link": "https://www.kucoin.com",
-	"logo": "https://kaspahub.org/assets/logos/kucoin.webp",
-	"category": "CEX",
-	"features": ["reviewed", "cex", "cryptoCard", "leverageTrading"]
-},
-{
 	"name": "Gate",
 	"description": "Gate.io is a Seychelles-based trading platform founded in 2013, offering crypto and NFT services.",
 	"link": "https://www.gate.io",
@@ -2425,20 +2417,20 @@
 	"added": 1767218400
 },
 {
+	"name": "Bitvavo",
+	"description": "Bitvavo is a Netherlands-based trading platform established in 2018, offering crypto trading and staking.",
+	"link": "https://www.bitvavo.com",
+	"logo": "https://kaspahub.org/assets/logos/bitvavo.webp",
+	"category": "CEX",
+	"features": ["reviewed", "cex", "mica"]
+},
+{
 	"name": "Bitget",
 	"description": "Bitget is a Seychelles-based trading platform established in 2018, featuring crypto and copy trading.",
 	"link": "https://www.bitget.com",
 	"logo": "https://kaspahub.org/assets/logos/bitget.webp",
 	"category": "CEX",
 	"features": ["reviewed", "cex", "cryptoCard", "googleApplePay", "leverageTrading"]
-},
-{
-	"name": "Poloniex",
-	"description": "Poloniex is a Seychelles-based trading platform established in 2014, offering crypto spot and futures trading.",
-	"link": "https://www.poloniex.com",
-	"logo": "https://kaspahub.org/assets/logos/poloniex.webp",
-	"category": "CEX",
-	"features": ["reviewed", "cex", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "BingX",
@@ -2463,6 +2455,14 @@
 	"logo": "https://kaspahub.org/assets/logos/btcc.webp",
 	"category": "CEX",
 	"features": ["cex", "noKyc", "leverageTrading"]
+},
+{
+	"name": "Poloniex",
+	"description": "Poloniex is a Seychelles-based trading platform established in 2014, offering crypto spot and futures trading.",
+	"link": "https://www.poloniex.com",
+	"logo": "https://kaspahub.org/assets/logos/poloniex.webp",
+	"category": "CEX",
+	"features": ["reviewed", "cex", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "XT",
@@ -2593,6 +2593,14 @@
 	"features": ["cex"]
 },
 {
+	"name": "KuCoin",
+	"description": "KuCoin is a Seychelles-based trading platform founded in 2017, providing diverse crypto services.",
+	"link": "https://www.kucoin.com",
+	"logo": "https://kaspahub.org/assets/logos/kucoin.webp",
+	"category": "CEX",
+	"features": ["reviewed", "cex", "cryptoCard", "leverageTrading"]
+},
+{
 	"name": "SwissBorg",
 	"description": "SwissBorg is a Switzerland-based meta-exchange platform founded in 2017, offering crypto trading, earning yields, bundles, and access to pre-sales.",
 	"link": "https://swissborg.com",
@@ -2695,14 +2703,6 @@
 	"logo": "https://kaspahub.org/assets/logos/bigone.webp",
 	"category": "CEX",
 	"features": ["cex", "leverageTrading", "withdrawals"]
-},
-{
-	"name": "Bitvavo",
-	"description": "Bitvavo is a Netherlands-based trading platform established in 2018, offering crypto trading and staking.",
-	"link": "https://www.bitvavo.com",
-	"logo": "https://kaspahub.org/assets/logos/bitvavo.webp",
-	"category": "CEX",
-	"features": ["reviewed", "cex", "mica"]
 },
 {
 	"name": "SimpleSwap",

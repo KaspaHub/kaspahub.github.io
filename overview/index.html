@@ -45,7 +45,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 }
 
 #container-o {
-  max-width: 1500px;
+  max-width: 1700px;
   min-height: 1300px;
   padding-bottom: 100px;
 }
@@ -76,29 +76,49 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 }
 
 .icard {
-  padding: 30px;
+  padding: 30px 20px
 }
 
 .items {
   display: grid;
-  gap: 1.2rem;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1rem 0.5rem;
 }
-
-.items.one-row { grid-template-columns: repeat(5, 1fr); }
-.items.two-row { grid-template-columns: repeat(2, 1fr); }
-.items.three-row { grid-template-columns: repeat(3, 1fr); }
 
 .item {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.5rem;
   font-size: 0.85rem;
   text-align: center;
 }
 
+.ecosystem a.item {
+  color: inherit;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.ecosystem a.item span {
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: normal; 
+}
+
+.ecosystem a.item:hover span {
+  text-decoration: underline;
+}
+
+.ecosystem a.item:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
 .item img {
   width: 42px;
+  max-width: 100%;
   height: 42px;
   object-fit: contain;
 }
@@ -131,11 +151,11 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 }
 
 .exchanges { grid-column: 1; grid-row: 1; }
-.layer2 { grid-column: 1; grid-row: 2; }
+.dex { grid-column: 1; grid-row: 2; }
 .analytics { grid-column: 1; grid-row: 3; }
 
 .wallets { grid-column: 3; grid-row: 1; }
-.o-social { grid-column: 3; grid-row: 2; }
+.dapps { grid-column: 3; grid-row: 2; }
 .payments { grid-column: 3; grid-row: 3; }
 
 .icon {
@@ -253,17 +273,6 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 
 @media (max-width: 1500px), (max-aspect-ratio: 1/1) {
 
-  .ecosystem .items.one-row,
-  .ecosystem .items.two-row,
-  .ecosystem .items.three-row {
-    grid-template-columns: 1fr;
-  }
-
-  .ecosystem .item {
-    flex-direction: row;
-    justify-content: flex-start;
-  }
-
   .ecosystem .section,
   .ecosystem .core {
     grid-column: auto;
@@ -288,11 +297,17 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
   .left { left: 100px; }
 }
 
-@media (max-aspect-ratio: 1/1) {
+@media (max-width: 760px), (max-aspect-ratio: 1/1) {
   .ecosystem {
     grid-template-columns: 1fr;
     gap: 40px 10px;
   }
+  .ecosystem .icard {
+    padding: 20px 10px;
+  }
+}
+
+@media (max-aspect-ratio: 1/1) {
   .info-grid {
     grid-template-columns: 1fr;
     gap: 20px;
@@ -330,6 +345,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
   gap: 12px;
   justify-content: center;
 }
+
 </style>
 
 </head>
@@ -434,7 +450,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
   </div>
   <div class="info-card nodes theme-1">
       <div class="info-title">Public Nodes</div>
-      <div class="info-value">500+</div>
+      <div class="info-value">300+</div>
       <div class="info-extra">Record of 1,008</div>
   </div>
   <div class="info-card theme-1">
@@ -452,7 +468,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
   </div>
     <div class="info-card theme-1">
       <div class="info-title">Circulating Supply</div>
-      <div class="info-value">27.85B KAS</div>
+      <div class="info-value">27.89B KAS</div>
       <div class="info-extra">97% Mined</div>
     </div>
   <div class="info-card theme-1">
@@ -514,39 +530,21 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <div class="right section wallets">
   <div class="section-title">Wallets</div>
   <div class="icard theme-1">
-    <div class="items one-row">
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/ledgerwallet.webp"><span>Ledger</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/tangemwallet.webp"><span>Tangem</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/onekeywallet.webp"><span>OneKey</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kaspa.webp"><span>Kaspium</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kaswarewallet.webp"><span>Kasware</span></div>
-    </div>
+    <div class="items" data-feature="wallet" data-limit="12"></div>
   </div>
 </div>
 
 <div class="left section exchanges">
   <div class="section-title">Exchanges</div>
   <div class="icard theme-1">
-    <div class="items one-row">
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kraken.webp"><span>Kraken</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/uphold.webp"><span>Uphold</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/bybit.webp"><span>Bybit</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/htx.webp"><span>HTX</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/gate.webp"><span>Gate</span></div>
-    </div>
+    <div class="items" data-feature="cex" data-limit="12"></div>
   </div>
 </div>
 
 <div class="left section analytics">
-  <div class="section-title">Analytics</div>
+  <div class="section-title">Data & Analytics</div>
   <div class="icard theme-1">
-    <div class="items one-row">
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kaspa.stream.webp"><span>Kaspa.Stream</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kaspaexplorer.webp"><span>Kaspa Explorer</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kaslens.webp"><span>KasLens</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kaspalytics.webp"><span>Kaspalytics</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kaspa.webp"><span>Kasplore</span></div>
-    </div>
+    <div class="items" data-feature="analytics" data-limit="12" data-primary-limit="2" data-secondary-feature="blockExplorer"></div>
   </div>
 </div>
 
@@ -566,40 +564,24 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 
 </div>
 
-<div class="section o-social">
-  <div class="section-title">Apps</div>
+<div class="section dapps">
+  <div class="section-title">dApps</div>
   <div class="icard theme-1">
-    <div class="items two-row">
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kasia.webp"><span>Kasia</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kaspa-black.webp"><span>K - Social</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/k.webp"><span>K</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kaspeak.webp"><span>Kaspeak</span></div>
-<!--       <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/crumpet.media.webp"><span>Crumpet Media</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kaspa.webp"><span>Arkiv File Storage</span></div> -->
-    </div>
+    <div class="items" data-feature="dapp" data-limit="12"></div>
   </div>
 </div>
 
 <div class="right section payments">
-  <div class="section-title">Payments</div>
+  <div class="section-title">Payment Solutions</div>
   <div class="icard theme-1">
-    <div class="items one-row">
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kasway.webp"><span>Kasway</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kaspa-2.webp"><span>KaspaWoo</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kasperopay.webp"><span>Kaspero Pay</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/nowpayments.webp"><span>NOW Payments</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/cryptocurrencycheckout.webp"><span>Cryptocurrency Checkout</span></div>
-    </div>
+    <div class="items" data-feature="payments" data-limit="12"></div>
   </div>
 </div>
 
-<div class="section layer2">
-  <div class="section-title">Layer 2</div>
+<div class="section dex">
+  <div class="section-title">DeFi</div>
   <div class="icard theme-1">
-    <div class="items two-row">
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/igralabs.webp"><span>Igra</span></div>
-      <div class="item"><img class="icon" src="https://kaspahub.org/assets/logos/kasplex.webp"><span>Kasplex</span></div>
-    </div>
+    <div class="items" data-feature="dex launchpad" data-limit="12"></div>
   </div>
 </div>
 
@@ -643,6 +625,74 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 </div>
 
 </footer>
+
+<script type="text/javascript">
+'use strict';
+
+(async () => {
+  const groups = Array.from(document.querySelectorAll('.ecosystem .items[data-feature]'));
+  const usedNames = new Set();
+  const usedLinks = new Set();
+
+  try {
+    const response = await fetch('/assets/data/ecosystem.json');
+    if (!response.ok) throw new Error('Failed to load projects');
+    const items = await response.json();
+
+    for (const secondary of [false, true]) {
+      for (const item of items) {
+        if (!item.name || !item.link || !Array.isArray(item.features)) continue;
+        if (item.category === 'Layer 2' || item.features.includes('layer2') || item.features.includes('l2')) continue;
+
+        const name = item.name.trim().toLowerCase();
+        let url;
+        try {
+          url = new URL(item.link, location.origin);
+        } catch {
+          continue;
+        }
+        if (!['http:', 'https:'].includes(url.protocol)) continue;
+        const link = url.href.replace(/\/$/, '');
+        if (usedNames.has(name) || usedLinks.has(link)) continue;
+
+        const group = groups.find(group =>
+          (secondary ? group.dataset.secondaryFeature || '' : group.dataset.feature).split(' ').some(feature => feature && item.features.includes(feature)) &&
+          group.childElementCount < Number(secondary ? group.dataset.limit : group.dataset.primaryLimit || group.dataset.limit)
+        );
+        if (!group) continue;
+
+        const anchor = document.createElement('a');
+        anchor.className = 'item';
+        anchor.href = url.href;
+        anchor.target = '_blank';
+        anchor.rel = 'noopener noreferrer';
+
+        const logo = document.createElement('img');
+        logo.className = 'icon';
+        logo.alt = '';
+        logo.loading = 'lazy';
+        logo.addEventListener('error', () => {
+          logo.src = '/assets/logos/logo.webp';
+        }, { once: true });
+        logo.src = item.logo || '/assets/logos/logo.webp';
+
+        const label = document.createElement('span');
+        label.textContent = item.name;
+        anchor.append(logo, label);
+        group.append(anchor);
+        usedNames.add(name);
+        usedLinks.add(link);
+      }
+    }
+
+    for (const group of groups) {
+      if (!group.childElementCount) group.textContent = 'No projects available.';
+    }
+  } catch {
+    for (const group of groups) group.textContent = 'Failed to load projects.';
+  }
+})();
+</script>
 
 </body>
 </html>
