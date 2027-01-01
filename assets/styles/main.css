@@ -489,6 +489,7 @@ hr {
 	font-weight: 700;
 	font-size: 1.2em;
 	color: var(--text-title);
+	overflow-wrap: anywhere;
 }
 
 .item-category {

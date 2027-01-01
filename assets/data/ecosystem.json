@@ -1784,7 +1784,7 @@
 	"description": "A video platform powered by $KAS micropayments that lets creators earn Kaspa through tipping, channel subscriptions, engagement, and paid videos.",
 	"link": "https://kasshi.io",
 	"logo": "https://kaspahub.org/assets/logos/kasshi.webp",
-	"category": "Social",
+	"category": "Videos",
 	"features": ["reviewed", "social"],
 	"added": 1772209527
 },
@@ -1793,7 +1793,7 @@
 	"description": "A music and podcast platform. Artists publish while keeping full rights and receive direct listener tips via Ko-fi, PayPal, Patreon, or other cryptos, with 0% taken by the platform.",
 	"link": "https://kasette.app",
 	"logo": "https://kaspahub.org/assets/logos/kasette.webp",
-	"category": "Social",
+	"category": "Music",
 	"features": ["social"],
 	"added": 1796747844
 },
@@ -1810,8 +1810,8 @@
 	"description": "Kaspa-powered streaming platform, enabling creators to stream live, earn tips, and share clips using Livepeer’s decentralized video infrastructure.",
 	"link": "https://vivoor.xyz",
 	"logo": "https://kaspahub.org/assets/logos/vivoor.webp",
-	"category": "Social",
-	"features": ["reviewed", "social"]
+	"category": "Live Streaming",
+	"features": ["social"]
 },
 {
 	"name": "MyKAI",
