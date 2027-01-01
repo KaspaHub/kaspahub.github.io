@@ -13,7 +13,7 @@
 	"link": "https://www.kaspa.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspacom.webp",
 	"category": ["DeFi"],
-	"features": ["reviewed", "dex", "launchpad", "education", "blockExplorer"]
+	"features": ["reviewed", "dex", "launchpad", "noKyc", "education", "blockExplorer", "swap"]
 },
 {
 	"name": "Kaspa Kii",
@@ -812,16 +812,8 @@
 	"link": "https://trestly.io",
 	"logo": "https://kaspahub.org/assets/logos/trestly.webp",
 	"category": ["Stablecoins"],
-	"features": ["reviewed", "stablecoin", "bridge", "dex"],
+	"features": ["reviewed", "stablecoin", "bridge", "dex", "noKyc", "swap"],
 	"added": 1794310006
-},
-{
-	"name": "Krak",
-	"description": "Krak is a United States-based global money app from Kraken (Payward, Inc.), launched in 2025, offering instant peer-to-peer payments, crypto and fiat transfers, yield earning, crypto investing, and debit/credit cards.",
-	"link": "https://krak.app",
-	"logo": "https://kaspahub.org/assets/logos/krak.webp",
-	"category": ["Crypto Cards"],
-	"features": ["reviewed", "cryptoCard"]
 },
 {
 	"name": "KYO",
@@ -837,7 +829,7 @@
 	"link": "https://kob.kaspa.ag",
 	"logo": "https://kaspahub.org/assets/logos/kob.webp",
 	"category": ["DEX"],
-	"features": ["launchpad", "dex"],
+	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1794515268
 },
 {
@@ -846,7 +838,7 @@
 	"link": "https://www.braidswap.com",
 	"logo": "https://kaspahub.org/assets/logos/braidswap.webp",
 	"category": ["DEX"],
-	"features": ["dex"],
+	"features": ["dex", "noKyc", "swap"],
 	"added": 1792246149
 },
 {
@@ -855,7 +847,7 @@
 	"link": "https://kron.technology",
 	"logo": "https://kaspahub.org/assets/logos/kron.webp",
 	"category": ["DEX"],
-	"features": ["launchpad", "dex"],
+	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1785099600
 },
 {
@@ -864,7 +856,7 @@
 	"link": "https://www.kforge.xyz",
 	"logo": "https://kaspahub.org/assets/logos/kforge.webp",
 	"category": ["DEX"],
-	"features": ["launchpad", "dex"],
+	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1788728400
 },
 {
@@ -873,7 +865,7 @@
 	"link": "https://shuqa.io",
 	"logo": "https://kaspahub.org/assets/logos/shuqa.webp",
 	"category": ["DEX"],
-	"features": ["launchpad", "dex"],
+	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1797166171
 },
 {
@@ -882,7 +874,7 @@
 	"link": "https://daggertrade.com",
 	"logo": "https://kaspahub.org/assets/logos/daggertrade.webp",
 	"category": ["DEX"],
-	"features": ["launchpad", "dex"],
+	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1798639392
 },
 {
@@ -891,7 +883,7 @@
 	"link": "https://gazbi.fun",
 	"logo": "https://kaspahub.org/assets/logos/gazbi.webp",
 	"category": ["DEX"],
-	"features": ["launchpad", "dex"],
+	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1796752300
 },
 {
@@ -900,7 +892,7 @@
 	"link": "https://katon.trade",
 	"logo": "https://kaspahub.org/assets/logos/katon.webp",
 	"category": ["DEX"],
-	"features": ["launchpad", "dex"],
+	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1796747128
 },
 {
@@ -909,7 +901,7 @@
 	"link": "https://aporia.exchange",
 	"logo": "https://kaspahub.org/assets/logos/aporiaexchange.webp",
 	"category": ["DEX"],
-	"features": ["dex", "layer2"]
+	"features": ["dex", "layer2", "noKyc", "swap"]
 },
 {
 	"name": "dot.k",
@@ -1174,15 +1166,6 @@
 	"category": ["Dev Tools"],
 	"features": ["development"],
 	"added": 1798637116
-},
-{
-	"name": "KasGate",
-	"description": "Non custodial Kaspa payment gateway for merchants (Pay Links, QR POS, WooCommerce, Shopify, Direct KAS and instant USDC/USDT payouts), HTTP 402 pay per call APIs, real time L1 webhooks, and AI agent MCP tools.",
-	"link": "https://kasgate.app",
-	"logo": "https://kaspahub.org/assets/logos/kasgate.webp",
-	"category": ["Payments"],
-	"features": ["development", "payments"],
-	"added": 1796752322
 },
 {
 	"name": "KASCompute",
@@ -1647,20 +1630,29 @@
 	"added": 1779408000
 },
 {
+	"name": "KasGate",
+	"description": "Non custodial Kaspa payment gateway for merchants (Pay Links, QR POS, WooCommerce, Shopify, Direct KAS and instant USDC/USDT payouts), HTTP 402 pay per call APIs, real time L1 webhooks, and AI agent MCP tools.",
+	"link": "https://kasgate.app",
+	"logo": "https://kaspahub.org/assets/logos/kasgate.webp",
+	"category": ["Payment Gateway"],
+	"features": ["reviewed", "payments", "pointOfSale", "onlinePayments"],
+	"added": 1796752322
+},
+{
 	"name": "kas.coffee",
 	"description": "A platform for creating personalized donation pages to accept Kaspa cryptocurrency instantly, with custom handles, themes, QR code payments, and social media integration.",
 	"link": "https://kas.coffee",
 	"logo": "https://kaspahub.org/assets/logos/kascoffee.webp",
-	"category": ["Payments"],
-	"features": ["reviewed", "payments"]
+	"category": "Donations",
+	"features": ["reviewed", "payments", "onlinePayments", "donations"]
 },
 {
 	"name": "Kaspa Links",
 	"description": "Non-custodial Kaspa payment links - share a URL, get paid wallet-to-wallet on the Kaspa BlockDAG. No middleman, no platform fees, no custody.",
 	"link": "https://kaspalinks.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspalinks.webp",
-	"category": ["Payments"],
-	"features": ["reviewed", "payments"],
+	"category": "Payment Links",
+	"features": ["reviewed", "payments", "onlinePayments", "donations"],
 	"added": 1779235200
 },
 {
@@ -1668,8 +1660,8 @@
 	"description": "Tip and donation pages for Kaspa. Create a page, embed “Buy me a KAS” buttons, and receive tips directly to your wallet with 0% fees.",
 	"link": "https://buymeakas.com",
 	"logo": "https://kaspahub.org/assets/logos/buymeakas.webp",
-	"category": ["Payments"],
-	"features": ["reviewed", "payments"],
+	"category": "Donations",
+	"features": ["reviewed", "payments", "onlinePayments", "donations"],
 	"added": 1795085674
 },
 {
@@ -1696,7 +1688,7 @@
 	"link": "https://github.com/Kasway-Tech/pos",
 	"logo": "https://kaspahub.org/assets/logos/kasway.webp",
 	"category": ["Payments"],
-	"features": ["reviewed", "dart", "payments"]
+	"features": ["reviewed", "payments", "openSource", "pointOfSale"]
 },
 {
 	"name": "OnChain POS",
@@ -1704,23 +1696,23 @@
 	"link": "https://posonchain.vercel.app",
 	"logo": "https://kaspahub.org/assets/logos/onchainpos.webp",
 	"category": ["Payments"],
-	"features": ["reviewed", "payments"]
+	"features": ["reviewed", "payments", "development", "pointOfSale"]
 },
 {
 	"name": "Kaspero Pay",
 	"description": "Payment processing for any website. A no-code solution to add a 'Pay with Kaspa' button to your website in minutes. Embed one line of code for direct, non-custodial payments to your wallet.",
 	"link": "https://kasperopay.com",
 	"logo": "https://kaspahub.org/assets/logos/kasperopay.webp",
-	"category": ["Payments"],
-	"features": ["reviewed", "payments"]
+	"category": "Payment Gateway",
+	"features": ["reviewed", "payments", "onlinePayments"]
 },
 {
 	"name": "Kaspa Pay",
 	"description": "R&D company developing next-generation value transfer infrastructure that integrates settlement, exchange, and records across fiat, crypto, stablecoins, points, and other assets, with IP licensing for real-world implementation.",
 	"link": "https://kaspapay.co.jp",
 	"logo": "https://kaspahub.org/assets/logos/kaspapay.webp",
-	"category": ["Payments"],
-	"features": ["payments"],
+	"category": "Payment Infrastructure",
+	"features": ["payments", "onlinePayments"],
 	"added": 1798313248
 },
 {
@@ -1728,58 +1720,49 @@
 	"description": "A WordPress plugin that integrates Kaspa cryptocurrency payments into WooCommerce stores.",
 	"link": "https://kaspawoo.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa-2.webp",
-	"category": ["Payments"],
-	"features": ["reviewed", "payments"],
+	"category": "WooCommerce Plugin",
+	"features": ["reviewed", "payments", "openSource", "onlinePayments"],
 	"added": 1784678400
-},
-{
-	"name": "Kasapp",
-	"description": "Everyday gateway to Kaspa that turns WhatsApp and Telegram into a $KAS wallet. Send KAS via phone number, address or .k name, buy airtime & data, pay bills and access everyday services directly in chat.",
-	"link": "https://www.mykasapp.com",
-	"logo": "https://kaspahub.org/assets/logos/mykasapp.webp",
-	"category": ["Wallets"],
-	"features": ["payments"],
-	"added": 1797771553
 },
 {
 	"name": "KaspaTips",
 	"description": "A platform for creating private, expiring tip pages with QR codes to share Kaspa addresses for requesting tips, donations, invoices, and more via SMS, email, or social media.",
 	"link": "https://www.kaspatips.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa-white.webp",
-	"category": ["Payments"],
-	"features": ["reviewed", "payments"]
+	"category": "Donations",
+	"features": ["reviewed", "payments", "onlinePayments", "donations"]
 },
 {
 	"name": "NOWPayments",
 	"description": "NOW Payments is a crypto payment gateway supporting Kaspa, ideal for e-commerce and gaming. It offers API integration for online payments and supports donations for non-profits.",
 	"link": "https://nowpayments.io",
 	"logo": "https://kaspahub.org/assets/logos/nowpayments.webp",
-	"category": ["Payments"],
-	"features": ["reviewed", "payments"]
+	"category": "Payment Gateway",
+	"features": ["reviewed", "payments", "onlinePayments", "donations"]
 },
 {
 	"name": "CoinPal",
 	"description": "Crypto payment gateway and aggregator that lets merchants accept cryptocurrencies. Supports easy integration with e-commerce platforms, multiple wallets, exchange payment options, multi-currency settlements, and crypto cards for spending.",
 	"link": "https://www.coinpal.io",
 	"logo": "https://kaspahub.org/assets/logos/coinpal.webp",
-	"category": ["Payments"],
-	"features": ["payments"]
+	"category": "Payment Gateway",
+	"features": ["payments", "onlinePayments"]
 },
 {
 	"name": "CryptocurrencyCheckout",
 	"description": "Free, non-custodial crypto payment gateway that lets merchants accept multiple cryptocurrencies via direct peer-to-peer payments to personal wallets. Supports easy integrations for Shopify, WordPress, Twitch, YouTube, and more with zero platform fees.",
 	"link": "https://cryptocurrencycheckout.com",
 	"logo": "https://kaspahub.org/assets/logos/cryptocurrencycheckout.webp",
-	"category": ["Payments"],
-	"features": ["payments"]
+	"category": "Payment Gateway",
+	"features": ["payments", "onlinePayments", "donations"]
 },
 {
 	"name": "Bitrequest",
 	"description": "A simple, non-custodial, open source app (web + mobile) that lets you create and share payment requests for cryptocurrencies.",
 	"link": "https://www.bitrequest.io",
 	"logo": "https://kaspahub.org/assets/logos/bitrequest.webp",
-	"category": ["Payments"],
-	"features": ["payments"]
+	"category": "Payment Requests",
+	"features": ["payments", "openSource", "onlinePayments"]
 },
 {
 	"name": "Kaspa Privacy Initiative",
@@ -1957,7 +1940,7 @@
 	"link": "https://t.me/ChainChimeBot",
 	"logo": "https://kaspahub.org/assets/logos/chainchime.webp",
 	"category": ["Telegram Bot"],
-	"features": ["reviewed", "utilities"],
+	"features": ["reviewed", "utilities", "telegram"],
 	"added": 1798638902
 },
 {
@@ -2289,7 +2272,7 @@
 	"link": "https://kasla.io",
 	"logo": "https://kaspahub.org/assets/logos/kasla.webp",
 	"category": "Custody Wallet",
-	"features": ["reviewed", "wallet", "web"],
+	"features": ["reviewed", "payments", "wallet", "web", "donations"],
 	"added": 1773273600
 },
 {
@@ -2306,8 +2289,17 @@
 	"link": "https://t.me/Daggerkcc20bot",
 	"logo": "https://kaspahub.org/assets/logos/daggertrade.webp",
 	"category": ["Telegram Bot"],
-	"features": ["reviewed", "wallet", "tokens"],
+	"features": ["reviewed", "wallet", "tokens", "telegram"],
 	"added": 1792352572
+},
+{
+	"name": "Kasapp",
+	"description": "Everyday gateway to Kaspa that turns WhatsApp and Telegram into a $KAS wallet. Send KAS via phone number, address or .k name, buy airtime & data, pay bills and access everyday services directly in chat.",
+	"link": "https://www.mykasapp.com",
+	"logo": "https://kaspahub.org/assets/logos/mykasapp.webp",
+	"category": ["Telegram Bot"],
+	"features": ["wallet", "telegram"],
+	"added": 1797771553
 },
 {
 	"name": "Token Depot",
@@ -2536,7 +2528,7 @@
 	"link": "https://www.topperpay.com",
 	"logo": "https://kaspahub.org/assets/logos/topper.webp",
 	"category": ["Fiat Onramps"],
-	"features": ["reviewed", "cex", "swap", "googleApplePay", "withdrawals", "payments"]
+	"features": ["reviewed", "payments", "onlinePayments", "cex", "swap", "googleApplePay", "withdrawals"]
 },
 {
 	"name": "Krak",
@@ -2544,7 +2536,7 @@
 	"link": "https://krak.app",
 	"logo": "https://kaspahub.org/assets/logos/krak.webp",
 	"category": ["Crypto Cards"],
-	"features": ["reviewed", "mica", "cex", "cryptoCard", "googleApplePay", "leverageTrading", "withdrawals"]
+	"features": ["reviewed", "cex", "mica", "cryptoCard", "googleApplePay", "leverageTrading", "withdrawals"]
 },
 {
 	"name": "Simplex",
@@ -2552,7 +2544,7 @@
 	"link": "https://www.simplex.com",
 	"logo": "https://kaspahub.org/assets/logos/simplex.webp",
 	"category": ["Fiat Onramps"],
-	"features": ["cex", "mica", "swap", "googleApplePay", "withdrawals", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "mica", "swap", "googleApplePay", "withdrawals"]
 },
 {
 	"name": "Coinone",
@@ -2584,7 +2576,7 @@
 	"link": "https://changelly.com",
 	"logo": "https://kaspahub.org/assets/logos/changelly.webp",
 	"category": ["Instant Swaps"],
-	"features": ["cex", "swap", "noKyc", "withdrawals", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "swap", "noKyc", "withdrawals"]
 },
 {
 	"name": "Caleb & Brown",
@@ -2608,7 +2600,7 @@
 	"link": "https://changenow.io",
 	"logo": "https://kaspahub.org/assets/logos/changenow.webp",
 	"category": ["Instant Swaps"],
-	"features": ["reviewed", "cex", "swap", "noKyc", "googleApplePay", "withdrawals", "payments"]
+	"features": ["reviewed", "payments", "onlinePayments", "cex", "swap", "noKyc", "googleApplePay", "withdrawals"]
 },
 {
 	"name": "ChangeHero",
@@ -2616,7 +2608,7 @@
 	"link": "https://changehero.io",
 	"logo": "https://kaspahub.org/assets/logos/changehero.webp",
 	"category": ["Instant Swaps"],
-	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
 	"name": "CoinW",
@@ -2672,7 +2664,7 @@
 	"link": "https://guardarian.com",
 	"logo": "https://kaspahub.org/assets/logos/guardarian.webp",
 	"category": ["Fiat Onramps"],
-	"features": ["cex", "swap", "googleApplePay", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "swap", "googleApplePay"]
 },
 {
 	"name": "SwapSpace",
@@ -2680,7 +2672,7 @@
 	"link": "https://swapspace.co",
 	"logo": "https://kaspahub.org/assets/logos/swapspace.webp",
 	"category": ["Aggregators"],
-	"features": ["cex", "noKyc", "swap", "googleApplePay", "withdrawals", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "googleApplePay", "withdrawals"]
 },
 {
 	"name": "Digital Surge",
@@ -2688,7 +2680,7 @@
 	"link": "https://digitalsurge.com.au",
 	"logo": "https://kaspahub.org/assets/logos/digitalsurge.webp",
 	"category": ["CEX"],
-	"features": ["cex", "payments"]
+	"features": ["payments", "onlinePayments", "cex"]
 },
 {
 	"name": "BigONE",
@@ -2712,7 +2704,7 @@
 	"link": "https://simpleswap.io",
 	"logo": "https://kaspahub.org/assets/logos/simpleswap.webp",
 	"category": ["Instant Swaps"],
-	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
 	"name": "LCX",
@@ -2745,7 +2737,7 @@
 	"link": "https://stealthex.io",
 	"logo": "https://kaspahub.org/assets/logos/stealthex.webp",
 	"category": ["Instant Swaps"],
-	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
 	"name": "Nexo",
@@ -2753,7 +2745,7 @@
 	"link": "https://nexo.com",
 	"logo": "https://kaspahub.org/assets/logos/nexo.webp",
 	"category": ["Crypto Finance"],
-	"features": ["cex", "cryptoCard", "googleApplePay"]
+	"features": ["payments", "onlinePayments", "cex", "cryptoCard", "googleApplePay"]
 },
 {
 	"name": "CoinDCX",
@@ -2769,7 +2761,7 @@
 	"link": "https://swyftx.com",
 	"logo": "https://kaspahub.org/assets/logos/swyftx.webp",
 	"category": ["CEX"],
-	"features": ["cex", "payments"]
+	"features": ["payments", "onlinePayments", "cex"]
 },
 {
 	"name": "Godex",
@@ -2817,7 +2809,7 @@
 	"link": "https://exolix.com",
 	"logo": "https://kaspahub.org/assets/logos/exolix.webp",
 	"category": ["Instant Swaps"],
-	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
 	"name": "Quickex",
@@ -2825,7 +2817,7 @@
 	"link": "https://quickex.io",
 	"logo": "https://kaspahub.org/assets/logos/quickex.webp",
 	"category": ["Instant Swaps"],
-	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
 	"name": "WazirX",
@@ -3012,7 +3004,7 @@
 	"link": "https://houdiniswap.com",
 	"logo": "https://kaspahub.org/assets/logos/houdiniswap.webp",
 	"category": ["Instant Swaps"],
-	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
 	"name": "Onramp Money",
@@ -3020,7 +3012,7 @@
 	"link": "https://onramp.money",
 	"logo": "https://kaspahub.org/assets/logos/onrampmoney.webp",
 	"category": ["Fiat Onramps"],
-	"features": ["cex", "googleApplePay", "swap", "withdrawals", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "googleApplePay", "swap", "withdrawals"]
 },
 {
 	"name": "Xgram",
@@ -3076,7 +3068,7 @@
 	"link": "https://www.coinoswap.com",
 	"logo": "https://kaspahub.org/assets/logos/coinoswap.webp",
 	"category": ["Aggregators"],
-	"features": ["cex", "noKyc", "swap", "withdrawals", "payments"]
+	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
 	"name": "Trocador",
@@ -3141,7 +3133,7 @@
 	"description": "The premier Kaspa (KRC20) exchange, offering L1 token trading with preloaded liquidity for top tokens, weekly volume-based buybacks, and an L2 smart contract DEX on Kasplex for scalable DeFi.",
 	"link": "https://krchange.com",
 	"logo": "https://kaspahub.org/assets/logos/krchange.webp",
-	"category": ["DeFi"],
+	"category": ["Exchanges"],
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {

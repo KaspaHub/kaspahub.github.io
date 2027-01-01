@@ -110,10 +110,6 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 	<h2>Features</h2>
 	<div class="filter-category">
 		<div class="filter-group">
-			<input type="checkbox" id="api" data-feature="api">
-			<label for="api">API</label>
-		</div>
-		<div class="filter-group">
 			<input type="checkbox" id="openSource" data-feature="openSource">
 			<label for="openSource">Open Source</label>
 		</div>
@@ -179,272 +175,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
 <script type="text/javascript">
 'use strict';
 
-const items = [
-{
-	"name": "KasGate",
-	"description": "Non-custodial Kaspa payment gateway with payment links, QR POS, WooCommerce and Shopify support, direct KAS and USDC/USDT payouts, HTTP 402 APIs, real-time L1 webhooks, and AI agent MCP tools.",
-	"link": "https://kasgate.app",
-	"logo": "https://kaspahub.org/assets/logos/kasgate.webp",
-	"category": "Payment Gateway",
-	"features": ["reviewed", "pointOfSale", "onlinePayments"]
-},
-{
-	"name": "Kasway",
-	"description": "The world’s first decentralized, open-source point-of-sale solution built on Kaspa, enabling instant, secure, non-custodial payments for merchants and users.",
-	"link": "https://github.com/Kasway-Tech/pos",
-	"logo": "https://kaspahub.org/assets/logos/kasway.webp",
-	"category": "POS System",
-	"features": ["reviewed", "openSource", "pointOfSale"]
-},
-{
-	"name": "OnChain POS",
-	"description": "A professional point-of-sale platform for retail and online businesses to accept cryptocurrency payments directly to their wallet, with real-time on-chain verification.",
-	"link": "https://posonchain.vercel.app",
-	"logo": "https://kaspahub.org/assets/logos/onchainpos.webp",
-	"category": "POS System",
-	"features": ["reviewed", "development", "pointOfSale"]
-},
-{
-	"name": "Kaspa Pay",
-	"description": "R&D company developing value transfer infrastructure for settlement, exchange, and records across fiat, crypto, stablecoins, and other assets using DNET and Transaction ISA, with IP licensing.",
-	"link": "https://kaspapay.co.jp",
-	"logo": "https://kaspahub.org/assets/logos/kaspapay.webp",
-	"category": "Payment Infrastructure",
-	"features": ["development", "onlinePayments"]
-},
-{
-	"name": "Kaspa Payments",
-	"description": "Non-custodial WooCommerce plugin for KAS payments using watch-only KPUB wallets, unique order addresses, real-time payment detection, live exchange rates, QR codes, and automatic order completion.",
-	"link": "https://kaspawoo.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspa-2.webp",
-	"category": "WooCommerce Plugin",
-	"features": ["reviewed", "openSource", "onlinePayments"]
-},
-{
-	"name": "Kaspero Pay",
-	"description": "Payment processing for any website. A no-code solution to add a 'Pay with Kaspa' button to your website in minutes. Embed one line of code for direct, non-custodial payments to your wallet.",
-	"link": "https://kasperopay.com",
-	"logo": "https://kaspahub.org/assets/logos/kasperopay.webp",
-	"category": "Payment Gateway",
-	"features": ["reviewed", "onlinePayments"]
-},
-{
-	"name": "Kasla",
-	"description": "Self-custody Kaspa web wallet for instant KAS transfers via email or @handle with minimal fees. Its OAuth 2.0-style payment system lets users approve purchases in third-party apps.",
-	"link": "https://kasla.io",
-	"logo": "https://kaspahub.org/assets/logos/kasla.webp",
-	"category": "Crypto Wallet",
-	"features": ["reviewed", "donations"]
-},
-{
-	"name": "kas.coffee",
-	"description": "A platform for creating personalized donation pages to accept Kaspa cryptocurrency instantly, with custom handles, themes, QR code payments, and social media integration.",
-	"link": "https://kas.coffee",
-	"logo": "https://kaspahub.org/assets/logos/kascoffee.webp",
-	"category": "Donations",
-	"features": ["reviewed", "payments", "onlinePayments", "donations"]
-},
-{
-	"name": "Kaspa Links",
-	"description": "Non-custodial Kaspa payment links — share a URL, get paid wallet-to-wallet on the Kaspa BlockDAG. No middleman, no platform fees, no custody.",
-	"link": "https://kaspalinks.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspalinks.webp",
-	"category": "Payment Links",
-	"features": ["reviewed", "payments", "onlinePayments", "donations"]
-},
-{
-	"name": "BuyMeAKAS",
-	"description": "Tip and donation pages for Kaspa. Create a page, embed “Buy me a KAS” buttons, and receive tips directly to your wallet with 0% fees.",
-	"link": "https://buymeakas.com",
-	"logo": "https://kaspahub.org/assets/logos/buymeakas.webp",
-	"category": "Donations",
-	"features": ["reviewed", "payments", "onlinePayments", "donations"]
-},
-{
-	"name": "KaspaTips",
-	"description": "A platform for creating private, expiring tip pages with QR codes to share Kaspa addresses for requesting tips, donations, invoices, and more via SMS, email, or social media.",
-	"link": "https://www.kaspatips.com",
-	"logo": "https://kaspahub.org/assets/logos/kaspa-white.webp",
-	"category": "Donations",
-	"features": ["reviewed", "payments", "onlinePayments", "donations"]
-},
-{
-	"name": "Bitrequest",
-	"description": "Non-custodial, open-source web app for crypto payment requests, with POS, instant notifications, fiat-locked amounts, QR/NFC/URL sharing, and support for Kaspa and other cryptocurrencies.",
-	"link": "https://www.bitrequest.io",
-	"logo": "https://kaspahub.org/assets/logos/bitrequest.webp",
-	"category": "Payment Requests",
-	"features": ["openSource", "onlinePayments"]
-},
-{
-	"name": "NOWPayments",
-	"description": "NOW Payments is a crypto payment gateway supporting Kaspa, ideal for e-commerce and gaming. It offers API integration for online payments and supports donations for non-profits.",
-	"link": "https://nowpayments.io",
-	"logo": "https://kaspahub.org/assets/logos/nowpayments.webp",
-	"category": "Payment Gateway",
-	"features": ["reviewed", "api", "onlinePayments", "donations"]
-},
-{
-	"name": "Topper",
-	"description": "Topper Pay is a service of Uphold that offers a crypto payment solution for buying and selling digital assets.",
-	"link": "https://www.topperpay.com",
-	"logo": "https://kaspahub.org/assets/logos/topper.webp",
-	"category": "CEX",
-	"features": ["reviewed", "api", "onlinePayments"]
-},
-{
-	"name": "CoinPal",
-	"description": "Crypto payment gateway and aggregator that lets merchants accept cryptocurrencies. Supports easy integration with e-commerce platforms, multiple wallets, exchange payment options, multi-currency settlements, and crypto cards for spending.",
-	"link": "https://www.coinpal.io",
-	"logo": "https://kaspahub.org/assets/logos/coinpal.webp",
-	"category": "Payment Gateway",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "CryptocurrencyCheckout",
-	"description": "Free, non-custodial crypto payment gateway that lets merchants accept multiple cryptocurrencies via direct peer-to-peer payments to personal wallets. Supports easy integrations for Shopify, WordPress, Twitch, YouTube, and more with zero platform fees.",
-	"link": "https://cryptocurrencycheckout.com",
-	"logo": "https://kaspahub.org/assets/logos/cryptocurrencycheckout.webp",
-	"category": "Payment Gateway",
-	"features": ["onlinePayments", "donations"]
-},
-{
-	"name": "Simplex",
-	"description": "Simplex is an Israel-based crypto payment gateway established in 2014, allowing users to buy and sell crypto instantly with credit card, bank transfer, and more.",
-	"link": "https://www.simplex.com",
-	"logo": "https://kaspahub.org/assets/logos/simplex.webp",
-	"category": "Fiat Onramps",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "Changelly",
-	"description": "Changelly is a Czech Republic-based crypto swap platform established in 2015, offering instant exchanges and fiat on-ramp services.",
-	"link": "https://changelly.com",
-	"logo": "https://kaspahub.org/assets/logos/changelly.webp",
-	"category": "Instant Swaps",
-	"features": ["reviewed", "api", "onlinePayments"]
-},
-{
-	"name": "Guardarian",
-	"description": "Guardarian is an Estonia-based exchange platform founded in 2017, offering fiat-to-crypto services with user-friendly interface.",
-	"link": "https://guardarian.com",
-	"logo": "https://kaspahub.org/assets/logos/guardarian.webp",
-	"category": "Fiat Onramps",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "SwapSpace",
-	"description": "SwapSpace is a Marshall Islands-based crypto exchange aggregator initiated in 2017, known for non-custodial swaps without KYC.",
-	"link": "https://swapspace.co",
-	"logo": "https://kaspahub.org/assets/logos/swapspace.webp",
-	"category": "Aggregators",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "Digital Surge",
-	"description": "Digital Surge is an Australia-based exchange platform founded in 2017, noted for its beginner-friendly trading experience with fiat support.",
-	"link": "https://digitalsurge.com.au",
-	"logo": "https://kaspahub.org/assets/logos/digitalsurge.webp",
-	"category": "CEX",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "ChangeHero",
-	"description": "ChangeHero is an Estonia-based instant crypto swap platform founded in 2017, offering quick, account-free exchanges.",
-	"link": "https://changehero.io",
-	"logo": "https://kaspahub.org/assets/logos/changehero.webp",
-	"category": "Instant Swaps",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "ChangeNOW",
-	"description": "ChangeNOW is a Seychelles-based crypto swap platform established in 2017, offering non-custodial exchanges without registration.",
-	"link": "https://changenow.io",
-	"logo": "https://kaspahub.org/assets/logos/changenow.webp",
-	"category": "Instant Swaps",
-	"features": ["reviewed", "api", "onlinePayments"]
-},
-{
-	"name": "SimpleSwap",
-	"description": "SimpleSwap is a Cayman Islands-based crypto swap platform founded in 2018, providing instant exchanges without KYC requirements.",
-	"link": "https://simpleswap.io",
-	"logo": "https://kaspahub.org/assets/logos/simpleswap.webp",
-	"category": "Instant Swaps",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "Swyftx",
-	"description": "Swyftx is an Australia-based exchange platform founded in 2018, recognized for its user-friendly interface and fiat integration.",
-	"link": "https://swyftx.com",
-	"logo": "https://kaspahub.org/assets/logos/swyftx.webp",
-	"category": "CEX",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "Nexo",
-	"description": "Nexo is a Switzerland-based exchange platform founded in 2018, offering crypto lending, borrowing, earning, swapping, and trading services.",
-	"link": "https://nexo.com",
-	"logo": "https://kaspahub.org/assets/logos/nexo.webp",
-	"category": "Crypto Finance",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "StealthEX",
-	"description": "StealthEX is a Cayman Islands-based swap platform launched in 2018, offering private, non-custodial swaps with fast transactions and no registration.",
-	"link": "https://stealthex.io",
-	"logo": "https://kaspahub.org/assets/logos/stealthex.webp",
-	"category": "Instant Swaps",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "Exolix",
-	"description": "Exolix is an Estonia-based crypto swap platform founded in 2018, offering instant exchanges with fixed rates.",
-	"link": "https://exolix.com",
-	"logo": "https://kaspahub.org/assets/logos/exolix.webp",
-	"category": "Instant Swaps",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "Quickex",
-	"description": "Quickex is a Seychelles-based instant crypto swap platform founded in 2018, offering fast swaps without registration.",
-	"link": "https://quickex.io",
-	"logo": "https://kaspahub.org/assets/logos/quickex.webp",
-	"category": "Instant Swaps",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "Swapzone",
-	"description": "Swapzone is a Georgia-based crypto exchange aggregator launched in 2019, specializing in instant swaps without requiring KYC.",
-	"link": "https://swapzone.io",
-	"logo": "https://kaspahub.org/assets/logos/swapzone.webp",
-	"category": "Aggregators",
-	"features": ["api"]
-},
-{
-	"name": "Onramp Money",
-	"description": "OnrampMoney is an India-based fiat-to-crypto payment gateway launched in 2022, enabling seamless fiat-to-crypto conversions.",
-	"link": "https://onramp.money",
-	"logo": "https://kaspahub.org/assets/logos/onrampmoney.webp",
-	"category": "Fiat Onramps",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "HoudiniSwap",
-	"description": "HoudiniSwap is a Saint Vincent-based privacy-focused crypto swap platform founded in 2022, offering anonymous cross-chain swaps without KYC.",
-	"link": "https://houdiniswap.com",
-	"logo": "https://kaspahub.org/assets/logos/houdiniswap.webp",
-	"category": "Instant Swaps",
-	"features": ["api", "onlinePayments"]
-},
-{
-	"name": "CoinoSwap",
-	"description": "CoinoSwap is a US-based swap platform founded in 2022, offering best rates across exchanges with simple, no-account swaps.",
-	"link": "https://www.coinoswap.com",
-	"logo": "https://kaspahub.org/assets/logos/coinoswap.webp",
-	"category": "Aggregators",
-	"features": ["onlinePayments"]
-}
-];
+let items = [];
 
 const itemGrid = document.getElementById('itemGrid');
 const loadMoreBtn = document.getElementById('loadMoreBtn');
@@ -520,7 +251,22 @@ loadMoreBtn.addEventListener('click', () => renderItems());
 searchInput.addEventListener('input', filterItems);
 sortSelect.addEventListener('change', filterItems);
 
-renderItems(true);
+async function loadItems() {
+	try {
+		const response = await fetch('/assets/data/ecosystem.json');
+		if (!response.ok) throw new Error(`Project request failed (${response.status})`);
+		const data = await response.json();
+		if (!Array.isArray(data)) throw new TypeError('Expected an array of projects');
+		items = data.filter(item => Array.isArray(item?.features) && item.features.includes('payments'));
+		filterItems();
+	} catch (error) {
+		console.error('Unable to load projects:', error);
+		itemGrid.innerHTML = '<p class="no-items-message">Failed to load projects. Please try again.</p>';
+		loadMoreBtn.style.display = 'none';
+	}
+}
+
+loadItems();
 </script>
 
 </body>
