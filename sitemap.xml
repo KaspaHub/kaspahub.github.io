@@ -20,27 +20,21 @@
 </url>
 <url>
 	<loc>https://kaspahub.org/ecosystem/</loc>
-	<lastmod>2026-12-31</lastmod>
+	<lastmod>2027-01-02</lastmod>
 	<changefreq>weekly</changefreq>
 	<priority>0.9</priority>
 </url>
 <url>
 	<loc>https://kaspahub.org/wallets/</loc>
-	<lastmod>2026-12-31</lastmod>
+	<lastmod>2027-01-01</lastmod>
 	<changefreq>weekly</changefreq>
 	<priority>0.9</priority>
 </url>
 <url>
 	<loc>https://kaspahub.org/exchanges/</loc>
-	<lastmod>2026-12-31</lastmod>
+	<lastmod>2027-01-01</lastmod>
 	<changefreq>weekly</changefreq>
 	<priority>0.9</priority>
-</url>
-<url>
-	<loc>https://kaspahub.org/ecosystem/map/</loc>
-	<lastmod>2026-12-06</lastmod>
-	<changefreq>weekly</changefreq>
-	<priority>0.8</priority>
 </url>
 <url>
 	<loc>https://kaspahub.org/merchants/</loc>
@@ -95,12 +89,6 @@
 	<lastmod>2026-11-05</lastmod>
 	<changefreq>weekly</changefreq>
 	<priority>0.8</priority>
-</url>
-<url>
-	<loc>https://kaspahub.org/projects/</loc>
-	<lastmod>2026-08-18</lastmod>
-	<changefreq>weekly</changefreq>
-	<priority>0.7</priority>
 </url>
 <url>
 	<loc>https://kaspahub.org/comparison/</loc>
