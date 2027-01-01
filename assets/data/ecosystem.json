@@ -4,7 +4,7 @@
 	"description": "A community website that provides comprehensive information about Kaspa technology and ecosystem, including links to wallets, explorers, development tools, and resources.",
 	"link": "https://kaspa.org",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education", "popular"]
 },
 {
@@ -12,7 +12,7 @@
 	"description": "Leading Kaspa DeFi Platform with L2 DEX, lending & borrowing, and launchpad. Seamless L1 marketplace for trading KRC-721 NFTs, KRC-20 tokens, and KNS domains on Kaspa’s BlockDAG.",
 	"link": "https://www.kaspa.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspacom.webp",
-	"category": ["DeFi"],
+	"category": "DeFi",
 	"features": ["reviewed", "dex", "launchpad", "noKyc", "education", "blockExplorer", "swap"]
 },
 {
@@ -20,7 +20,7 @@
 	"description": "Foundation using Kaspa’s fast DAG-based tech to boost innovation in industry and enterprise, growing a strong ecosystem through events, outreach, and education.",
 	"link": "https://kaspa-kii.org",
 	"logo": "https://kaspahub.org/assets/logos/kii.webp",
-	"category": ["Foundations"],
+	"category": "Foundations",
 	"features": ["reviewed", "education"]
 },
 {
@@ -28,7 +28,7 @@
 	"description": "Supports Kaspa’s ecosystem growth via grants, events, and community initiatives, publishing monthly reports and news to foster a strong, thriving network.",
 	"link": "https://www.kaspafoundation.org",
 	"logo": "https://kaspahub.org/assets/logos/kef.webp",
-	"category": ["Foundations"],
+	"category": "Foundations",
 	"features": ["reviewed", "education"]
 },
 {
@@ -36,7 +36,7 @@
 	"description": "A media outlet publishing research and articles on Kaspa’s financial markets, distributed systems, and philosophy, while supporting PR, events, and ecosystem collaboration.",
 	"link": "https://www.kasmedia.com",
 	"logo": "https://kaspahub.org/assets/logos/kasmedia.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education"]
 },
 {
@@ -44,7 +44,7 @@
 	"description": "An EVM-compatible based rollup on Kaspa that uses L1 as a decentralized sequencer, enabling MEV-resistant smart contracts, DeFi, and cross-VM interoperability.",
 	"link": "https://igralabs.com",
 	"logo": "https://kaspahub.org/assets/logos/igralabs.webp",
-	"category": ["Layer 2"],
+	"category": "Layer 2",
 	"features": ["reviewed", "development", "layer2", "l2"]
 },
 {
@@ -52,7 +52,7 @@
 	"description": "A community-driven platform for Kaspa, enabling users to find merchants, connect with local communities, join events, compete on leaderboards, try Kaspa apps, and promote real-world $KAS adoption.",
 	"link": "https://kasmap.org",
 	"logo": "https://kaspahub.org/assets/logos/kasmap.webp",
-	"category": ["Business"],
+	"category": "Business",
 	"features": ["verified", "education", "socialmedia", "visualizer"]
 },
 {
@@ -60,7 +60,7 @@
 	"description": "A community-driven map listing real-world locations where Kaspa (KAS) is accepted as payment, with free downloadable 'Kaspa Accepted Here' buttons for businesses.",
 	"link": "https://kaspamap.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Business"],
+	"category": "Business",
 	"features": ["reviewed"]
 },
 {
@@ -68,7 +68,7 @@
 	"description": "Decentralized B2B AI directory on Kaspa connecting businesses for networking, collaboration, and growth with AI-driven tools for discovery, insights, automation, and seamless connectivity.",
 	"link": "https://tbd.directory",
 	"logo": "https://kaspahub.org/assets/logos/tbdai.webp",
-	"category": ["Business"],
+	"category": "Business",
 	"features": ["reviewed", "socialmedia"]
 },
 {
@@ -76,7 +76,7 @@
 	"description": "A community platform for discussing and developing on Kaspa, covering topics such as consensus, mining, privacy, and more.",
 	"link": "https://research.kas.pa",
 	"logo": "https://kaspahub.org/assets/logos/kasparesearch.webp",
-	"category": ["Research"],
+	"category": "Research",
 	"features": ["reviewed", "socialmedia", "education"]
 },
 {
@@ -84,7 +84,7 @@
 	"description": "A workshop for Kaspa ecosystem coordination. A place to discuss and forge standards, protocols, tooling, wallets, applications, and the shared infrastructure being built on top of Kaspa.",
 	"link": "https://kas-smiths.org",
 	"logo": "https://kaspahub.org/assets/logos/kas-smiths.webp",
-	"category": ["Research"],
+	"category": "Research",
 	"features": ["reviewed", "socialmedia", "education"],
 	"added": 1783036800
 },
@@ -93,7 +93,7 @@
 	"description": "A community-driven Q&A platform for Kaspa, built on the open-source QPixel engine by Codidact, fostering knowledge sharing about Kaspa’s blockDAG, technology, and ecosystem.",
 	"link": "https://qa.kas.pa",
 	"logo": "https://kaspahub.org/assets/logos/qa.kas.pa.webp",
-	"category": ["Research"],
+	"category": "Research",
 	"features": ["reviewed", "socialmedia", "education"]
 },
 {
@@ -101,7 +101,7 @@
 	"description": "A wiki page for Kaspa, providing comprehensive documentation and information on the Kaspa blockDAG, its protocol, and ecosystem.",
 	"link": "https://wiki.kaspa.org",
 	"logo": "https://kaspahub.org/assets/logos/kaspawiki.webp",
-	"category": ["Research"],
+	"category": "Research",
 	"features": ["reviewed", "education"]
 },
 {
@@ -109,7 +109,7 @@
 	"description": "A community-driven social media platform for the Kaspa ecosystem, enabling users to share news, articles, X and YouTube content, and engage in forums with minimal moderation and personalized dashboards.",
 	"link": "https://kaspa.social",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.social.webp",
-	"category": ["Social"],
+	"category": "Social",
 	"features": ["reviewed", "socialmedia", "education"]
 },
 {
@@ -117,7 +117,7 @@
 	"description": "Personal website of Yonatan Sompolinsky featuring writings on coordination markets, blockchain philosophy, and Kaspa-related ideas.",
 	"link": "https://hashd.ag",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education"],
 	"added": 1775520000
 },
@@ -126,7 +126,7 @@
 	"description": "A news site publishing the latest Kaspa updates and research articles on protocol development, covenants, wallets, tokens, and ecosystem tools, with short explainers and videos.",
 	"link": "https://kaspa.news",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.news.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education"]
 },
 {
@@ -134,7 +134,7 @@
 	"description": "An independent, community-run plain-English educational guide to Kaspa’s blockDAG, GHOSTDAG consensus, technology, tokenomics, mining, history, roadmap, wallets, and ecosystem.",
 	"link": "https://hellokaspa.com",
 	"logo": "https://kaspahub.org/assets/logos/hellokaspa.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education"],
 	"added": 1798297573
 },
@@ -143,7 +143,7 @@
 	"description": "Educational platform and builder reference explaining Kaspa’s programmability stack in plain language, with guided tours, comparison matrix, live chain/repo status, and a verified ecosystem directory of projects.",
 	"link": "https://kasstacker.org",
 	"logo": "https://kaspahub.org/assets/logos/kasstacker.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education"],
 	"added": 1798296349
 },
@@ -152,7 +152,7 @@
 	"description": "The first Learn-to-Earn platform on Kaspa. Study Kaspa technology, earn Kaspa for completing quizzes and courses, get on-chain achievement proofs, and mint a KRC-721 diploma NFT when you finish.",
 	"link": "https://kaspa.university",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.university.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education"]
 },
 {
@@ -160,24 +160,15 @@
 	"description": "The premier Learn-to-Earn platform and education layer for crypto. Enables projects to deploy white-label academies with interactive courses, quizzes, token rewards on Kasplex L2, on-chain SBT diplomas, and NFT staking.",
 	"link": "https://lyceumprotocol.com",
 	"logo": "https://kaspahub.org/assets/logos/lyceumprotocol.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education"]
-},
-{
-	"name": "Geek Protocol",
-	"description": "Kaspa education and gaming built around Proof of Learning: free lessons, quizzes, daily challenges and brain games. Public alpha; no wallet needed to start.",
-	"link": "https://www.geekprotocol.xyz",
-	"logo": "https://kaspahub.org/assets/logos/geekprotocol.webp",
-	"category": ["Education"],
-	"features": ["gaming", "education"],
-	"added": 1795802230
 },
 {
 	"name": "Kaspa Pulse",
 	"description": "A free dashboard that adds up all of Kaspa in one place. Live DeFi TVL across both L2s, network hashrate, block reward, and holder behaviour.",
 	"link": "https://kaspapulse.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspapulse.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "education"],
 	"added": 1792343349
 },
@@ -186,7 +177,7 @@
 	"description": "Independent plain-English educational resource and research guide for Kaspa. Provides clear explanations of real-time Proof of Work, blockDAG, GHOSTDAG, current live network status (Crescendo 10 BPS), and more.",
 	"link": "https://kaspaexplained.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education"],
 	"added": 1778716800
 },
@@ -195,7 +186,7 @@
 	"description": "Open-source educational platform explaining Kaspa in plain language across beginner, crypto-native, and developer levels, covering blockDAG, origins, speed, tokenomics, and the network’s long-term design.",
 	"link": "https://learnkaspa.com",
 	"logo": "https://kaspahub.org/assets/logos/learnkaspa.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education"],
 	"added": 1788998400
 },
@@ -204,7 +195,7 @@
 	"description": "An independent Kaspa community platform featuring DAGKnight and GHOSTDAG protocol explainers, network upgrade tracking, live network analytics, interactive blockDAG visualizations, and blockchain comparisons.",
 	"link": "https://dagknight.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa-2.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education", "visualizer"]
 },
 {
@@ -212,7 +203,7 @@
 	"description": "Kaspa FAQ provides detailed answers on Kaspa cryptocurrency, covering wallet setup, exchanges, tokens, NFTs, and the ecosystem, designed for both beginners and seasoned crypto enthusiasts.",
 	"link": "https://www.kaspafaq.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspafaq.webp",
-	"category": ["Education"],
+	"category": "Education",
 	"features": ["reviewed", "education"]
 },
 {
@@ -220,7 +211,7 @@
 	"description": "Hebrew-language community site for the Israeli Kaspa community, offering articles, guides, news, and resources on Kaspa technology and ecosystem.",
 	"link": "https://kaspa.co.il",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Community"],
+	"category": "Community",
 	"features": ["reviewed", "education"]
 },
 {
@@ -228,7 +219,7 @@
 	"description": "Brazilian Kaspa community focused on creating educational content, tutorials, blog posts, and actively participating in real-life events and conferences.",
 	"link": "https://kaspaflow.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspaflow.webp",
-	"category": ["Community"],
+	"category": "Community",
 	"features": ["reviewed", "education", "videos", "education"]
 },
 {
@@ -236,7 +227,7 @@
 	"description": "Brazilian community website dedicated to Kaspa, covering technology, ecosystem, and community information about the world’s fastest decentralized cryptocurrency network.",
 	"link": "https://www.kaspabr.com.br",
 	"logo": "https://kaspahub.org/assets/logos/kaspabr.webp",
-	"category": ["Community"],
+	"category": "Community",
 	"features": ["reviewed", "education"],
 	"added": 1789862400
 },
@@ -245,7 +236,7 @@
 	"description": "A comprehensive Chinese-language resource introducing Kaspa, covering its technology, history, ecosystem, and key resources.",
 	"link": "https://buykas.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Community"],
+	"category": "Community",
 	"features": ["reviewed", "education"]
 },
 {
@@ -253,7 +244,7 @@
 	"description": "A platform providing on-chain analysis of the Kaspa network, featuring real-time data on hashrate, difficulty, transactions, supply, and addresses, with tools like HODL waves and UTXO analytics.",
 	"link": "https://www.kaspalytics.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspalytics.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics", "visualizer"]
 },
 {
@@ -261,7 +252,7 @@
 	"description": "AI-powered tool for real-time Kaspa market analysis, offering sentiment analysis, news summaries, predictive charting, and instant price movement notifications.",
 	"link": "https://kaspa-lens.com",
 	"logo": "https://kaspahub.org/assets/logos/kaslens.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -269,7 +260,7 @@
 	"description": "An independent real-time dashboard for Kaspa providing live price, market cap, supply metrics, mining data, hashrate, block rewards, stock-to-flow, currency conversions, and comparative insights.",
 	"link": "https://kasphub.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics", "calculator", "utilities", "education"]
 },
 {
@@ -277,7 +268,7 @@
 	"description": "Kaspa-first market intelligence and research platform offering real-time market context, network metrics, wallet intelligence, curated news, ecosystem analytics, and grounded AI assistant",
 	"link": "https://kaswatch.app",
 	"logo": "https://kaspahub.org/assets/logos/kaswatch.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"],
 	"added": 1798296320
 },
@@ -286,7 +277,7 @@
 	"description": "All-in-one Kaspa Token Hub offering token markets, live stats, and portfolio tracking for KRC20, KRC721, KNS, L2 and more.",
 	"link": "https://kashub.fyi",
 	"logo": "https://kaspahub.org/assets/logos/kashub.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"],
 	"added": 1783814400
 },
@@ -295,7 +286,7 @@
 	"description": "Data, discovery and alerts hub for Kaspa NFTs (KRC-721). Explore collections, view wallets, check live listings, rarity rankings, and statistics.",
 	"link": "https://kasnfthub.com",
 	"logo": "https://kaspahub.org/assets/logos/kasnfthub.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["verified", "analytics"],
 	"added": 1778025600
 },
@@ -304,16 +295,15 @@
 	"description": "A multi-chain DEX analytics platform by CoinGecko, offering real-time token prices, interactive charts, liquidity pool statistics, trading volumes, transaction tracking, and token discovery.",
 	"link": "https://www.geckoterminal.com/kaspa/pools",
 	"logo": "https://kaspahub.org/assets/logos/geckoterminal.webp",
-	"category": ["Analytics"],
-	"features": ["reviewed", "analytics"],
-	"added": 1798634146
+	"category": "Analytics",
+	"features": ["reviewed", "analytics"]
 },
 {
 	"name": "DefiLlama",
 	"description": "A comprehensive DeFi analytics platform tracking total value locked (TVL), protocol fees, revenue, DEX trading volumes, stablecoins, yields, and cross-chain liquidity across blockchain ecosystems.",
 	"link": "https://defillama.com/chain/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/defillama.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -321,7 +311,7 @@
 	"description": "A read-only Kaspa portfolio tracker that aggregates KAS, KCC-20 tokens, NFTs, and domain names across multiple wallets, featuring profit and loss analytics, cost basis tracking, customizable NFT galleries, and tax reports.",
 	"link": "https://kaspa.vision",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.vision.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["analytics"],
 	"added": 1798640297
 },
@@ -330,7 +320,7 @@
 	"description": "Tax files for Koinly & CoinTracker from Kaspa L1, Igra & Kasplex wallets. Covenant token data from our own node, token ID check, wallet lookup with NFTs, stablecoins and the Kaspa Directory.",
 	"link": "https://kaspa2.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa2.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"],
 	"added": 1796762885
 },
@@ -339,7 +329,7 @@
 	"description": "Kaspa Covenant & DeFi Explorer with real-time on-chain data, TVL, DEX volumes, covenant decoding, MEV tracking and analytics for Kaspa L1 and L2.",
 	"link": "https://www.kaspakaha.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspakaha.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"],
 	"added": 1785110400
 },
@@ -348,7 +338,7 @@
 	"description": "A Kaspa analytics and research platform offering on-chain indicators, market analysis, interactive charts, mining statistics, exchange reserves, whale activity, derivatives data, and ecosystem news.",
 	"link": "https://kaspadaily.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspadaily.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -356,7 +346,7 @@
 	"description": "KasNodes tracks Kaspa network nodes, providing performance metrics and geographic distribution data to monitor network health and decentralization for researchers and node operators.",
 	"link": "https://kasnodes.com",
 	"logo": "https://kaspahub.org/assets/logos/kasnodes.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics", "visualizer"]
 },
 {
@@ -364,7 +354,7 @@
 	"description": "An interactive visualization tool displaying accurate Kaspa network hashrate data, providing real-time insights and historical measurements since genesis.",
 	"link": "https://hashrate.kaspa.ws",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"],
 	"added": 1776643200
 },
@@ -373,7 +363,7 @@
 	"description": "A cryptocurrency mining platform offering real-time data, profitability calculators, market trends, and efficient hardware solutions, with support for Kaspa.",
 	"link": "https://miningnow.com/coins/kaspa/",
 	"logo": "https://kaspahub.org/assets/logos/miningnow.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["reviewed", "analytics", "mining", "calculator", "utilities"]
 },
 {
@@ -381,7 +371,7 @@
 	"description": "A real-time mining pool statistics aggregator for Proof-of-Work cryptocurrencies, providing live hashrate distribution, pool fees, miner counts and more",
 	"link": "https://miningpoolstats.stream/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/miningpoolstats.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["reviewed", "mining", "analytics", "utilities"],
 	"added": 1776643200
 },
@@ -390,7 +380,7 @@
 	"description": "Read-only tracker for public Kaspa addresses. Track any Kaspa address in real time, organize them like a portfolio, and explore on-chain activity with a fast, privacy-first experience.",
 	"link": "https://www.kasobs.app",
 	"logo": "https://kaspahub.org/assets/logos/kasobs.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["analytics"]
 },
 {
@@ -398,7 +388,7 @@
 	"description": "Multi-chain crypto portfolio tracker with advanced analytics, real-time insights, unified dashboard for all wallets, performance charts, and historical holdings visualization. Supports Kaspa, Kasplex, and soon Igra.",
 	"link": "https://coineo.app",
 	"logo": "https://kaspahub.org/assets/logos/coineo.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["analytics"]
 },
 {
@@ -406,7 +396,7 @@
 	"description": "A price-tracking and charting platform offering real-time cryptocurrency data, and interactive charts with technical indicators.",
 	"link": "https://www.tradingview.com",
 	"logo": "https://kaspahub.org/assets/logos/tradingview.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -414,7 +404,7 @@
 	"description": "A platform providing cryptocurrency prices, charts, market capitalizations, tools for technical analysis, derivatives data, and exchange information, acquired by Binance.",
 	"link": "https://coinmarketcap.com/currencies/kaspa/",
 	"logo": "https://kaspahub.org/assets/logos/coinmarketcap.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -422,7 +412,7 @@
 	"description": "A cryptocurrency data aggregator providing real-time prices, market analytics, customizable charts for performance comparison, and portfolio tracking tools.",
 	"link": "https://www.coingecko.com/en/coins/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/coingecko.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -430,7 +420,7 @@
 	"description": "An all-in-one price-tracking platform for cryptocurrency portfolio management, tracking wallets and exchanges, DeFi protocols, with analytics tools and calculators.",
 	"link": "https://coinstats.app/coins/kaspa/",
 	"logo": "https://kaspahub.org/assets/logos/coinstats.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -438,7 +428,7 @@
 	"description": "A price-tracking platform offering real-time cryptocurrency prices, charts, portfolio tracking, and overviews of market trends including top assets and liquidity monitoring.",
 	"link": "https://www.livecoinwatch.com/price/Kaspa-KAS",
 	"logo": "https://kaspahub.org/assets/logos/livecoinwatch.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -446,7 +436,7 @@
 	"description": "A platform delivering live cryptocurrency prices, charts, market data, options for customizing watchlists, and analysis of historical performance across exchanges and sectors.",
 	"link": "https://coincodex.com/crypto/kaspa/",
 	"logo": "https://kaspahub.org/assets/logos/coincodex.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -454,7 +444,7 @@
 	"description": "A platform offering comprehensive cryptocurrency data including prices, charts, market trends, trading volumes across exchanges, and an events calendar for market-related activities.",
 	"link": "https://www.coincarp.com/currencies/kaspa/",
 	"logo": "https://kaspahub.org/assets/logos/coincarp.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -462,7 +452,7 @@
 	"description": "A cryptocurrency data aggregator offering price-tracking, market capitalization rankings, global market analytics, blockchain metrics, fundraising insights, vesting schedules, and API for real-time and historical data.",
 	"link": "https://cryptorank.io/price/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/cryptorank.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -470,7 +460,7 @@
 	"description": "A cryptocurrency market research aggregator providing data from numerous markets, including prices, charts, market capitalizations, and detailed coin information via API.",
 	"link": "https://coinpaprika.com/coin/kas-kaspa/",
 	"logo": "https://kaspahub.org/assets/logos/coinpaprika.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -478,7 +468,7 @@
 	"description": "A market data platform tracking derivatives, options, spot markets, order flow, liquidity, with tools like liquidation heatmaps and indicators.",
 	"link": "https://www.coinglass.com/currencies/KAS",
 	"logo": "https://kaspahub.org/assets/logos/coinglass.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -486,7 +476,7 @@
 	"description": "A cryptocurrency platform providing real-time prices, charts, market cap data, top gainers, new activities, global metrics like volume and dominance, and customizable sorting tools.",
 	"link": "https://dropstab.com/coins/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/dropstab.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -494,7 +484,7 @@
 	"description": "A cryptocurrency media and market data platform providing live crypto prices, interactive charts, market capitalizations, trading volumes, exchange benchmarks, industry news, and research.",
 	"link": "https://www.coindesk.com/price/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/coindesk.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -502,7 +492,7 @@
 	"description": "A full-stack onchain data platform that transforms raw blockchain data into institutional-grade intelligence with standardized financial metrics for blockchains, DeFi protocols, and tokenized assets.",
 	"link": "https://tokenterminal.com",
 	"logo": "https://kaspahub.org/assets/logos/tokenterminal.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"],
 	"added": 1792433173
 },
@@ -511,7 +501,7 @@
 	"description": "A cryptocurrency data platform providing live prices, charts, market data, analytics, and market overviews with metrics like cap, volume, and dominance.",
 	"link": "https://messari.io/project/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/messari.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -519,7 +509,7 @@
 	"description": "A cryptocurrency data platform offering real-time prices, ratings, market cap rankings, charts, trading volumes for spot and derivatives, dominance metrics, and global open interest data.",
 	"link": "https://tokeninsight.com/en/coins/kaspa/overview",
 	"logo": "https://kaspahub.org/assets/logos/tokeninsight.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -527,7 +517,7 @@
 	"description": "A cryptocurrency investment price-tracking platform that connects assets from wallets and exchanges for unified monitoring, real-time prices, custom notifications, and performance analytics tools, acquired by eToro.",
 	"link": "https://delta.app/en/crypto/kaspa/",
 	"logo": "https://kaspahub.org/assets/logos/delta.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -535,7 +525,7 @@
 	"description": "A cryptocurrency data platform providing real-time prices, market caps, percentage changes, global market data, top gainers/losers, exchange volumes, and market trend charts.",
 	"link": "https://coinranking.com/coin/V8GxkwWow+kaspa-kas",
 	"logo": "https://kaspahub.org/assets/logos/coinranking.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -543,7 +533,7 @@
 	"description": "A cryptocurrency data platform providing live prices, charts, market cap rankings, real-time data across exchanges, global metrics, and tracking with customizable time periods.",
 	"link": "https://coincheckup.com/coins/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/coincheckup.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -551,7 +541,7 @@
 	"description": "A cryptocurrency data platform providing market cap, price, volume data, price change indicators across time frames, trend graphs, and customizable filters for market analytics.",
 	"link": "https://thecoindetective.com/coin/Kaspa/11710",
 	"logo": "https://kaspahub.org/assets/logos/thecoindetective.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -559,7 +549,7 @@
 	"description": "A price-tracking platform offering live prices, market capitalization rankings, trading volume, real-time updates, percentage changes, market overviews, top gainers and losers.",
 	"link": "https://www.coinlore.com/coin/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/coinlore.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -567,7 +557,7 @@
 	"description": "A platform providing real-time prices, market capitalizations, trading volumes, 24-hour changes, exchange volumes, dominance index, and API for data access.",
 	"link": "https://coincap.io/assets/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/coincap.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -575,7 +565,7 @@
 	"description": "A cryptocurrency platform focused on analytics, prices, changes, volumes, market caps in customizable tables, high-volume tracking, and a non-custodial multi-wallet app with privacy features.",
 	"link": "https://p.cash/en/coins/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/pcash.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "analytics"]
 },
 {
@@ -583,7 +573,7 @@
 	"description": "A beginner-friendly AI tool for Kaspa users, offering clear guidance on wallets, mining, tools, and crypto basics, drawing from trusted and verified resources.",
 	"link": "https://mykai.app",
 	"logo": "https://kaspahub.org/assets/logos/kai.webp",
-	"category": ["Artificial Intelligence"],
+	"category": "AI",
 	"features": ["verified", "ai"],
 	"added": 1784678400
 },
@@ -592,7 +582,7 @@
 	"description": "AI agent marketplace on Kaspa L1 for building, hiring, or selling agents that handle trading, research, content, analytics, and other tasks, with on-chain escrow, capped allowances, and KGRID bonding.",
 	"link": "https://kasgrid.com",
 	"logo": "https://kaspahub.org/assets/logos/kasgrid.webp",
-	"category": ["Artificial Intelligence"],
+	"category": "AI",
 	"features": ["ai"],
 	"added": 1797521035
 },
@@ -601,7 +591,7 @@
 	"description": "Pay-per-call marketplace for AI agents and services settled directly on Kaspa using x402 and Toccata covenants.",
 	"link": "https://www.kaspa-402.org",
 	"logo": "https://kaspahub.org/assets/logos/kaspa-402.webp",
-	"category": ["Artificial Intelligence"],
+	"category": "AI",
 	"features": ["development", "ai"],
 	"added": 1784592000
 },
@@ -610,7 +600,7 @@
 	"description": "Spending limits for AI agents, enforced on-chain. Each agent gets its own vault, a Kaspa covenant that caps what it can spend per payment and per period. Even with the agent's key, an over-budget payment is blocked by the covenant.",
 	"link": "https://lamaz-dev.github.io/plafond/",
 	"logo": "https://kaspahub.org/assets/logos/plafond.webp",
-	"category": ["Artificial Intelligence"],
+	"category": "AI",
 	"features": ["development", "ai"],
 	"added": 1797170148
 },
@@ -619,7 +609,7 @@
 	"description": "Open protocol for cryptographic spending limits and delegated grants for autonomous AI agents on Kaspa. Limits are compiled into covenant scripts so consensus rejects out-of-bound spends.",
 	"link": "https://www.wardaprotocol.com",
 	"logo": "https://kaspahub.org/assets/logos/wardaprotocol.webp",
-	"category": ["Artificial Intelligence"],
+	"category": "AI",
 	"features": ["development", "ai"],
 	"added": 1789074000
 },
@@ -628,7 +618,7 @@
 	"description": "Pay-per-prompt AI service. Access powerful text and image generation models anonymously. No subscription needed, no account required. Pay only for what you use, with support for crypto and card payments.",
 	"link": "https://nano-gpt.com",
 	"logo": "https://kaspahub.org/assets/logos/nano-gpt.webp",
-	"category": ["Artificial Intelligence"],
+	"category": "AI",
 	"features": ["reviewed", "ai"]
 },
 {
@@ -636,15 +626,15 @@
 	"description": "Advanced Kaspa Block Explorer providing real-time block and transaction details, top addresses, miner insights, network metrics, node statistics and more.",
 	"link": "https://kaspa.stream",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.stream.webp",
-	"category": ["Block Explorers"],
-	"features": ["reviewed", "blockExplorer"]
+	"category": "Block Explorers",
+	"features": ["reviewed", "blockExplorer", "popular"]
 },
 {
 	"name": "Kaspa Explorer",
 	"description": "An open-source block explorer allowing querying addresses, blocks, and transactions, including KRC-20 token transactions, providing essential on-chain data.",
 	"link": "https://explorer.kaspa.org",
 	"logo": "https://kaspahub.org/assets/logos/kaspaexplorer.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -652,7 +642,7 @@
 	"description": "Covenant and smart coin explorer for Kaspa. Tracks coin events with full history preservation, script decoder for post-Toccata opcodes including ZK verification, and SilverScript contract recognition.",
 	"link": "https://kascov.io",
 	"logo": "https://kaspahub.org/assets/logos/kascov.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "blockExplorer"],
 	"added": 1785186000
 },
@@ -661,7 +651,7 @@
 	"description": "Covenant explorer for Kaspa that discovers and tracks KCC20 tokens and smart coins on mainnet, helping projects gain visibility in the growing covenant-based ecosystem.",
 	"link": "https://kasvio.network",
 	"logo": "https://kaspahub.org/assets/logos/kasvio.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "blockExplorer", "visualizer"],
 	"added": 1791579600
 },
@@ -670,7 +660,7 @@
 	"description": "An open-source, community-developed, multi-indexer block explorer for Kaspa, designed to be best-in-class, with support for L1 data, KRC20 tokens, KRC721 NFTs, and KNS domains.",
 	"link": "https://kaspaexplorer.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa-explorer.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -678,7 +668,7 @@
 	"description": "A super lightweight, fully open-source Kaspa BlockDAG explorer for searching transactions, blocks, and addresses. Features live TPS, BPS, hashrate, top miners, rich list, and real-time network stats.",
 	"link": "https://kascan.io",
 	"logo": "https://kaspahub.org/assets/logos/kascan.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "blockExplorer"],
 	"added": 1777507200
 },
@@ -687,7 +677,7 @@
 	"description": "KaspaCoin is home to Kaspa Live, an interactive BlockDAG explorer for Mainnet and Testnet 14. Watch blocks arrive live, then open a block to see its transactions and direct parents.",
 	"link": "https://kaspacoin.info/kaspa-live/",
 	"logo": "https://kaspahub.org/assets/logos/kaspacoin.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "visualizer", "blockExplorer"],
 	"added": 1795119762
 },
@@ -696,7 +686,7 @@
 	"description": "Interactive Kaspa Graph Inspector that lets users fly through six glass-built districts or switch to a live graph view. Floating cubes represent real Kaspa mainnet blocks with lines showing parent connections.",
 	"link": "https://blockdag.city",
 	"logo": "https://kaspahub.org/assets/logos/blockdag.city.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "visualizer", "blockExplorer"],
 	"added": 1795803297
 },
@@ -705,7 +695,7 @@
 	"description": "Real-time Kaspa BlockDAG explorer providing live blocks, transactions, addresses, network statistics, hashrate monitoring, and an immersive 360° DAG visualization streamed directly from a full node.",
 	"link": "https://www.kaspatrol.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspatrol.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "blockExplorer"],
 	"added": 1782604800
 },
@@ -714,7 +704,7 @@
 	"description": "A modern Kaspa block explorer offering real-time network stats, wallet and transaction monitoring, market data, and whale watcher for top addresses.",
 	"link": "https://kassandra.fyi",
 	"logo": "https://kaspahub.org/assets/logos/kassandra.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -722,7 +712,7 @@
 	"description": "A multi-chain block explorer supporting Kaspa mainnet, offering transaction and address lookups, recommended transaction fees, market data, and developer APIs powered by Crypto APIs.",
 	"link": "https://blockexplorer.one/kaspa/mainnet",
 	"logo": "https://kaspahub.org/assets/logos/blockexplorer.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -730,7 +720,7 @@
 	"description": "An open-source block explorer for Kasplex Layer 2 on Kaspa, by Blockscout, enabling searches for transactions, smart contract verification, address analysis, and network activity tracking.",
 	"link": "https://explorer.kasplex.org",
 	"logo": "https://kaspahub.org/assets/logos/explorer.kasplex.org.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "layer2", "blockExplorer"]
 },
 {
@@ -738,7 +728,7 @@
 	"description": "An open-source block explorer for Igra Layer 2 on Kaspa, by Blockscout, enabling searches for transactions, smart contract verification, address analysis, and network activity tracking.",
 	"link": "https://explorer.igralabs.com",
 	"logo": "https://kaspahub.org/assets/logos/igralabs.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "layer2", "blockExplorer"],
 	"added": 1780099200
 },
@@ -747,7 +737,7 @@
 	"description": "DagScan is a comprehensive block explorer for Igra Layer 2, offering real-time data on tokens, pools, and dApps, including price history, market caps, and pool analytics.",
 	"link": "https://www.dagscan.xyz",
 	"logo": "https://kaspahub.org/assets/logos/dagscan.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "layer2", "blockExplorer"]
 },
 {
@@ -755,7 +745,7 @@
 	"description": "A comprehensive Kaspa explorer providing real-time data on blocks, transactions, and addresses, with support for KRC20 tokens.",
 	"link": "https://www.kasplore.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "blockExplorer", "visualizer"]
 },
 {
@@ -763,7 +753,7 @@
 	"description": "A platform for Kaspa network interaction, offering a DM Slider to send messages with KAS, a mempool visualizer, and energy trading simulations with real-time network stats like transactions and blocks per second.",
 	"link": "https://www.lookintokaspa.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["reviewed", "blockExplorer"]
 },
 {
@@ -771,7 +761,7 @@
 	"description": "KaspaDash is an app for exploring KRC-20 tokens on Kaspa, featuring a token directory and a dashboard for portfolio management and transaction tracking using the Kasware wallet.",
 	"link": "https://krc-20.org",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["blockExplorer"]
 },
 {
@@ -779,7 +769,7 @@
 	"description": "A Kaspa blockDAG Explorer providing real-time insight into transactions, wallets, tokens, and domains on the decentralized ledger for easy network monitoring.",
 	"link": "https://kaspahub.org/explorer/",
 	"logo": "https://kaspahub.org/assets/logos/kaspahub.webp",
-	"category": ["Block Explorers"],
+	"category": "Block Explorers",
 	"features": ["verified", "blockExplorer"]
 },
 {
@@ -787,7 +777,7 @@
 	"description": "A two-way KAS-EVM bridge for seamless $KAS transfers between Kaspa Layer 1 and Kasplex Layer 2, enabling DeFi and smart contract interactions with fast, low-fee transactions.",
 	"link": "https://kasbridge-evm.kaspafoundation.org",
 	"logo": "https://kaspahub.org/assets/logos/kurve.webp",
-	"category": ["DeFi"],
+	"category": "DeFi",
 	"features": ["reviewed", "bridge"]
 },
 {
@@ -795,7 +785,7 @@
 	"description": "A two-way bridge for Kaspa tokens, enabling seamless KRC-20 to ERC-20 transfers between Kaspa L1 and Kasplex L2, with FROST threshold signatures for security and support for project onboarding.",
 	"link": "https://katbridge.com",
 	"logo": "https://kaspahub.org/assets/logos/katbridge.webp",
-	"category": ["DeFi"],
+	"category": "DeFi",
 	"features": ["reviewed", "bridge"]
 },
 {
@@ -803,7 +793,7 @@
 	"description": "The first decentralized bridge for Kaspa <> Ethereum, powered by Dymension in a trust-minimized multisig mint-and-burn design.",
 	"link": "https://portal.dymension.xyz/bridge/transfer?sourceId=kaspa&destinationId=ethereum",
 	"logo": "https://kaspahub.org/assets/logos/dymension.webp",
-	"category": ["DeFi"],
+	"category": "DeFi",
 	"features": ["bridge"]
 },
 {
@@ -811,7 +801,7 @@
 	"description": "Bridge bringing USDT from Ethereum and BNB Chain to Kaspa as native kUSDT, with seamless KasPool swaps for KAS/kUSDT and full redeemability back to EVM chains.",
 	"link": "https://trestly.io",
 	"logo": "https://kaspahub.org/assets/logos/trestly.webp",
-	"category": ["Stablecoins"],
+	"category": "Stablecoins",
 	"features": ["reviewed", "stablecoin", "bridge", "dex", "noKyc", "swap"],
 	"added": 1794310006
 },
@@ -820,7 +810,7 @@
 	"description": "A Kaspa-based protocol enabling crypto holders to spend and borrow against their assets without selling, offering a seamless card for instant payments and loans while retaining ownership.",
 	"link": "https://kyocard.app",
 	"logo": "https://kaspahub.org/assets/logos/kyocard.app.webp",
-	"category": ["Crypto Cards"],
+	"category": "Crypto Cards",
 	"features": ["cryptoCard"]
 },
 {
@@ -828,7 +818,7 @@
 	"description": "Permissionless decentralized limit order book on Kaspa for KCC-20 tokens. Every order is a covenant UTXO enforced on-chain with no admin keys.",
 	"link": "https://kob.kaspa.ag",
 	"logo": "https://kaspahub.org/assets/logos/kob.webp",
-	"category": ["DEX"],
+	"category": "DEX",
 	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1794515268
 },
@@ -837,7 +827,7 @@
 	"description": "DEX aggregator and exchange for Kaspa that finds the best swap prices across exchanges, shares arbitrage profits with users, and keeps full self-custody.",
 	"link": "https://www.braidswap.com",
 	"logo": "https://kaspahub.org/assets/logos/braidswap.webp",
-	"category": ["DEX"],
+	"category": "DEX",
 	"features": ["dex", "noKyc", "swap"],
 	"added": 1792246149
 },
@@ -846,7 +836,7 @@
 	"description": "A native Kaspa Layer 1 launchpad and decentralized exchange, offering bonding-curve token launches and permanently locked automated market maker (AMM) trading.",
 	"link": "https://kron.technology",
 	"logo": "https://kaspahub.org/assets/logos/kron.webp",
-	"category": ["DEX"],
+	"category": "DEX",
 	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1785099600
 },
@@ -855,7 +845,7 @@
 	"description": "A permissionless fair-launch launchpad on Kaspa built entirely from Kaspa covenants. Tokens climb a bonding curve and graduate into an ownerless pool.",
 	"link": "https://www.kforge.xyz",
 	"logo": "https://kaspahub.org/assets/logos/kforge.webp",
-	"category": ["DEX"],
+	"category": "DEX",
 	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1788728400
 },
@@ -864,7 +854,7 @@
 	"description": "DEX and launchpad on Kaspa powered by open-source SilverScript contracts, supporting KCC20-to-KCC20 swaps, fully on-chain order book, and permissionless liquidity provision.",
 	"link": "https://shuqa.io",
 	"logo": "https://kaspahub.org/assets/logos/shuqa.webp",
-	"category": ["DEX"],
+	"category": "DEX",
 	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1797166171
 },
@@ -873,7 +863,7 @@
 	"description": "A covenant-based DEX and KCC-20 launchpad on Kaspa L1, designed for non-custodial token swaps, liquidity pools, liquidity locking, and bonding-curve launches.",
 	"link": "https://daggertrade.com",
 	"logo": "https://kaspahub.org/assets/logos/daggertrade.webp",
-	"category": ["DEX"],
+	"category": "DEX",
 	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1798639392
 },
@@ -882,7 +872,7 @@
 	"description": "A noncustodial token launchpad and decentralized exchange on Kaspa. Tokens start on a bonding curve and automatically move to a liquidity pool when 80% of the supply is sold. Creators set their own buy and sell fees and keep 80% of the fees their token generates on Gazbi.",
 	"link": "https://gazbi.fun",
 	"logo": "https://kaspahub.org/assets/logos/gazbi.webp",
-	"category": ["DEX"],
+	"category": "DEX",
 	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1796752300
 },
@@ -891,7 +881,7 @@
 	"description": "Fair-launch launchpad and permissionless DEX for KCC-20 tokens on Kaspa, featuring zero creator allocation, no mint authority, anti-snipe protection, and rules enforced by covenants.",
 	"link": "https://katon.trade",
 	"logo": "https://kaspahub.org/assets/logos/katon.webp",
-	"category": ["DEX"],
+	"category": "DEX",
 	"features": ["launchpad", "dex", "noKyc", "swap"],
 	"added": 1796747128
 },
@@ -900,7 +890,7 @@
 	"description": "The first order book (CLOB) DEX on Kaspa, MEV-resistant with cross-chain liquidity, atomic composability, and fully on-chain features. Building initially on Igra Labs L2 for smart contracts (transitioning to native vProgs later).",
 	"link": "https://aporia.exchange",
 	"logo": "https://kaspahub.org/assets/logos/aporiaexchange.webp",
-	"category": ["DEX"],
+	"category": "DEX",
 	"features": ["dex", "layer2", "noKyc", "swap"]
 },
 {
@@ -908,7 +898,7 @@
 	"description": "Decentralized name service on Kaspa using covenants for consensus-unique .k names with trustless ownership proofs.",
 	"link": "https://dotk.name",
 	"logo": "https://kaspahub.org/assets/logos/dotk.webp",
-	"category": ["Web3 Identity"],
+	"category": "Web3 Identity",
 	"features": ["reviewed", "dapp"],
 	"added": 1789419600
 },
@@ -917,7 +907,7 @@
 	"description": "Decentralized covenant-backed .kaspa names on Kaspa with consensus-enforced ownership, transfers, and on-chain marketplace.",
 	"link": "https://kaspaname.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspaname.webp",
-	"category": ["Web3 Identity"],
+	"category": "Web3 Identity",
 	"features": ["reviewed", "dapp"],
 	"added": 1789160400
 },
@@ -926,7 +916,7 @@
 	"description": "Name service on Kaspa, enabling secure, scalable domain name and arbitrary text inscription for personalized digital identities and asset management.",
 	"link": "https://app.knsdomains.org",
 	"logo": "https://kaspahub.org/assets/logos/kns.webp",
-	"category": ["Web3 Identity"],
+	"category": "Web3 Identity",
 	"features": ["reviewed", "dapp"]
 },
 {
@@ -934,7 +924,7 @@
 	"description": "Decentralized name service on the Igra Layer 2, enabling permanent or renewable .igra domains as ERC-721 NFTs with on-chain SVG artwork, wallet resolution, and marketplace trading.",
 	"link": "https://insdomains.org",
 	"logo": "https://kaspahub.org/assets/logos/insdomains.webp",
-	"category": ["Web3 Identity"],
+	"category": "Web3 Identity",
 	"features": ["layer2", "dapp"],
 	"added": 1780099200
 },
@@ -943,7 +933,7 @@
 	"description": "Kaspa-native crowdfunded hunts platform. Post hunts, back with KAS in on-chain escrow, claim tasks, and let referees verify for payout.",
 	"link": "https://staghunt.app",
 	"logo": "https://kaspahub.org/assets/logos/staghunt.app.webp",
-	"category": ["dApps"],
+	"category": "dApps",
 	"features": ["reviewed", "dapp"],
 	"added": 1784494800
 },
@@ -952,7 +942,7 @@
 	"description": "A peer-to-peer, encrypted messaging protocol and application built on Kaspa, fully open-source and decentralized.",
 	"link": "https://kasia.fyi",
 	"logo": "https://kaspahub.org/assets/logos/kasia.webp",
-	"category": ["dApps"],
+	"category": "dApps",
 	"features": ["reviewed", "dapp"]
 },
 {
@@ -960,7 +950,7 @@
 	"description": "All-in-one Kaspa app for encrypted chats, on-chain posts, wallet payments, usernames, and games. No accounts - your public key is your identity.",
 	"link": "https://www.kdigitalfreedom.app",
 	"logo": "https://kaspahub.org/assets/logos/k.webp",
-	"category": ["dApps"],
+	"category": "dApps",
 	"features": ["reviewed", "dapp", "socialmedia"]
 },
 {
@@ -968,7 +958,7 @@
 	"description": "A decentralized microblogging platform on Kaspa, leveraging censorship-resistant technology for secure, transparent, and low-cost social interactions with open-source development.",
 	"link": "https://k-social.network",
 	"logo": "https://kaspahub.org/assets/logos/kaspa-black.webp",
-	"category": ["dApps"],
+	"category": "dApps",
 	"features": ["reviewed", "dapp", "socialmedia"]
 },
 {
@@ -976,7 +966,7 @@
 	"description": "A decentralized messenger on the Kaspa network with end-to-end encrypted private messages, groups, channels, and a dedicated SDK for building decentralized applications.",
 	"link": "https://kaspeak.net",
 	"logo": "https://kaspahub.org/assets/logos/kaspeak.webp",
-	"category": ["dApps"],
+	"category": "dApps",
 	"features": ["reviewed", "dapp", "socialmedia"]
 },
 {
@@ -984,7 +974,7 @@
 	"description": "Decentralized messaging app for teams and communities offering end-to-end encrypted private chats, channels, and file sharing. Identities and message commitments live on Kaspa; operators are incentivized via Bittensor subnet.",
 	"link": "https://komms.app",
 	"logo": "https://kaspahub.org/assets/logos/komms.webp",
-	"category": ["dApps"],
+	"category": "dApps",
 	"features": ["dapp"],
 	"added": 1798314503
 },
@@ -993,7 +983,7 @@
 	"description": "Decentralized messaging and authentication app on Kaspa. Fully encrypted with no phone number or personal data required. Includes Auth Gateway for passwordless wallet login on websites.",
 	"link": "https://kbeam.app",
 	"logo": "https://kaspahub.org/assets/logos/kbeam.webp",
-	"category": ["dApps"],
+	"category": "dApps",
 	"features": ["dapp"],
 	"added": 1777939200
 },
@@ -1002,7 +992,7 @@
 	"description": "A utility platform for mass KAS distributions on the Kaspa network, allowing projects, creators, communities, and teams to send rewards to multiple wallet addresses in one transaction flow.",
 	"link": "https://kasdistro.com",
 	"logo": "https://kaspahub.org/assets/logos/kasdistro.webp",
-	"category": ["Utilities"],
+	"category": "Utilities",
 	"features": ["reviewed", "dapp"],
 	"added": 1791493200
 },
@@ -1011,7 +1001,7 @@
 	"description": "A Kaspa subscription platform where creators sell access to photos and videos, set their own price, and get paid directly by fans.",
 	"link": "https://kaskama.com",
 	"logo": "https://kaspahub.org/assets/logos/kaskama.webp",
-	"category": ["Social"],
+	"category": "Social",
 	"features": ["dapp"],
 	"added": 1790726400
 },
@@ -1020,7 +1010,7 @@
 	"description": "On-chain event ticketing on Kaspa where tickets are covenant-bound assets. Event organisers deploy tickets and attendees buy and hold them fully on-chain, with a trustless, chain-verified frontend and API.",
 	"link": "https://kticket.danieliyahu.com",
 	"logo": "https://kaspahub.org/assets/logos/kticket.webp",
-	"category": ["dApps"],
+	"category": "dApps",
 	"features": ["dapp"],
 	"added": 1792343349
 },
@@ -1029,7 +1019,7 @@
 	"description": "An all-or-nothing crowdfunding platform on Kaspa L1, using on-chain covenants to lock KAS pledges, release funds to creators when funding goals are met, and enable refunds to backers otherwise.",
 	"link": "https://kaspledge.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspledge.webp",
-	"category": ["dApps"],
+	"category": "dApps",
 	"features": ["dapp"],
 	"added": 1798639373
 },
@@ -1038,7 +1028,7 @@
 	"description": "A non-custodial workspace for Kaspa featuring a covenant-based Safe with delayed withdrawals and an independent alarm key, plus Escrow, Marketplace, wallet, encrypted sync, and recovery tools.",
 	"link": "https://kaspaforge.org",
 	"logo": "https://kaspahub.org/assets/logos/kaspaforge.webp",
-	"category": ["Security"],
+	"category": "Security",
 	"features": ["dapp"],
 	"added": 1784322000
 },
@@ -1047,7 +1037,7 @@
 	"description": "Trustless escrow and atomic swaps on Kaspa using SilverScript covenants. Supports KAS & KRC-20 escrows, time-locked vaults, and on-chain reputation with no admin keys.",
 	"link": "https://daglock.com",
 	"logo": "https://kaspahub.org/assets/logos/daglock.webp",
-	"category": ["Escrow"],
+	"category": "Escrow",
 	"features": ["dapp"],
 	"added": 1782518400
 },
@@ -1056,7 +1046,7 @@
 	"description": "An open-source, permissionless lottery platform on Kaspa L1 using SilverScript covenants. Supports KAS and KCC-20 tokens, including kUSDT, with verifiable on-chain draws, automated payouts, refunds, and zero platform fees.",
 	"link": "https://win.kaspay.top",
 	"logo": "https://kaspahub.org/assets/logos/kaspay.webp",
-	"category": ["Gambling"],
+	"category": "Gambling",
 	"features": ["dapp", "gambling"],
 	"added": 1798648811
 },
@@ -1065,7 +1055,7 @@
 	"description": "Kaspa-native binary prediction market protocol for crypto, sports, and weather markets. Uses on-chain covenants for parimutuel pools, native KAS stakes, and oracle-witnessed settlement.",
 	"link": "https://www.komarkets.io",
 	"logo": "https://kaspahub.org/assets/logos/komarkets.webp",
-	"category": ["Gambling"],
+	"category": "Gambling",
 	"features": ["dapp", "gambling"],
 	"added": 1780876800
 },
@@ -1074,7 +1064,7 @@
 	"description": "Peer-to-peer wagering app on Kaspa. Create bets with friends on sports, UFC, or any event. Both parties have to agree on the outcome. Loser pays winner directly.",
 	"link": "https://betabuddy.netlify.app",
 	"logo": "https://kaspahub.org/assets/logos/betabuddy.webp",
-	"category": ["Gambling"],
+	"category": "Gambling",
 	"features": ["dapp", "gambling"],
 	"added": 1781222400
 },
@@ -1083,7 +1073,7 @@
 	"description": "Non-custodial 1v1 even-or-odd betting game on Kaspa. Two players pick secret numbers; the sum's parity decides the winner who takes the pot via trustless on-chain covenant escrow with automatic refunds.",
 	"link": "https://kasodds.com",
 	"logo": "https://kaspahub.org/assets/logos/kasodds.webp",
-	"category": ["Gambling"],
+	"category": "Gambling",
 	"features": ["reviewed", "dapp", "gambling"],
 	"added": 1790121600
 },
@@ -1092,7 +1082,7 @@
 	"description": "P2P wagered chess on Kaspa with non-custodial 2-of-3 escrow, zero platform fees, and winner-takes-the-pot payouts. Optional on-chain move anchoring.",
 	"link": "https://dagmate.org",
 	"logo": "https://kaspahub.org/assets/logos/dagmate.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["dapp", "gaming"],
 	"added": 1789516800
 },
@@ -1101,7 +1091,7 @@
 	"description": "An interactive live mainnet visualizer and community game on Kaspa where users contribute $KAS to bounce a virtual ball across a world map by country, generating high volumes of transactions that pay miners.",
 	"link": "https://kaspong.live",
 	"logo": "https://kaspahub.org/assets/logos/kaspong.webp",
-	"category": ["Visualizers"],
+	"category": "Visualizers",
 	"features": ["reviewed", "dapp", "visualizer"],
 	"added": 1798315441
 },
@@ -1110,7 +1100,7 @@
 	"description": "Real-time visualization of Kaspa's BlockDAG and transaction flow where users can boost network throughput to thousands of TPS by sending KAS to the fuel wallet and watch live high-performance activity.",
 	"link": "https://kaspadrome.xyz",
 	"logo": "https://kaspahub.org/assets/logos/kaspadrome.webp",
-	"category": ["Visualizers"],
+	"category": "Visualizers",
 	"features": ["reviewed", "dapp", "visualizer"],
 	"added": 1776211200
 },
@@ -1119,7 +1109,7 @@
 	"description": "A decentralized P2P file storage system built on the Kaspa BlockDAG, enabling encrypted, permanent file uploads to transaction payloads with free downloads and low miner fees.",
 	"link": "https://arkiv.fyi",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Storage"],
+	"category": "Storage",
 	"features": ["reviewed", "dapp"]
 },
 {
@@ -1127,7 +1117,7 @@
 	"description": "Decentralized email service for Kaspa using wallet addresses as identities. Send emails with on-chain proof, reward random top miners (1 KAS per message).",
 	"link": "https://www.kasmail.org",
 	"logo": "https://kaspahub.org/assets/logos/kasmail.webp",
-	"category": ["Social"],
+	"category": "Social",
 	"features": ["dapp"],
 	"added": 1779408000
 },
@@ -1136,7 +1126,7 @@
 	"description": "Browser-based IDE for writing, compiling, and deploying SilverScript smart contracts on Kaspa.",
 	"link": "https://silverscriptstudio.com",
 	"logo": "https://kaspahub.org/assets/logos/silverscriptstudio.webp",
-	"category": ["Dev Tools"],
+	"category": "Dev Tools",
 	"features": ["reviewed", "development"],
 	"added": 1779062400
 },
@@ -1145,7 +1135,7 @@
 	"description": "Open-source local-first toolkit and IDE for building, simulating, and testing Kaspa transactions and SilverScript contracts.",
 	"link": "https://hardkas.dev",
 	"logo": "https://kaspahub.org/assets/logos/hardkas.webp",
-	"category": ["Dev Tools"],
+	"category": "Dev Tools",
 	"features": ["reviewed", "development"],
 	"added": 1793701215
 },
@@ -1154,7 +1144,7 @@
 	"description": "A Kaspa wallet authentication SDK for integrating wallet-based login into dApps, featuring TypeScript packages, Vue and React components, and backend session verification with SQLite or PostgreSQL.",
 	"link": "https://www.ghostlinksdk.com",
 	"logo": "https://kaspahub.org/assets/logos/ghostlinksdk.webp",
-	"category": ["Dev Tools"],
+	"category": "Dev Tools",
 	"features": ["development"],
 	"added": 1798636476
 },
@@ -1163,7 +1153,7 @@
 	"description": "An open-source identity SDK for browser-based applications, featuring encrypted local identity storage, Kaspa address management, cryptographic message signing, and customizable authentication interfaces.",
 	"link": "https://www.ghostid.dev",
 	"logo": "https://kaspahub.org/assets/logos/ghostid.webp",
-	"category": ["Dev Tools"],
+	"category": "Dev Tools",
 	"features": ["development"],
 	"added": 1798637116
 },
@@ -1172,7 +1162,7 @@
 	"description": "A decentralized compute infrastructure built on Kaspa, enabling nodes to execute deterministic jobs and submit cryptographic proofs of computation for verifiable, trust-minimized work.",
 	"link": "https://kascompute.org",
 	"logo": "https://kaspahub.org/assets/logos/kascompute.webp",
-	"category": ["Dev Tools"],
+	"category": "Dev Tools",
 	"features": ["development"]
 },
 {
@@ -1180,7 +1170,7 @@
 	"description": "Ed25519-signed KCC-20 & KRC-20 risk, genesis provenance, and 2-hop wallet origin API + MCP server (11 tools) backed by a sovereign rusty-kaspa v2.1.0 L1 node.",
 	"link": "https://kcc20oracle.org",
 	"logo": "https://kaspahub.org/assets/logos/kcc20oracle.webp",
-	"category": ["Dev Tools"],
+	"category": "Dev Tools",
 	"features": ["development"],
 	"added": 1797520851
 },
@@ -1189,7 +1179,7 @@
 	"description": "A named, liable Kaspa oracle that signs facts in public and settles covenants. Verifiable, refundable attestations for prices, events, and on-chain settlement.",
 	"link": "https://koracle.xyz",
 	"logo": "https://kaspahub.org/assets/logos/koracle.webp",
-	"category": ["Dev Tools"],
+	"category": "Dev Tools",
 	"features": ["development"],
 	"added": 1788901200
 },
@@ -1198,7 +1188,7 @@
 	"description": "An embeddable 3D visualization comparing Kaspa’s BlockDAG with traditional blockchains, featuring real-time animations, glass-morphism design, and customizable themes to illustrate Kaspa’s performance and scalability.",
 	"link": "https://chainvsdag.com",
 	"logo": "https://kaspahub.org/assets/logos/chainvsdag.webp",
-	"category": ["Visualizers"],
+	"category": "Visualizers",
 	"features": ["reviewed", "development", "visualizer"]
 },
 {
@@ -1206,7 +1196,7 @@
 	"description": "NOWNodes provides affordable blockchain developer APIs, offering access to over 100 blockchain RPC nodes and block explorers, including Kaspa, Ethereum, Bitcoin, and more.",
 	"link": "https://nownodes.io",
 	"logo": "https://kaspahub.org/assets/logos/nownodes.webp",
-	"category": ["Dev Tools"],
+	"category": "Dev Tools",
 	"features": ["reviewed", "development"]
 },
 {
@@ -1214,7 +1204,7 @@
 	"description": "A crypto casino centered on Kaspa, built so the casino can power further ecosystem growth through events, marketing, and tools.",
 	"link": "https://gembl.fun",
 	"logo": "https://kaspahub.org/assets/logos/gembl.webp",
-	"category": ["Gambling"],
+	"category": "Gambling",
 	"features": ["gambling"],
 	"added": 1791554949
 },
@@ -1223,7 +1213,7 @@
 	"description": "Decentralized no-limit Texas Hold'em poker on Kaspa for up to 6 players, with collaborative encrypted deck shuffling and on-chain pot vault.",
 	"link": "https://poks.tiene.dev",
 	"logo": "https://kaspahub.org/assets/logos/poks.webp",
-	"category": ["Gambling"],
+	"category": "Gambling",
 	"features": ["gambling"],
 	"added": 1795256748
 },
@@ -1232,7 +1222,7 @@
 	"description": "A living UTXO virtual pet on Kaspa. Hatch, feed, play with, breed, and trade unique pixel-art pets through on-chain interactions.",
 	"link": "https://kaspet.app",
 	"logo": "https://kaspahub.org/assets/logos/kaspet.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["gaming"],
 	"added": 1795258911
 },
@@ -1241,7 +1231,7 @@
 	"description": "A collection of classic arcade games built on Kaspa BlockDAG, where high scores and leaderboards are stored directly on-chain using Kaspa transactions.",
 	"link": "https://kasplay.fun",
 	"logo": "https://kaspahub.org/assets/logos/kasplay.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["reviewed", "gaming"]
 },
 {
@@ -1249,7 +1239,7 @@
 	"description": "Arcade platform with pinball tables, retro games, and head-to-head P2P play settled via Kaspa transactions and covenants.",
 	"link": "https://www.kaspaarcade.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspaarcade.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["reviewed", "gaming"],
 	"added": 1790888400
 },
@@ -1258,7 +1248,7 @@
 	"description": "Kaspa-universe Mario-style WASM platformer. Play as $SLOW the Bitcoin Turtle and other champions in browser-based levels.",
 	"link": "https://slowlikebtc.com/game",
 	"logo": "https://kaspahub.org/assets/logos/slowlikebtc.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["reviewed", "gaming"],
 	"added": 1781395200
 },
@@ -1267,7 +1257,7 @@
 	"description": "Free browser-based multiplayer drift racing game with 60-second races, live arenas up to 8 players, replay-verified scores, and KAS prizes.",
 	"link": "https://kaspadrift.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspadrift.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["gaming"],
 	"added": 1797004308
 },
@@ -1276,7 +1266,7 @@
 	"description": "Browser game where you run across the real Kaspa daily price chart. Jump crashes, grab coins, and reach the moon.",
 	"link": "https://kaspa-price-runner.pages.dev",
 	"logo": "https://kaspahub.org/assets/logos/kaspa-price-runner.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["reviewed", "gaming"],
 	"added": 1783814400
 },
@@ -1285,7 +1275,7 @@
 	"description": "Pixel-art Flappy Bird-style game powered by Kaspa where high scores are saved on the BlockDAG, users compete on the leaderboard, and set profiles.",
 	"link": "https://kaspas-flight.web.app",
 	"logo": "https://kaspahub.org/assets/logos/kaspasflight.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["reviewed", "gaming"],
 	"added": 1776211200
 },
@@ -1294,16 +1284,25 @@
 	"description": "A real-world treasure hunt on Kaspa where users place hidden $KAS drops marked by physical weatherproof markers with unique codes.",
 	"link": "https://kasfinder.com/info.html",
 	"logo": "https://kaspahub.org/assets/logos/kasfinder.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["gaming"],
 	"added": 1784592000
+},
+{
+	"name": "Geek Protocol",
+	"description": "Kaspa education and gaming built around Proof of Learning: free lessons, quizzes, daily challenges and brain games. Public alpha; no wallet needed to start.",
+	"link": "https://www.geekprotocol.xyz",
+	"logo": "https://kaspahub.org/assets/logos/geekprotocol.webp",
+	"category": "Education",
+	"features": ["gaming", "education"],
+	"added": 1795802230
 },
 {
 	"name": "KasPixel",
 	"description": "A collaborative canvas where users connect their KasWare wallet, pay for pixels, and place them to create community art, inspired by Reddit’s r/place, highlighting Kaspa’s fast transaction speeds.",
 	"link": "https://kaspixel.xyz",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["reviewed", "gaming"]
 },
 {
@@ -1311,7 +1310,7 @@
 	"description": "A fun, retro-style arcade game where real Kaspa transactions appear as incoming missiles raining down on a city.",
 	"link": "https://tx-missile-command.com",
 	"logo": "https://kaspahub.org/assets/logos/tx-missile-command.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["reviewed", "gaming"]
 },
 {
@@ -1319,7 +1318,7 @@
 	"description": "Peer-to-peer competitive gaming wager platform on Kaspa with trustless on-chain escrow, oracle-verified results, and instant KAS payouts.",
 	"link": "https://www.kaspabattle.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspabattle.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["gaming"],
 	"added": 1795894617
 },
@@ -1328,7 +1327,7 @@
 	"description": "A playable meme coin on Kaspa. Tap the coin, build a pixel-art city one Peep-grade at a time, click, upgrade, automate, and buy $PEEPS - a coin you can actually play.",
 	"link": "https://pixel-peeps.com",
 	"logo": "https://kaspahub.org/assets/logos/pixel-peeps.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["gaming"],
 	"added": 1787346000
 },
@@ -1337,7 +1336,7 @@
 	"description": "Fan-made arcade for the Kaspa community: 9 mini-games (roulette, blackjack, slots, crash, mines, plinko, dice, wheel of fortune, price prediction) using virtual chips, no real money involved.",
 	"link": "https://claude.ai/code/artifact/a42eeace-edcb-4e11-b57e-a1fc677e598d",
 	"logo": "https://kaspahub.org/assets/logos/kasino.webp",
-	"category": ["Gaming"],
+	"category": "Gaming",
 	"features": ["gaming"],
 	"added": 1788814800
 },
@@ -1346,7 +1345,7 @@
 	"description": "Memecoin launchpad on Kaspa. Create, discover, and trade KCC20 tokens with bonding curve and AMM mechanics powered by covenants.",
 	"link": "https://kasparocket.fun",
 	"logo": "https://kaspahub.org/assets/logos/kasparocket.webp",
-	"category": ["DeFi"],
+	"category": "DeFi",
 	"features": ["launchpad"],
 	"added": 1785186000
 },
@@ -1355,7 +1354,7 @@
 	"description": "Native Kaspa token launchpad using KCC-20 covenants. Launch tokens with sealed supply, trade on a fair bonding curve, and graduate to a locked liquidity pool.",
 	"link": "https://app.kasseal.com",
 	"logo": "https://kaspahub.org/assets/logos/kasseal.webp",
-	"category": ["DeFi"],
+	"category": "DeFi",
 	"features": ["launchpad"],
 	"added": 1791814149
 },
@@ -1364,25 +1363,16 @@
 	"description": "Non-custodial launchpad for Solana, Base, BNB Chain, Robinhood Chain and Kaspa, with native Kaspa support via KasForge for bonding-curve token launches and trading.",
 	"link": "https://kasforge.tech",
 	"logo": "https://kaspahub.org/assets/logos/kasforge.webp",
-	"category": ["DeFi"],
+	"category": "DeFi",
 	"features": ["launchpad"],
 	"added": 1792246149
-},
-{
-	"name": "Kaspafun",
-	"description": "Non-custodial launchpad for tokens on Kaspa, and Robinhood Chain, supporting native curves, KRC-20s, and EVM launches approved through your wallet.",
-	"link": "https://kaspafun.xyz",
-	"logo": "https://kaspahub.org/assets/logos/kaspafun.webp",
-	"category": ["DeFi"],
-	"features": ["launchpad"],
-	"added": 1790974800
 },
 {
 	"name": "Kaskad",
 	"description": "A decentralized lending and borrowing platform on Kaspa, enabling users to borrow stablecoins like USDT or USDC using $KAS as collateral, with real-time oracle pricing and flexible loan management.",
 	"link": "https://www.kaskad.app",
 	"logo": "https://kaspahub.org/assets/logos/kaskad.webp",
-	"category": ["Loans"],
+	"category": "Loans",
 	"features": ["reviewed", "layer2", "lending"]
 },
 {
@@ -1390,7 +1380,7 @@
 	"description": "A Kaspa mining and hardware platform offering a zero-fee solo mining pool, cross-platform miner management software, Android mining, open-source ESP32 lottery miners, and custom 3D-printed Kaspa collectibles.",
 	"link": "https://overbuildlabs.com",
 	"logo": "https://kaspahub.org/assets/logos/overbuildlabs.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["reviewed", "marketplace", "mining"],
 	"added": 1780012800
 },
@@ -1399,7 +1389,7 @@
 	"description": "Trustless digital goods marketplace on Kaspa for buying and selling files like music, books, datasets, prompts, and software with no middleman, using atomic swaps via hash time-lock contracts and encryption.",
 	"link": "https://kas.hashwick.org",
 	"logo": "https://kaspahub.org/assets/logos/hashwick.webp",
-	"category": ["Marketplaces"],
+	"category": "Marketplaces",
 	"features": ["marketplace"],
 	"added": 1797004831
 },
@@ -1408,7 +1398,7 @@
 	"description": "A merchandise shop selling Kaspa-themed clothing, supporting community marketing funds and promoting Kaspa adoption through apparel.",
 	"link": "https://www.rockthekaspa.com",
 	"logo": "https://kaspahub.org/assets/logos/rockthekaspa.webp",
-	"category": ["Marketplaces"],
+	"category": "Marketplaces",
 	"features": ["marketplace"]
 },
 {
@@ -1416,7 +1406,7 @@
 	"description": "Online marketplace where customers can purchase products using KAS, helping bring Kaspa payments into real-world commerce.",
 	"link": "https://kaspabuy.shop",
 	"logo": "https://kaspahub.org/assets/logos/kaspabuy.webp",
-	"category": ["Marketplaces"],
+	"category": "Marketplaces",
 	"features": ["marketplace"]
 },
 {
@@ -1424,7 +1414,7 @@
 	"description": "Hand-poured, unique collectible Kaspa coins in silver, copper/tin alloy, bronze, and more. Limited numbered editions, double-sided designs, and custom patina options. Accepts only $KAS payments",
 	"link": "https://kascoin.shop",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Marketplaces"],
+	"category": "Marketplaces",
 	"features": ["marketplace"]
 },
 {
@@ -1432,7 +1422,7 @@
 	"description": "High-quality, durable Kaspa-themed T-shirts, polos, and hoodies for men and women, available in sizes S-5XL, featuring a wide range of designs from trendy to minimalistic.",
 	"link": "https://kaspashirts.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspashirts.webp",
-	"category": ["Marketplaces"],
+	"category": "Marketplaces",
 	"features": ["marketplace"]
 },
 {
@@ -1440,7 +1430,7 @@
 	"description": "Print-on-demand store with Bitcoin $SLOW & Kaspa-themed clothing, accessories, & decor, inspired by Kaspa founder’s pet turtle, promoting community & crypto awareness.",
 	"link": "https://slowlikebtc.printify.me",
 	"logo": "https://kaspahub.org/assets/logos/slowmerch.webp",
-	"category": ["Marketplaces"],
+	"category": "Marketplaces",
 	"features": ["marketplace"]
 },
 {
@@ -1448,7 +1438,7 @@
 	"description": "World’s leading Web3 travel company. Travala.com is a pioneering crypto-native online travel agency that enables users to book millions of hotels, flights, tours, and activities worldwide using Kaspa.",
 	"link": "https://www.travala.com",
 	"logo": "https://kaspahub.org/assets/logos/travala.webp",
-	"category": ["Travel"],
+	"category": "Travel",
 	"features": ["reviewed", "marketplace", "popular"]
 },
 {
@@ -1456,7 +1446,7 @@
 	"description": "Crypto clothing shop offering Kaspa-themed apparel and merchandise including tees, hoodies, sweatshirts, and stickers featuring green branding and GHOSTDAG-inspired designs.",
 	"link": "https://poolpartynodes.com/kaspa-merch/",
 	"logo": "https://kaspahub.org/assets/logos/poolpartynodes.webp",
-	"category": ["Marketplaces"],
+	"category": "Marketplaces",
 	"features": ["marketplace"]
 },
 {
@@ -1464,25 +1454,33 @@
 	"description": "A global crypto-powered marketplace for purchasing gift cards, mobile top-ups, prepaid cards, and digital products using cryptocurrencies. Offers access to brands across e-commerce, gaming, entertainment, travel, and everyday shopping.",
 	"link": "https://www.coinsbee.com",
 	"logo": "https://kaspahub.org/assets/logos/coinsbee.webp",
-	"category": ["Marketplaces"],
+	"category": "Marketplaces",
 	"features": ["marketplace"],
 	"added": 1798298250
+},
+{
+	"name": "Bitmain",
+	"description": "Leading manufacturer of cryptocurrency mining hardware, offering high-performance ASIC miners, mining infrastructure solutions, profitability calculators, and technical support.",
+	"link": "https://www.bitmain.com",
+	"logo": "https://kaspahub.org/assets/logos/bitmain.webp",
+	"category": "Marketplaces",
+	"features": ["mining"]
 },
 {
 	"name": "IceRiver",
 	"description": "Leading manufacturer of high-performance ASIC miners specialized for Kaspa’s kHeavyHash algorithm, also producing miners for other algorithms, with hardware sales and professional mining farm hosting services.",
 	"link": "https://www.iceriver.io/product-category/kas/",
 	"logo": "https://kaspahub.org/assets/logos/iceriver.webp",
-	"category": ["Marketplaces"],
-	"features": ["mining", "marketplace"]
+	"category": "Marketplaces",
+	"features": ["mining"]
 },
 {
 	"name": "Project Hash",
 	"description": "Online store for ASIC miners, including Kaspa (kHeavyHash) machines, with the full delivered price shown before you pay. We ship to your door or host your machine at our site in Texas. You choose the pool, and what you mine goes to your own wallet.",
 	"link": "https://projecthash.net/asic-miners/kaspa/",
 	"logo": "https://kaspahub.org/assets/logos/projecthash.webp",
-	"category": ["Marketplaces"],
-	"features": ["mining", "calculator", "marketplace"],
+	"category": "Marketplaces",
+	"features": ["mining"],
 	"added": 1797705370
 },
 {
@@ -1490,7 +1488,7 @@
 	"description": "A privacy-focused crypto marketplace for buying and selling physical goods, digital items, NFTs, and services. Features walletless checkout, low fees, non-custodial escrow and stablecoin pricing.",
 	"link": "https://cryptocornershop.com",
 	"logo": "https://kaspahub.org/assets/logos/cryptocornershop.webp",
-	"category": ["Marketplaces"],
+	"category": "Marketplaces",
 	"features": ["marketplace"],
 	"added": 1782950400
 },
@@ -1499,7 +1497,7 @@
 	"description": "The first fully on-chain job platform on Kaspa, offering smart contract escrow, KAS payouts, DAO-based disputes, and a censorship-resistant reputation system for trustless hiring.",
 	"link": "https://www.proofofworks.com",
 	"logo": "https://kaspahub.org/assets/logos/proofofworks.webp",
-	"category": ["Jobs"],
+	"category": "Jobs",
 	"features": ["reviewed", "layer2", "marketplace", "jobs"]
 },
 {
@@ -1507,7 +1505,7 @@
 	"description": "Real-time decentralization solo mining platform and PNN (Peer-to-Node Network) for Kaspa. Enables fee-less solo mining by connecting miners directly to personal or community-hosted bridges/nodes.",
 	"link": "https://rkstratum.rustykaspa.org",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["reviewed", "mining"],
 	"added": 1779321600
 },
@@ -1516,7 +1514,7 @@
 	"description": "Kaspa shared mining pool and dashboard. Track machines, contributions, and payouts using only your public wallet address. Features 0.6% PROP fee, automatic payouts, and stratum endpoint for ASICs.",
 	"link": "https://kaspahub.net",
 	"logo": "https://kaspahub.org/assets/logos/kaspahub.net.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["mining"],
 	"added": 1795120993
 },
@@ -1525,7 +1523,7 @@
 	"description": "A Kaspa mining pool offering PPLNS and SOLO payout systems with a low fee, designed for efficient and reliable mining rewards.",
 	"link": "https://kaspa-pool.org",
 	"logo": "https://kaspahub.org/assets/logos/kaspapool.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["reviewed", "mining"]
 },
 {
@@ -1533,7 +1531,7 @@
 	"description": "A GPU/ASIC mining pool with PPLNS and SOLO modes supporting Kaspa. Offers every 2-hour payouts, Nicehash compatibility, and advanced rig monitoring tools.",
 	"link": "https://2miners.com",
 	"logo": "https://kaspahub.org/assets/logos/2miners.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["reviewed", "mining"]
 },
 {
@@ -1541,7 +1539,7 @@
 	"description": "A leading mining pool supporting Kaspa with FPPS, PPS, PPLNS payouts. Features merged mining capabilities, global servers, and user-friendly interface.",
 	"link": "https://www.f2pool.com",
 	"logo": "https://kaspahub.org/assets/logos/f2pool.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["reviewed", "mining"]
 },
 {
@@ -1549,7 +1547,7 @@
 	"description": "An altcoin pool for GPU/ASIC miners with PPLNS/SOLO modes for Kaspa. Includes auto-switching ports for profitability and Nicehash compatibility.",
 	"link": "https://k1pool.com/pool/kaspa",
 	"logo": "https://kaspahub.org/assets/logos/k1pool.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["reviewed", "mining"]
 },
 {
@@ -1557,7 +1555,7 @@
 	"description": "A cryptocurrency mining pool offering low fees, frequent promotions including zero-fee periods, and global servers for efficient mining.",
 	"link": "https://www.whalepool.com/coin/KAS",
 	"logo": "https://kaspahub.org/assets/logos/whalepool.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["mining"],
 	"added": 1780185600
 },
@@ -1566,7 +1564,7 @@
 	"description": "Cryptocurrency mining pool that uses machine learning to optimize efficiency, reduce stale shares, and improve performance, with real-time tracking dashboards, low fees, and daily payouts.",
 	"link": "https://kekpool.com",
 	"logo": "https://kaspahub.org/assets/logos/kekpool.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["mining"],
 	"added": 1794513479
 },
@@ -1575,7 +1573,7 @@
 	"description": "A low-fee Kaspa mining pool offering PPLNS and SOLO modes with ZKas merge-mining on the same hashrate. Features no signup, daily payouts, support for kHeavyHash ASICs, and transparent verifiable fees.",
 	"link": "https://pool.rabidmining.com/kas",
 	"logo": "https://kaspahub.org/assets/logos/rabidmining.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["mining"],
 	"added": 1797771214
 },
@@ -1584,7 +1582,7 @@
 	"description": "A mining pool supporting Kaspa with PPS+ and SOLO payout schemes. Features stable payouts, dual mining support, complete anonymity, and compatibility with various miners and OS.",
 	"link": "https://pool.kryptex.com/kas",
 	"logo": "https://kaspahub.org/assets/logos/kryptex.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["mining"]
 },
 {
@@ -1592,7 +1590,7 @@
 	"description": "A GPU mining pool with PPLNS and SOLO modes for Kaspa. Features global servers for low latency, auto difficulty adjustment, and no transaction fees on payouts.",
 	"link": "https://woolypooly.com/en/coin/kas",
 	"logo": "https://kaspahub.org/assets/logos/woolypooly.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["mining"]
 },
 {
@@ -1600,7 +1598,7 @@
 	"description": "An all-in-one pool with PPS+, PPLNS, SOLO options for Kaspa mining. Provides hourly payouts, smart mining features, and additional financial services like loans.",
 	"link": "https://www.viabtc.com",
 	"logo": "https://kaspahub.org/assets/logos/viabtc.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["reviewed", "mining"]
 },
 {
@@ -1608,7 +1606,15 @@
 	"description": "A multi-location Kaspa mining pool with PPS+, PROP, and SOLO payouts. Features per-rig stats, TLS encryption, email alerts, configurable payouts, and support for ASICs like IceRiver and Bitmain KS3.",
 	"link": "https://kaspa.herominers.com",
 	"logo": "https://kaspahub.org/assets/logos/herominers.webp",
-	"category": ["Mining"],
+	"category": "Mining",
+	"features": ["mining"]
+},
+{
+	"name": "Mining Rig Rentals",
+	"description": "A cryptocurrency hashrate marketplace allowing users to rent mining power or earn by renting out their rigs, with flexible pool selection, real-time monitoring, and rental management tools.",
+	"link": "https://www.miningrigrentals.com/rigs/kheavyhash",
+	"logo": "https://kaspahub.org/assets/logos/miningrigrentals.webp",
+	"category": "Mining",
 	"features": ["mining"]
 },
 {
@@ -1616,7 +1622,7 @@
 	"description": "The first NFT marketplace built on Kaspa Layer 1. Enables creating, launching, and trading NFT collections where ownership, royalties, and platform fees are enforced on-chain by covenants.",
 	"link": "https://rareloom.io",
 	"logo": "https://kaspahub.org/assets/logos/rareloom.webp",
-	"category": ["NFTs"],
+	"category": "NFTs",
 	"features": ["nft"],
 	"added": 1795117914
 },
@@ -1625,7 +1631,7 @@
 	"description": "The first NFT protocol native to Kaspa. Enables deploying, minting, and trading NFTs with real image pixels, video, and audio inscribed directly into the Kaspa BlockDAG.",
 	"link": "https://kasgenesiszero.com",
 	"logo": "https://kaspahub.org/assets/logos/kasranks.webp",
-	"category": ["NFTs"],
+	"category": "NFTs",
 	"features": ["reviewed", "nft"],
 	"added": 1779408000
 },
@@ -1634,7 +1640,7 @@
 	"description": "Non custodial Kaspa payment gateway for merchants (Pay Links, QR POS, WooCommerce, Shopify, Direct KAS and instant USDC/USDT payouts), HTTP 402 pay per call APIs, real time L1 webhooks, and AI agent MCP tools.",
 	"link": "https://kasgate.app",
 	"logo": "https://kaspahub.org/assets/logos/kasgate.webp",
-	"category": ["Payment Gateway"],
+	"category": "Payment Gateway",
 	"features": ["reviewed", "payments", "pointOfSale", "onlinePayments"],
 	"added": 1796752322
 },
@@ -1644,7 +1650,7 @@
 	"link": "https://kas.coffee",
 	"logo": "https://kaspahub.org/assets/logos/kascoffee.webp",
 	"category": "Donations",
-	"features": ["reviewed", "payments", "onlinePayments", "donations"]
+	"features": ["reviewed", "payments", "onlinePayments", "donations", "popular"]
 },
 {
 	"name": "Kaspa Links",
@@ -1678,7 +1684,7 @@
 	"description": "A Kaspa-native subscription and membership payment solution using Layer 1 covenants, enabling users to purchase and renew memberships with $KAS while retaining ownership of access passes in their wallets.",
 	"link": "https://kaspass.app",
 	"logo": "https://kaspahub.org/assets/logos/kaspass.webp",
-	"category": ["Payments"],
+	"category": "Payments",
 	"features": ["payments"],
 	"added": 1798637877
 },
@@ -1687,7 +1693,7 @@
 	"description": "The world’s first decentralized, open-source point-of-sale solution built on Kaspa, enabling instant, secure, non-custodial payments for merchants and users.",
 	"link": "https://github.com/Kasway-Tech/pos",
 	"logo": "https://kaspahub.org/assets/logos/kasway.webp",
-	"category": ["Payments"],
+	"category": "Payments",
 	"features": ["reviewed", "payments", "openSource", "pointOfSale"]
 },
 {
@@ -1695,7 +1701,7 @@
 	"description": "A professional point-of-sale platform for retail and online businesses to accept cryptocurrency payments directly to their wallet, with real-time on-chain verification.",
 	"link": "https://posonchain.vercel.app",
 	"logo": "https://kaspahub.org/assets/logos/onchainpos.webp",
-	"category": ["Payments"],
+	"category": "Payments",
 	"features": ["reviewed", "payments", "development", "pointOfSale"]
 },
 {
@@ -1769,7 +1775,7 @@
 	"description": "An independent, open-source research initiative exploring optional financial privacy for native KAS through a shielded domain, without introducing a new token or relying on custodians.",
 	"link": "https://kpi.cash",
 	"logo": "https://kaspahub.org/assets/logos/kpi.webp",
-	"category": ["Privacy"],
+	"category": "Privacy",
 	"features": ["reviewed", "privacy"],
 	"added": 1794313156
 },
@@ -1778,7 +1784,7 @@
 	"description": "Decentralized, overcollateralized stablecoin (KSD) on Kaspa, backed by $KAS and secured by a first-of-its-kind PoW miner-voted oracle to enable native DeFi.",
 	"link": "https://kaspadollar.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspadollar.webp",
-	"category": ["Stablecoins"],
+	"category": "Stablecoins",
 	"features": ["reviewed", "stablecoin"],
 	"added": 1794311187
 },
@@ -1787,7 +1793,7 @@
 	"description": "A video platform powered by $KAS micropayments that lets creators earn Kaspa through tipping, channel subscriptions, engagement, and paid videos.",
 	"link": "https://kasshi.io",
 	"logo": "https://kaspahub.org/assets/logos/kasshi.webp",
-	"category": ["Social"],
+	"category": "Social",
 	"features": ["reviewed", "socialmedia"],
 	"added": 1772209527
 },
@@ -1796,7 +1802,7 @@
 	"description": "A music and podcast platform. Artists publish while keeping full rights and receive direct listener tips via Ko-fi, PayPal, Patreon, or other cryptos, with 0% taken by the platform.",
 	"link": "https://kasette.app",
 	"logo": "https://kaspahub.org/assets/logos/kasette.webp",
-	"category": ["Social"],
+	"category": "Social",
 	"features": ["socialmedia"],
 	"added": 1796747844
 },
@@ -1805,7 +1811,7 @@
 	"description": "The Kaspa Super-App (Tap-To-Tip). All-in-one platform for social networking, instant tipping, DeFi, AI tools, gaming, marketplace, and more - powered by Kaspa for fast, low-fee transactions.",
 	"link": "https://tttz.xyz",
 	"logo": "https://kaspahub.org/assets/logos/ttt.webp",
-	"category": ["Social"],
+	"category": "Social",
 	"features": ["reviewed", "socialmedia"]
 },
 {
@@ -1813,7 +1819,7 @@
 	"description": "Kaspa-powered streaming platform, enabling creators to stream live, earn tips, and share clips using Livepeer’s decentralized video infrastructure.",
 	"link": "https://vivoor.xyz",
 	"logo": "https://kaspahub.org/assets/logos/vivoor.webp",
-	"category": ["Social"],
+	"category": "Social",
 	"features": ["reviewed", "socialmedia"]
 },
 {
@@ -1821,7 +1827,7 @@
 	"description": "One-click installer to run a full Kaspa node. Makes running a node accessible for non-technical users with background operation, auto-start, and live network counter.",
 	"link": "https://mykai.dev",
 	"logo": "https://kaspahub.org/assets/logos/mykai.webp",
-	"category": ["Utilities"],
+	"category": "Utilities",
 	"features": ["verified", "utilities"],
 	"added": 1778716800
 },
@@ -1830,7 +1836,7 @@
 	"description": "Verifiable decentralized web publishing and storage platform. Publish websites, apps, and files with stable links served by community nodes, featuring cryptographic verification and private data options.",
 	"link": "https://kaspacell.cloud",
 	"logo": "https://kaspahub.org/assets/logos/kaspacell.webp",
-	"category": ["Storage"],
+	"category": "Storage",
 	"features": ["utilities"],
 	"added": 1796067216
 },
@@ -1839,7 +1845,7 @@
 	"description": "The first job board for Kaspa-based payments. Browse jobs, post work, find talent, and get paid in KAS.",
 	"link": "https://kaspajobs.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspero.webp",
-	"category": ["Jobs"],
+	"category": "Jobs",
 	"features": ["reviewed", "utilities"]
 },
 {
@@ -1847,7 +1853,7 @@
 	"description": "Web browser and Web3 gateway that unifies standard web browsing, peer-to-peer mesh discovery, identity management, on-device local node hosting, and native Kaspa wallet utilities.",
 	"link": "https://kaspabrowser.xyz",
 	"logo": "https://kaspahub.org/assets/logos/kaspabrowser.webp",
-	"category": ["Utilities"],
+	"category": "Utilities",
 	"features": ["utilities"],
 	"added": 1789862400
 },
@@ -1856,7 +1862,7 @@
 	"description": "Digital engagement micropayment platform on Kaspa where sponsors can fund verified participation and users can earn $KAS for engaging with sponsored content.",
 	"link": "https://microrewards.io",
 	"logo": "https://kaspahub.org/assets/logos/microrewards.webp",
-	"category": ["Earning"],
+	"category": "Earning",
 	"features": ["earning", "utilities"],
 	"added": 1796748895
 },
@@ -1865,7 +1871,7 @@
 	"description": "A community initiative for reporting and investigating security incidents on Kaspa, with public reports, status tracking, and efforts to trace funds and alert exchanges and authorities.",
 	"link": "https://kaspasecuritycenter.com",
 	"logo": "https://kaspahub.org/assets/logos/kaspasecuritycenter.webp",
-	"category": ["Security"],
+	"category": "Security",
 	"features": ["reviewed", "security", "utilities"]
 },
 {
@@ -1873,7 +1879,7 @@
 	"description": "Client-side encrypted password and media vault running entirely in the browser. Uses AES-256-GCM with 2-factor encryption (master password + wallet key), backed up as permanent transaction payloads on the Kaspa BlockDAG.",
 	"link": "https://kassword.com",
 	"logo": "https://kaspahub.org/assets/logos/kasranks.webp",
-	"category": ["Security"],
+	"category": "Security",
 	"features": ["reviewed", "utilities"],
 	"added": 1779408000
 },
@@ -1882,7 +1888,7 @@
 	"description": "Trustless proof-of-existence platform on Kaspa. Permanently timestamp any file on the BlockDAG using client-side SHA-256 hashing with no accounts or uploads required.",
 	"link": "https://kasproof.com",
 	"logo": "https://kaspahub.org/assets/logos/kasranks.webp",
-	"category": ["Notarization"],
+	"category": "Notarization",
 	"features": ["reviewed", "utilities"],
 	"added": 1777334400
 },
@@ -1891,7 +1897,7 @@
 	"description": "A lightweight, open-source service to inscribe and verify digital signatures on Kaspa's Layer-1, enabling proof of existence for documents, videos, and more, without wallet connection.",
 	"link": "https://kasprove.pages.dev",
 	"logo": "https://kaspahub.org/assets/logos/kasprove.webp",
-	"category": ["Notarization"],
+	"category": "Notarization",
 	"features": ["reviewed", "utilities"]
 },
 {
@@ -1899,7 +1905,7 @@
 	"description": "A tool to test if your Kaspa node is publicly accessible via P2P-gRPC, ensuring proper configuration for P2P connectivity in the Kaspa network.",
 	"link": "https://kaspa.host",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Utilities"],
+	"category": "Utilities",
 	"features": ["reviewed", "utilities"]
 },
 {
@@ -1907,7 +1913,7 @@
 	"description": "A tool to suggest labels for Kaspa wallet addresses, which, upon approval, are published in the Kaspa API and Explorer to identify key addresses in the ecosystem.",
 	"link": "https://labels.kaspa.ws",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Utilities"],
+	"category": "Utilities",
 	"features": ["reviewed", "utilities"]
 },
 {
@@ -1915,7 +1921,7 @@
 	"description": "A comprehensive tool for tracking Kaspa's price, converting currencies, simulating investments, and monitoring live rates and portfolio performance.",
 	"link": "https://kasview.netlify.app",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Analytics"],
+	"category": "Analytics",
 	"features": ["reviewed", "calculator", "utilities"]
 },
 {
@@ -1923,15 +1929,15 @@
 	"description": "Kaspa Breakeven Calculator computes breakeven points for Kaspa mining or investments, helping users assess profitability with cost and revenue inputs.",
 	"link": "https://kas-breakeven-calc.vercel.app",
 	"logo": "https://kaspahub.org/assets/logos/vercel.webp",
-	"category": ["Mining"],
-	"features": ["reviewed", "calculator", "utilities"]
+	"category": "Mining",
+	"features": ["reviewed", "mining", "calculator", "calculator"]
 },
 {
 	"name": "Kaspa Mining Calculator",
 	"description": "A straightforward Kaspa mining profitability calculator that estimates net cost, daily/weekly/monthly profits in USD and KAS coins, expected block finds, and more.",
 	"link": "https://kaspacalc.net",
 	"logo": "https://kaspahub.org/assets/logos/kaspa.webp",
-	"category": ["Mining"],
+	"category": "Mining",
 	"features": ["reviewed", "calculator", "utilities"]
 },
 {
@@ -1939,7 +1945,7 @@
 	"description": "Telegram bot that watches any Kaspa address and messages you when KAS comes in or goes out. Name each address, set a minimum amount, check balances with the USD value.",
 	"link": "https://t.me/ChainChimeBot",
 	"logo": "https://kaspahub.org/assets/logos/chainchime.webp",
-	"category": ["Telegram Bot"],
+	"category": "Telegram Bot",
 	"features": ["reviewed", "utilities", "telegram"],
 	"added": 1798638902
 },
@@ -1948,7 +1954,7 @@
 	"description": "Web3-enabled desktop operating system that runs entirely in your browser. Features a modern desktop interface, Kaspa integration via built-in wallet, file explorer, app store, and tools for building custom dApps.",
 	"link": "https://github.com/deokman420/KasOS",
 	"logo": "https://kaspahub.org/assets/logos/kasos.webp",
-	"category": ["Utilities"],
+	"category": "Utilities",
 	"features": ["reviewed", "utilities"]
 },
 {
@@ -1956,7 +1962,7 @@
 	"description": "A decentralized ride-booking service on the Kaspa blockDAG, enabling users to pay with Kaspa for instant payments, low transaction fees, and trustless peer-to-peer transactions between riders and drivers.",
 	"link": "https://kaspataxi.kasperience.xyz",
 	"logo": "https://kaspahub.org/assets/logos/kaspataxi.webp",
-	"category": ["Travel"],
+	"category": "Travel",
 	"features": ["jobs", "utilities"]
 },
 {
@@ -2288,7 +2294,7 @@
 	"description": "Telegram bot for fast trading of Kaspa KCC-20 tokens across multiple venues with buy, sell, limit orders, and automation.",
 	"link": "https://t.me/Daggerkcc20bot",
 	"logo": "https://kaspahub.org/assets/logos/daggertrade.webp",
-	"category": ["Telegram Bot"],
+	"category": "Telegram Bot",
 	"features": ["reviewed", "wallet", "tokens", "telegram"],
 	"added": 1792352572
 },
@@ -2297,7 +2303,7 @@
 	"description": "Everyday gateway to Kaspa that turns WhatsApp and Telegram into a $KAS wallet. Send KAS via phone number, address or .k name, buy airtime & data, pay bills and access everyday services directly in chat.",
 	"link": "https://www.mykasapp.com",
 	"logo": "https://kaspahub.org/assets/logos/mykasapp.webp",
-	"category": ["Telegram Bot"],
+	"category": "Telegram Bot",
 	"features": ["wallet", "telegram"],
 	"added": 1797771553
 },
@@ -2340,7 +2346,7 @@
 	"description": "An open-source, non-custodial web wallet for Kaspa supporting native KAS, and KCC20 covenant tokens. Features time-locked vaults, token freezing, integrated KRON trading, and covenant management tools.",
 	"link": "https://kcc-20-wallet.vercel.app",
 	"logo": "https://kaspahub.org/assets/logos/kcc20wallet.webp",
-	"category": ["Web Wallet"],
+	"category": "Web Wallet",
 	"features": ["wallet", "openSource", "selfCustodial", "web", "tokens"],
 	"added": 1795449914
 },
@@ -2365,7 +2371,7 @@
 	"description": "Kraken is a United States-based trading platform founded in 2011, providing crypto and fiat trading services.",
 	"link": "https://www.kraken.com",
 	"logo": "https://kaspahub.org/assets/logos/kraken.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "popular", "mica", "cex", "googleApplePay", "leverageTrading", "withdrawals"]
 },
 {
@@ -2373,7 +2379,7 @@
 	"description": "Uphold is a United States-based exchange platform founded in 2013, offering crypto, fiat, and metals.",
 	"link": "https://uphold.com",
 	"logo": "https://kaspahub.org/assets/logos/uphold.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "mica", "cex", "cryptoCard", "googleApplePay", "withdrawals"]
 },
 {
@@ -2381,8 +2387,8 @@
 	"description": "eToro is an Israel-based multi-asset trading platform founded in 2007, offering social trading, cryptoassets, stocks, ETFs, and CFDs.",
 	"link": "https://www.etoro.com",
 	"logo": "https://kaspahub.org/assets/logos/etoro.webp",
-	"category": ["Brokerage"],
-	"features": ["reviewed", "mica", "cex"],
+	"category": "Brokerage",
+	"features": ["reviewed", "mica", "cex", "popular"],
 	"added": 1794079000
 },
 {
@@ -2390,7 +2396,7 @@
 	"description": "Bybit is a United Arab Emirates-based trading platform founded in 2018, focusing on crypto derivatives trading.",
 	"link": "https://www.bybit.com",
 	"logo": "https://kaspahub.org/assets/logos/bybit.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "cryptoCard", "googleApplePay", "leverageTrading", "withdrawals"]
 },
 {
@@ -2398,7 +2404,7 @@
 	"description": "KuCoin is a Seychelles-based trading platform founded in 2017, providing diverse crypto services.",
 	"link": "https://www.kucoin.com",
 	"logo": "https://kaspahub.org/assets/logos/kucoin.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "cryptoCard", "leverageTrading"]
 },
 {
@@ -2406,7 +2412,7 @@
 	"description": "Gate.io is a Seychelles-based trading platform founded in 2013, offering crypto and NFT services.",
 	"link": "https://www.gate.io",
 	"logo": "https://kaspahub.org/assets/logos/gate.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "cryptoCard", "leverageTrading"]
 },
 {
@@ -2414,7 +2420,7 @@
 	"description": "HTX is a Seychelles-based trading platform founded in 2013 (formerly known as Huobi), offering spot trading, futures, and a wide range of crypto services.",
 	"link": "https://www.htx.com",
 	"logo": "https://kaspahub.org/assets/logos/htx.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "noKyc", "leverageTrading", "withdrawals"],
 	"added": 1767218400
 },
@@ -2423,7 +2429,7 @@
 	"description": "Bitget is a Seychelles-based trading platform established in 2018, featuring crypto and copy trading.",
 	"link": "https://www.bitget.com",
 	"logo": "https://kaspahub.org/assets/logos/bitget.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "cryptoCard", "googleApplePay", "leverageTrading"]
 },
 {
@@ -2431,7 +2437,7 @@
 	"description": "Poloniex is a Seychelles-based trading platform established in 2014, offering crypto spot and futures trading.",
 	"link": "https://www.poloniex.com",
 	"logo": "https://kaspahub.org/assets/logos/poloniex.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "leverageTrading", "withdrawals"]
 },
 {
@@ -2439,7 +2445,7 @@
 	"description": "BingX is a Singapore-based trading platform founded in 2018, offering crypto and copy trading services.",
 	"link": "https://bingx.com",
 	"logo": "https://kaspahub.org/assets/logos/bingx.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "cryptoCard", "leverageTrading"]
 },
 {
@@ -2447,15 +2453,15 @@
 	"description": "MEXC is a Seychelles-based trading platform founded in 2018, offering zero-fee spot trading, Launchpad for new projects, and simple interface.",
 	"link": "https://www.mexc.com",
 	"logo": "https://kaspahub.org/assets/logos/mexc.webp",
-	"category": ["CEX"],
-	"features": ["reviewed", "cex", "cryptoCard", "leverageTrading"]
+	"category": "CEX",
+	"features": ["reviewed", "cex", "cryptoCard", "googleApplePay", "leverageTrading"]
 },
 {
 	"name": "BTCC",
 	"description": "BTCC is a UK-based trading platform established in 2011, offering crypto futures and spot trading services.",
 	"link": "https://www.btcc.com",
 	"logo": "https://kaspahub.org/assets/logos/btcc.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "noKyc", "leverageTrading"]
 },
 {
@@ -2463,7 +2469,7 @@
 	"description": "XT.com is a Seychelles-based trading platform founded in 2018, providing diverse crypto trading services.",
 	"link": "https://www.xt.com",
 	"logo": "https://kaspahub.org/assets/logos/xt.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "noKyc", "cryptoCard", "leverageTrading", "withdrawals"]
 },
 {
@@ -2471,7 +2477,7 @@
 	"description": "Neverless is a UK-based crypto exchange platform founded in 2022, offering commission-free trading, automated investment, and EU-regulated security.",
 	"link": "https://neverless.com",
 	"logo": "https://kaspahub.org/assets/logos/neverless.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "mica", "cex", "googleApplePay"]
 },
 {
@@ -2479,7 +2485,7 @@
 	"description": "Bitpanda is an Austrian exchange platform founded in 2014, offering crypto, stocks, and ETFs.",
 	"link": "https://www.bitpanda.com",
 	"logo": "https://kaspahub.org/assets/logos/bitpanda.webp",
-	"category": ["Brokerage"],
+	"category": "Brokerage",
 	"features": ["cex", "mica", "cryptoCard", "googleApplePay"]
 },
 {
@@ -2487,7 +2493,7 @@
 	"description": "BestChange is a United Arab Emirates-based exchanger monitoring platform founded in 2007, offering aggregated rates for buying and selling crypto, fiat, and e-currencies.",
 	"link": "https://www.bestchange.com",
 	"logo": "https://kaspahub.org/assets/logos/bestchange.webp",
-	"category": ["Aggregators"],
+	"category": "Aggregators",
 	"features": ["reviewed", "cex"]
 },
 {
@@ -2495,7 +2501,7 @@
 	"description": "CEX.IO is a UK-based trading platform founded in 2013, providing crypto and fiat trading services.",
 	"link": "https://www.cex.io",
 	"logo": "https://kaspahub.org/assets/logos/cexio.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "googleApplePay"]
 },
 {
@@ -2503,7 +2509,7 @@
 	"description": "CoinSpot is an Australian exchange platform established in 2013, offering crypto trading and NFT marketplace.",
 	"link": "https://www.coinspot.com.au",
 	"logo": "https://kaspahub.org/assets/logos/coinspot.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "cryptoCard"]
 },
 {
@@ -2511,7 +2517,7 @@
 	"description": "JuCom is a Singapore-based trading platform established in 2013, offering crypto trading and Web3 services.",
 	"link": "https://www.ju.com",
 	"logo": "https://kaspahub.org/assets/logos/ju.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "leverageTrading", "cryptoCard"]
 },
 {
@@ -2519,7 +2525,7 @@
 	"description": "Bit2Me is a Spain-based trading platform founded in 2014, offering crypto trading, wallet, fiat on-ramp, and loans.",
 	"link": "https://pro.bit2me.com",
 	"logo": "https://kaspahub.org/assets/logos/bit2me.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "mica", "cryptoCard"]
 },
 {
@@ -2527,7 +2533,7 @@
 	"description": "Topper Pay is a service of Uphold that offers a crypto payment solution for buying and selling digital assets.",
 	"link": "https://www.topperpay.com",
 	"logo": "https://kaspahub.org/assets/logos/topper.webp",
-	"category": ["Fiat Onramps"],
+	"category": "Fiat Onramps",
 	"features": ["reviewed", "payments", "onlinePayments", "cex", "swap", "googleApplePay", "withdrawals"]
 },
 {
@@ -2535,7 +2541,7 @@
 	"description": "Krak is a United States-based global money app from Kraken (Payward, Inc.), launched in 2025, offering instant peer-to-peer payments, crypto and fiat transfers, yield earning, crypto investing, and debit/credit cards.",
 	"link": "https://krak.app",
 	"logo": "https://kaspahub.org/assets/logos/krak.webp",
-	"category": ["Crypto Cards"],
+	"category": "Crypto Cards",
 	"features": ["reviewed", "cex", "mica", "cryptoCard", "googleApplePay", "leverageTrading", "withdrawals"]
 },
 {
@@ -2543,7 +2549,7 @@
 	"description": "Simplex is an Israel-based crypto payment gateway established in 2014, allowing users to buy and sell crypto instantly with credit card, bank transfer, and more.",
 	"link": "https://www.simplex.com",
 	"logo": "https://kaspahub.org/assets/logos/simplex.webp",
-	"category": ["Fiat Onramps"],
+	"category": "Fiat Onramps",
 	"features": ["payments", "onlinePayments", "cex", "mica", "swap", "googleApplePay", "withdrawals"]
 },
 {
@@ -2551,7 +2557,7 @@
 	"description": "Coinone is a South Korean trading platform established in 2014, offering crypto and KRW trading.",
 	"link": "https://coinone.co.kr",
 	"logo": "https://kaspahub.org/assets/logos/coinone.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2559,7 +2565,7 @@
 	"description": "Paxful is a US-based peer-to-peer crypto marketplace established in 2015, supporting multiple payment methods.",
 	"link": "https://paxful.com",
 	"logo": "https://kaspahub.org/assets/logos/paxful.webp",
-	"category": ["P2P"],
+	"category": "P2P",
 	"features": ["cex"]
 },
 {
@@ -2567,7 +2573,7 @@
 	"description": "Altcoin Trader is a South Africa-based trading platform established in 2015, offering crypto trading with ZAR pairs.",
 	"link": "https://www.altcointrader.co.za",
 	"logo": "https://kaspahub.org/assets/logos/altcointrader.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2575,7 +2581,7 @@
 	"description": "Changelly is a Czech Republic-based crypto swap platform established in 2015, offering instant exchanges and fiat on-ramp services.",
 	"link": "https://changelly.com",
 	"logo": "https://kaspahub.org/assets/logos/changelly.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["payments", "onlinePayments", "cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -2583,7 +2589,7 @@
 	"description": "Caleb & Brown, based in Australia, was founded in 2016 and provides personalized crypto brokerage with 24/7 support.",
 	"link": "https://calebandbrown.com",
 	"logo": "https://kaspahub.org/assets/logos/calebandbrown.webp",
-	"category": ["Brokerage"],
+	"category": "Brokerage",
 	"features": ["cex"]
 },
 {
@@ -2591,7 +2597,7 @@
 	"description": "SwissBorg is a Switzerland-based meta-exchange platform founded in 2017, offering crypto trading, earning yields, bundles, and access to pre-sales.",
 	"link": "https://swissborg.com",
 	"logo": "https://kaspahub.org/assets/logos/swissborg.webp",
-	"category": ["Aggregators"],
+	"category": "Aggregators",
 	"features": ["reviewed", "mica", "cex"]
 },
 {
@@ -2599,7 +2605,7 @@
 	"description": "ChangeNOW is a Seychelles-based crypto swap platform established in 2017, offering non-custodial exchanges without registration.",
 	"link": "https://changenow.io",
 	"logo": "https://kaspahub.org/assets/logos/changenow.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["reviewed", "payments", "onlinePayments", "cex", "swap", "noKyc", "googleApplePay", "withdrawals"]
 },
 {
@@ -2607,7 +2613,7 @@
 	"description": "ChangeHero is an Estonia-based instant crypto swap platform founded in 2017, offering quick, account-free exchanges.",
 	"link": "https://changehero.io",
 	"logo": "https://kaspahub.org/assets/logos/changehero.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -2615,7 +2621,7 @@
 	"description": "CoinW is a Singapore-based trading platform established in 2017, offering spot and futures crypto trading.",
 	"link": "https://www.coinw.com",
 	"logo": "https://kaspahub.org/assets/logos/coinw.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "noKyc", "cryptoCard", "leverageTrading"]
 },
 {
@@ -2623,7 +2629,7 @@
 	"description": "DigiFinex is a Seychelles-based trading platform established in 2017, providing crypto spot and margin trading.",
 	"link": "https://www.digifinex.com",
 	"logo": "https://kaspahub.org/assets/logos/digifinex.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "cryptoCard", "leverageTrading"]
 },
 {
@@ -2631,7 +2637,7 @@
 	"description": "Coinstash is an Australia-based crypto exchange established in 2017, offering a secure platform with competitive fees, and investor-focused services.",
 	"link": "https://coinstash.com.au",
 	"logo": "https://kaspahub.org/assets/logos/coinstash.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2639,7 +2645,7 @@
 	"description": "Hotcoin is an Australia-based trading platform founded in 2017, offering crypto, forex, spot, margin, futures, options.",
 	"link": "https://www.hotcoin.com",
 	"logo": "https://kaspahub.org/assets/logos/hotcoin.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2647,7 +2653,7 @@
 	"description": "Dex-Trade is a Belize-based trading platform founded in 2017, with low fees, high liquidity, demo trading, and referral program.",
 	"link": "https://dex-trade.com",
 	"logo": "https://kaspahub.org/assets/logos/dextrade.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2655,7 +2661,7 @@
 	"description": "Coinmerce is a Netherlands-based trading platform founded in 2017, focused on simplicity with seamless fiat on-ramp services.",
 	"link": "https://coinmerce.io",
 	"logo": "https://kaspahub.org/assets/logos/coinmerce.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "mica", "cex"]
 },
 {
@@ -2663,7 +2669,7 @@
 	"description": "Guardarian is an Estonia-based exchange platform founded in 2017, offering fiat-to-crypto services with user-friendly interface.",
 	"link": "https://guardarian.com",
 	"logo": "https://kaspahub.org/assets/logos/guardarian.webp",
-	"category": ["Fiat Onramps"],
+	"category": "Fiat Onramps",
 	"features": ["payments", "onlinePayments", "cex", "swap", "googleApplePay"]
 },
 {
@@ -2671,7 +2677,7 @@
 	"description": "SwapSpace is a Marshall Islands-based crypto exchange aggregator initiated in 2017, known for non-custodial swaps without KYC.",
 	"link": "https://swapspace.co",
 	"logo": "https://kaspahub.org/assets/logos/swapspace.webp",
-	"category": ["Aggregators"],
+	"category": "Aggregators",
 	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "googleApplePay", "withdrawals"]
 },
 {
@@ -2679,7 +2685,7 @@
 	"description": "Digital Surge is an Australia-based exchange platform founded in 2017, noted for its beginner-friendly trading experience with fiat support.",
 	"link": "https://digitalsurge.com.au",
 	"logo": "https://kaspahub.org/assets/logos/digitalsurge.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["payments", "onlinePayments", "cex"]
 },
 {
@@ -2687,7 +2693,7 @@
 	"description": "BigONE is a Seychelles-based trading platform founded in 2017, providing crypto trading and investment services.",
 	"link": "https://www.bigone.com",
 	"logo": "https://kaspahub.org/assets/logos/bigone.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "leverageTrading", "withdrawals"]
 },
 {
@@ -2695,7 +2701,7 @@
 	"description": "Bitvavo is a Netherlands-based trading platform established in 2018, offering crypto trading and staking.",
 	"link": "https://www.bitvavo.com",
 	"logo": "https://kaspahub.org/assets/logos/bitvavo.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "mica"]
 },
 {
@@ -2703,7 +2709,7 @@
 	"description": "SimpleSwap is a Cayman Islands-based crypto swap platform founded in 2018, providing instant exchanges without KYC requirements.",
 	"link": "https://simpleswap.io",
 	"logo": "https://kaspahub.org/assets/logos/simpleswap.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -2711,7 +2717,7 @@
 	"description": "LCX is a Liechtenstein-based trading platform established in 2018, offering crypto trading and tokenization services.",
 	"link": "https://www.lcx.com",
 	"logo": "https://kaspahub.org/assets/logos/lcx.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "withdrawals"]
 },
 {
@@ -2719,7 +2725,7 @@
 	"description": "BTSE is a Seychelles-based trading platform established in 2018, providing crypto and fiat trading services.",
 	"link": "https://www.btse.com",
 	"logo": "https://kaspahub.org/assets/logos/btse.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "cryptoCard", "leverageTrading"]
 },
 {
@@ -2727,7 +2733,7 @@
 	"description": "EasyBit is a Cyprus-based non-custodial crypto-to-crypto exchange founded in 2018, offering instant swaps with competitive rates and Volatility Protection Mode.",
 	"link": "https://easybit.com",
 	"logo": "https://kaspahub.org/assets/logos/easybit.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "swap", "noKyc", "withdrawals"],
 	"added": 1794309506
 },
@@ -2736,7 +2742,7 @@
 	"description": "StealthEX is a Cayman Islands-based swap platform launched in 2018, offering private, non-custodial swaps with fast transactions and no registration.",
 	"link": "https://stealthex.io",
 	"logo": "https://kaspahub.org/assets/logos/stealthex.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -2744,7 +2750,7 @@
 	"description": "Nexo is a Switzerland-based exchange platform founded in 2018, offering crypto lending, borrowing, earning, swapping, and trading services.",
 	"link": "https://nexo.com",
 	"logo": "https://kaspahub.org/assets/logos/nexo.webp",
-	"category": ["Crypto Finance"],
+	"category": "Crypto Finance",
 	"features": ["payments", "onlinePayments", "cex", "cryptoCard", "googleApplePay"]
 },
 {
@@ -2752,7 +2758,7 @@
 	"description": "CoinDCX is an India-based trading platform established in 2018, excelling in futures trading with robust fiat support.",
 	"link": "https://coindcx.com",
 	"logo": "https://kaspahub.org/assets/logos/coindcx.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "leverageTrading"]
 },
 {
@@ -2760,7 +2766,7 @@
 	"description": "Swyftx is an Australia-based exchange platform founded in 2018, recognized for its user-friendly interface and fiat integration.",
 	"link": "https://swyftx.com",
 	"logo": "https://kaspahub.org/assets/logos/swyftx.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["payments", "onlinePayments", "cex"]
 },
 {
@@ -2768,7 +2774,7 @@
 	"description": "Godex is a Seychelles-based crypto swap platform founded in 2018, offering anonymous exchanges without registration.",
 	"link": "https://godex.io",
 	"logo": "https://kaspahub.org/assets/logos/godex.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -2776,7 +2782,7 @@
 	"description": "Bitrue is a Singapore-based trading platform founded in 2018, offering crypto spot, margin, futures, staking.",
 	"link": "https://www.bitrue.com",
 	"logo": "https://kaspahub.org/assets/logos/bitrue.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "leverageTrading"]
 },
 {
@@ -2784,7 +2790,7 @@
 	"description": "NovaDAX is a Brazil-based trading platform established in 2018, offering crypto trading with BRL pairs.",
 	"link": "https://www.novadax.com.br",
 	"logo": "https://kaspahub.org/assets/logos/novadax.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2792,7 +2798,7 @@
 	"description": "Young Platform is an Italy-based exchange platform founded in 2018, known for its user-friendly interface and ease of use.",
 	"link": "https://youngplatform.com",
 	"logo": "https://kaspahub.org/assets/logos/youngplatform.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "mica"]
 },
 {
@@ -2800,7 +2806,7 @@
 	"description": "Reku is an Indonesia-based trading platform founded in 2018, offering access to crypto and US stock assets with regulatory compliance.",
 	"link": "https://reku.id",
 	"logo": "https://kaspahub.org/assets/logos/reku.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2808,7 +2814,7 @@
 	"description": "Exolix is an Estonia-based crypto swap platform founded in 2018, offering instant exchanges with fixed rates.",
 	"link": "https://exolix.com",
 	"logo": "https://kaspahub.org/assets/logos/exolix.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -2816,7 +2822,7 @@
 	"description": "Quickex is a Seychelles-based instant crypto swap platform founded in 2018, offering fast swaps without registration.",
 	"link": "https://quickex.io",
 	"logo": "https://kaspahub.org/assets/logos/quickex.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -2824,7 +2830,7 @@
 	"description": "WazirX is an India-based trading platform founded in 2018, offering crypto spot and futures trading services.",
 	"link": "https://wazirx.com",
 	"logo": "https://kaspahub.org/assets/logos/wazirx.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2832,7 +2838,7 @@
 	"description": "Swapzone is a Georgia-based crypto exchange aggregator launched in 2019, specializing in instant swaps without requiring KYC.",
 	"link": "https://swapzone.io",
 	"logo": "https://kaspahub.org/assets/logos/swapzone.webp",
-	"category": ["Aggregators"],
+	"category": "Aggregators",
 	"features": ["reviewed", "cex", "swap", "withdrawals"]
 },
 {
@@ -2840,7 +2846,7 @@
 	"description": "Biconomy is a Canada-based trading platform founded in 2019, offering crypto trading and DeFi solutions.",
 	"link": "https://www.biconomy.com",
 	"logo": "https://kaspahub.org/assets/logos/biconomy.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "leverageTrading"]
 },
 {
@@ -2848,7 +2854,7 @@
 	"description": "Phemex is a Singapore-based trading platform founded in 2019, offering crypto spot and derivatives trading.",
 	"link": "https://phemex.com",
 	"logo": "https://kaspahub.org/assets/logos/phemex.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "leverageTrading"]
 },
 {
@@ -2856,15 +2862,24 @@
 	"description": "Pionex is a Singapore-based trading platform founded in 2019, offering crypto spot, futures & 16 free trading bots.",
 	"link": "https://www.pionex.com",
 	"logo": "https://kaspahub.org/assets/logos/pionex.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["reviewed", "cex", "cryptoCard", "leverageTrading"]
+},
+{
+	"name": "XSwap",
+	"description": "XSwap is a United Arab Emirates-based crypto swap aggregator launched in 2026, offering account-free cross-chain exchanges, crypto payment links, and direct wallet payouts.",
+	"link": "https://xswap.to",
+	"logo": "https://kaspahub.org/assets/logos/xswap.webp",
+	"category": "Aggregators",
+	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"],
+	"added": 1798827656
 },
 {
 	"name": "AceChange",
 	"description": "Anonymous crypto swap service, online since 2019. Swaps native KAS to and from Bitcoin, USDT and other coins, wallet to wallet. No account, no ID.",
 	"link": "https://www.acechange.io",
 	"logo": "https://kaspahub.org/assets/logos/acechange.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "swap", "noKyc", "withdrawals"],
 	"added": 1798311289
 },
@@ -2873,7 +2888,7 @@
 	"description": "Flashift is an Australia-based non-custodial crypto swap aggregator founded in 2020, using AI to compare rates for instant cross-chain exchanges without registration or KYC.",
 	"link": "https://flashift.app",
 	"logo": "https://kaspahub.org/assets/logos/flashift.webp",
-	"category": ["Aggregators"],
+	"category": "Aggregators",
 	"features": ["cex", "swap", "noKyc", "withdrawals"],
 	"added": 1794331286
 },
@@ -2882,7 +2897,7 @@
 	"description": "Eclipse Exchange is a Nigeria-based privacy-focused non-custodial crypto swap platform operating since 2020, offering secure cross-chain swaps with no sign-ups or KYC.",
 	"link": "https://eclipseex.com",
 	"logo": "https://kaspahub.org/assets/logos/eclipseex.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -2890,7 +2905,7 @@
 	"description": "Ourbit is a British Virgin Islands-based trading platform founded in 2020, offering spot trading for crypto, tokenized stocks, ETFs, and commodities.",
 	"link": "https://www.ourbit.com",
 	"logo": "https://kaspahub.org/assets/logos/ourbit.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "leverageTrading"]
 },
 {
@@ -2898,7 +2913,7 @@
 	"description": "CoinRabbit is a Estonia-based cryptocurrency swap platform founded in 2020, offering loans, a wallet, and exchange services with no credit checks.",
 	"link": "https://coinrabbit.io",
 	"logo": "https://kaspahub.org/assets/logos/coinrabbit.webp",
-	"category": ["Crypto Finance"],
+	"category": "Crypto Finance",
 	"features": ["cex", "noKyc"]
 },
 {
@@ -2906,7 +2921,7 @@
 	"description": "RocketX is a Netherlands-based crypto swap and bridge platform founded in 2020, aggregating top DEXs and CEXs for seamless cross-chain swaps.",
 	"link": "https://www.rocketx.exchange",
 	"logo": "https://kaspahub.org/assets/logos/rocketx.webp",
-	"category": ["Aggregators"],
+	"category": "Aggregators",
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -2914,7 +2929,7 @@
 	"description": "Coinstore is a Singapore-based trading platform founded in 2020, offering crypto trading and launchpad services.",
 	"link": "https://www.coinstore.com",
 	"logo": "https://kaspahub.org/assets/logos/coinstore.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2922,7 +2937,7 @@
 	"description": "BYDFi is a Singapore-based trading platform launched in 2020, offering spot, futures, copy trading & fiat.",
 	"link": "https://www.bydfi.com",
 	"logo": "https://kaspahub.org/assets/logos/bydfi.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "leverageTrading"]
 },
 {
@@ -2930,7 +2945,7 @@
 	"description": "Swapuz is a Ukraine-based non-custodial crypto swap platform founded in 2020, offering anonymous exchanges with no KYC requirements.",
 	"link": "https://swapuz.com",
 	"logo": "https://kaspahub.org/assets/logos/swapuz.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -2938,7 +2953,7 @@
 	"description": "Swapswop is an Estonia-based crypto swap platform established in 2020, emphasizing privacy with instant crypto swaps and no KYC.",
 	"link": "https://swapswop.io",
 	"logo": "https://kaspahub.org/assets/logos/swapswop.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -2946,7 +2961,7 @@
 	"description": "Bridgers is a non-custodial cross-chain swap aggregator launched in 2021, offering instant token swaps without registration.",
 	"link": "https://app.bridgers.xyz",
 	"logo": "https://kaspahub.org/assets/logos/bridgers.webp",
-	"category": ["Aggregators"],
+	"category": "Aggregators",
 	"features": ["cex", "noKyc", "swap", "withdrawals"] 
 },
 {
@@ -2954,7 +2969,7 @@
 	"description": "CoinTR is a Turkey-based trading platform founded in 2021, offering spot crypto trading with TRY pairs and fiat services.",
 	"link": "https://www.cointr.com",
 	"logo": "https://kaspahub.org/assets/logos/cointr.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2962,7 +2977,7 @@
 	"description": "OrangeX is a Czech Republic-based crypto trading platform launched in 2021, offering spot, futures, and copy trading services.",
 	"link": "https://www.orangex.com",
 	"logo": "https://kaspahub.org/assets/logos/orangex.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "leverageTrading", "withdrawals"]
 },
 {
@@ -2970,7 +2985,7 @@
 	"description": "KCEX is a Seychelles-based trading platform founded in 2021, offering crypto spot and futures trading.",
 	"link": "https://www.kcex.com",
 	"logo": "https://kaspahub.org/assets/logos/kcex.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "leverageTrading"]
 },
 {
@@ -2978,7 +2993,7 @@
 	"description": "HiBT is a Canada-based trading platform founded in 2021, offering crypto spot, futures, options & wealth products.",
 	"link": "https://hibt.com",
 	"logo": "https://kaspahub.org/assets/logos/hibt.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2986,7 +3001,7 @@
 	"description": "Bittime is an Indonesia-based trading platform founded in 2021, offering secure crypto trading and staking.",
 	"link": "https://www.bittime.com",
 	"logo": "https://kaspahub.org/assets/logos/bittime.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -2994,7 +3009,7 @@
 	"description": "Finst is a Netherlands-based cryptocurrency exchange founded in 2022, offering spot trading, crypto bundles, and staking with a focus on transparency and low fees.",
 	"link": "https://finst.com/en",
 	"logo": "https://kaspahub.org/assets/logos/finst.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "mica", "cex"],
 	"added": 1795873054
 },
@@ -3003,7 +3018,7 @@
 	"description": "HoudiniSwap is a Saint Vincent-based privacy-focused crypto swap platform founded in 2022, offering anonymous cross-chain swaps without KYC.",
 	"link": "https://houdiniswap.com",
 	"logo": "https://kaspahub.org/assets/logos/houdiniswap.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -3011,7 +3026,7 @@
 	"description": "OnrampMoney is an India-based fiat-to-crypto payment gateway launched in 2022, enabling seamless fiat-to-crypto conversions.",
 	"link": "https://onramp.money",
 	"logo": "https://kaspahub.org/assets/logos/onrampmoney.webp",
-	"category": ["Fiat Onramps"],
+	"category": "Fiat Onramps",
 	"features": ["payments", "onlinePayments", "cex", "googleApplePay", "swap", "withdrawals"]
 },
 {
@@ -3019,7 +3034,7 @@
 	"description": "Xgram.io is a Costa Rica-based non-custodial instant crypto swap platform launched in 2022, offering a DEX-like experience with no mandatory registration.",
 	"link": "https://xgram.io",
 	"logo": "https://kaspahub.org/assets/logos/xgram.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -3027,7 +3042,7 @@
 	"description": "BITmarkets is a Lithuania-based trading platform founded in 2022, offering low trading fees and a straightforward trading experience.",
 	"link": "https://bitmarkets.com",
 	"logo": "https://kaspahub.org/assets/logos/bitmarkets.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -3035,7 +3050,7 @@
 	"description": "Nanswap is a Netherlands-based swap platform launched in 2022, specializing in fast, private crypto swaps with no account required.",
 	"link": "https://nanswap.com",
 	"logo": "https://kaspahub.org/assets/logos/nanswap.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -3043,7 +3058,7 @@
 	"description": "FinchPay is a Lithuania-based swap platform founded in 2022, offering OTC services, and is EU regulated.",
 	"link": "https://finchpay.io",
 	"logo": "https://kaspahub.org/assets/logos/finchpay.webp",
-	"category": ["Fiat Onramps"],
+	"category": "Fiat Onramps",
 	"features": ["cex", "swap", "googleApplePay", "withdrawals"]
 },
 {
@@ -3051,7 +3066,7 @@
 	"description": "Swapter is a Ukraine-based crypto swap platform founded in 2022, offering exchanges for a variety of cryptocurrencies without KYC.",
 	"link": "https://swapter.io",
 	"logo": "https://kaspahub.org/assets/logos/swapter.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -3059,7 +3074,7 @@
 	"description": "SuperEx is a Canada-based Web 3.0 cryptocurrency exchange founded in 2022, offering spot, futures, and margin trading.",
 	"link": "https://www.superex.com",
 	"logo": "https://kaspahub.org/assets/logos/superex.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -3067,7 +3082,7 @@
 	"description": "CoinoSwap is a US-based swap platform founded in 2022, offering best rates across exchanges with simple, no-account swaps.",
 	"link": "https://www.coinoswap.com",
 	"logo": "https://kaspahub.org/assets/logos/coinoswap.webp",
-	"category": ["Aggregators"],
+	"category": "Aggregators",
 	"features": ["payments", "onlinePayments", "cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -3075,7 +3090,7 @@
 	"description": "Trocador is a privacy-focused cryptocurrency swap aggregator launched in 2022, offering anonymous swaps, prepaid cards, and gift cards without KYC.",
 	"link": "https://trocador.app",
 	"logo": "https://kaspahub.org/assets/logos/trocador.webp",
-	"category": ["Aggregators"],
+	"category": "Aggregators",
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -3083,7 +3098,7 @@
 	"description": "GoExme is a cryptocurrency swap platform launched in 2022, offering crypto exchanges without registration or KYC.",
 	"link": "https://goexme.io",
 	"logo": "https://kaspahub.org/assets/logos/goexme.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "swap", "noKyc", "withdrawals"]
 },
 {
@@ -3091,7 +3106,7 @@
 	"description": "NonKYC.io is a Seychelles-based trading platform founded in 2023, offering crypto trading without KYC requirements.",
 	"link": "https://nonkyc.io",
 	"logo": "https://kaspahub.org/assets/logos/nonkyc.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "noKyc"]
 },
 {
@@ -3099,7 +3114,7 @@
 	"description": "SolCex is a United Arab Emirates-based trading platform launched in 2024, offering crypto trading with a focus on the Solana ecosystem.",
 	"link": "https://www.solcex.cc",
 	"logo": "https://kaspahub.org/assets/logos/solcex.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"],
 	"added": 1786654800
 },
@@ -3108,7 +3123,7 @@
 	"description": "UEX.US is a United States-based exchange platform founded in 2024, offering fiat on-ramp, savings accounts, and crypto-backed loans.",
 	"link": "https://uex.us",
 	"logo": "https://kaspahub.org/assets/logos/uex.us.webp",
-	"category": ["Crypto Finance"],
+	"category": "Crypto Finance",
 	"features": ["cex", "withdrawals"]
 },
 {
@@ -3116,7 +3131,7 @@
 	"description": "StereoSwap is a Hungary-based privacy-focused crypto swap platform founded in 2024, offering instant NO-KYC exchanges.",
 	"link": "https://stereoswap.app",
 	"logo": "https://kaspahub.org/assets/logos/stereoswap.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -3124,7 +3139,7 @@
 	"description": "Baltex is a Costa Rica-based Cross-Chain DEX Aggregator & Crypto Swap Platform founded in 2025, offering private non-custodial swaps without mandatory KYC.",
 	"link": "https://baltex.io",
 	"logo": "https://kaspahub.org/assets/logos/baltex.webp",
-	"category": ["Aggregators"],
+	"category": "Aggregators",
 	"features": ["cex", "noKyc", "swap", "withdrawals"],
 	"added": 1792499934
 },
@@ -3133,7 +3148,7 @@
 	"description": "The premier Kaspa (KRC20) exchange, offering L1 token trading with preloaded liquidity for top tokens, weekly volume-based buybacks, and an L2 smart contract DEX on Kasplex for scalable DeFi.",
 	"link": "https://krchange.com",
 	"logo": "https://kaspahub.org/assets/logos/krchange.webp",
-	"category": ["Exchanges"],
+	"category": "Exchanges",
 	"features": ["cex", "noKyc", "swap", "withdrawals"]
 },
 {
@@ -3141,7 +3156,7 @@
 	"description": "NoirTrade is a Japan-based privacy-focused trading platform founded in 2026, offering no-KYC crypto spot trading with global access.",
 	"link": "https://noirtrade.com",
 	"logo": "https://kaspahub.org/assets/logos/noirtrade.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "noKyc", "withdrawals"],
 	"added": 1795894258
 },
@@ -3150,7 +3165,7 @@
 	"description": "SwapDusk is a privacy-focused crypto swap platform founded in 2026, offering no-account, no-KYC instant exchanges at live order-book rates with support for privacy coins.",
 	"link": "https://swapdusk.com",
 	"logo": "https://kaspahub.org/assets/logos/swapdusk.webp",
-	"category": ["Instant Swaps"],
+	"category": "Instant Swaps",
 	"features": ["cex", "noKyc", "swap", "withdrawals"],
 	"added": 1796504326
 },
@@ -3159,16 +3174,16 @@
 	"description": "Xendris is a privacy-first crypto exchange platform launched in 2026, offering no-KYC spot trading, order books, instant swaps, liquidity pools, and a native blockchain.",
 	"link": "https://xendris.com",
 	"logo": "https://kaspahub.org/assets/logos/xendris.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "noKyc"],
 	"added": 1797705535
 },
 {
 	"name": "CiciTrade",
-	"description": "CiciTrade is a newly launched digital asset spot exchange founded in 2026, offering simple and secure crypto trading with cold storage and 2FA-protected withdrawals.",
+	"description": "CiciTrade is a centralized crypto exchange launched in 2026, offering spot trading with a focus on the mining community.",
 	"link": "https://cicitrade.com",
 	"logo": "https://kaspahub.org/assets/logos/cicitrade.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"],
 	"added": 1798482357
 },
@@ -3177,7 +3192,7 @@
 	"description": "LBank is a Hong Kong-based trading platform established in 2015, offering crypto trading and token listing services.",
 	"link": "https://www.lbank.com",
 	"logo": "https://kaspahub.org/assets/logos/lbank.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "leverageTrading"]
 },
 {
@@ -3185,7 +3200,7 @@
 	"description": "Tapbit is a US-based trading platform founded in 2019, offering crypto spot and futures trading services.",
 	"link": "https://www.tapbit.com",
 	"logo": "https://kaspahub.org/assets/logos/tapbit.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "noKyc"]
 },
 {
@@ -3193,7 +3208,7 @@
 	"description": "Weex is a Singapore-based trading platform founded in 2018, offering crypto spot and derivatives trading.",
 	"link": "https://www.weex.com",
 	"logo": "https://kaspahub.org/assets/logos/weex.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex", "leverageTrading"]
 },
 {
@@ -3201,7 +3216,7 @@
 	"description": "GroveX is an Australia-based cryptocurrency exchange founded in 2023, offering spot, margin, and futures trading with low fees.",
 	"link": "https://www.grovex.io",
 	"logo": "https://kaspahub.org/assets/logos/grovex.webp",
-	"category": ["CEX"],
+	"category": "CEX",
 	"features": ["cex"]
 },
 {
@@ -3209,7 +3224,7 @@
 	"description": "Wirex, based in the United Kingdom, launched 2016 and offers crypto trading, a multi-currency debit card, and wallet services.",
 	"link": "https://wirexapp.com",
 	"logo": "https://kaspahub.org/assets/logos/wirex.webp",
-	"category": ["Crypto Cards"],
+	"category": "Crypto Cards",
 	"features": ["cex", "cryptoCard"]
 }
 ]

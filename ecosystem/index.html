@@ -511,6 +511,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
     ...CATEGORIES.slice().sort((a, b) => a.title.localeCompare(b.title, 'en'))
   ];
   let items = [];
+  let popularItems = [];
   let filteredItems = [];
   let displayItems = [];
   let currentIndex = 0;
@@ -678,7 +679,7 @@ document.documentElement.id=(localStorage.getItem('theme')??(matchMedia('(prefer
     if (!grouped) return filteredItems.map(item => ({ item }));
     const sections = [];
     const sponsored = filteredItems.filter(item => item.features.includes('sponsored')).slice(0, 4);
-    const popular = filteredItems.filter(item => item.features.includes('popular')).slice(0, 4);
+    const popular = popularItems.filter(item => filteredItems.includes(item)).slice(0, 4);
     const recent = filteredItems.filter(item => item.added !== null)
       .sort((a, b) => b.added - a.added).slice(0, 4);
     if (sponsored.length) sections.push({ title: 'Sponsored', entries: sponsored });
@@ -875,6 +876,11 @@ function renderMap() {
       const data = await response.json();
       if (!Array.isArray(data)) throw new TypeError('Expected an array of projects');
       items = data.map(normalizeItem).filter(Boolean);
+      popularItems = items.filter(item => item.features.includes('popular'));
+      for (let i = popularItems.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [popularItems[i], popularItems[j]] = [popularItems[j], popularItems[i]];
+      }
       loadState = 'ready';
       filterItems();
     } catch (error) {

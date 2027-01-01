@@ -40,6 +40,15 @@
   "features": ["reviewed", "layer2", "dex"]
 },
 {
+  "name": "Kaspafun",
+  "description": "Non-custodial launchpad for tokens on Kaspa, and Robinhood Chain, supporting native curves, KRC-20s, and EVM launches approved through your wallet.",
+  "link": "https://kaspafun.xyz",
+  "logo": "https://kaspahub.org/assets/logos/kaspafun.webp",
+  "category": "DeFi",
+  "features": ["launchpad"],
+  "added": 1790974800
+},
+{
   "name": "Karat",
   "description": "Token scanner and grading tool for Kaspa KCC20 contracts that rates tokens based on on-chain properties like mint authority, supply, and ownership.",
   "link": "https://www.karatscan.space",
